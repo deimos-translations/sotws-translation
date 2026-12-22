@@ -1,0 +1,39 @@
+<!>ID<#>4
+<!>NAME<#>Brass Knuckle
+Brutal jewelry.\#Might inflict bleeding.<#>Брутальное ювелирное изделие.\#Может вызвать кровотечение.
+<!>ID<#>6
+<!>NAME<#>Emerald Ring
+Emerald Ring<#>Изумрудное кольцо
+A meaningless piece of jewelry from a failed proposal.\#Enhances attack and defense, boosts max SP.<#>Бесполезный ювелирный предмет, отвергнутый после предложения.\#Повышает атаку и защиту, повышает макс. ОН.
+<!>ID<#>10
+<!>NAME<#>Scorched Dusters
+Scorched Dusters<#>Обожжённые кастеты
+A pair of scorched dusters worn out by the heat.\#Still hot since their last usage.<#>Пара обожжённых кастетов, испорченных огнём.\#Ещё горячие.
+<!>ID<#>21
+<!>NAME<#>Diamond Ring
+Diamond Ring<#>Алмазное кольцо
+An old ring from a long-standing relationship.\#Increases attack and max SP.<#>Старое кольцо из долгосрочных отношений.\#Увеличивает атаку и макс. ОН.
+<!>ID<#>22
+<!>NAME<#>Warfare Scimitar
+Warfare Scimitar<#>Боевой скимитар
+A worn-out scimitar with a long history that can pass\#as a dagger. Particularly powerful but hard to wield.<#>Поношенный скимитар с долгой историей, который можно\#использовать вместо клинка. Очень мощный, но тяжёлый в использовании.
+<!>ID<#>23
+<!>NAME<#>Scorpion Stinger
+Scorpion Stinger<#>Жало скорпиона
+The stinger of an unusually large scorpion. \#The poison on the tip might make someone vomit.<#>Жало аномально большого скорпиона.\#Яд на кончике может вызвать у кого-нибудь тошноту.
+<!>ID<#>24
+<!>NAME<#>Baking Mittens
+Baking Mittens<#>Варежки для выпечки
+Soft and comfy gloves that make you feel at home.\#Grants HP regen and makes items heal more.<#>Мягкие и удобные перчатки, пропитанные чувством дома.\#Дают регенерацию ОЗ и повышают восстановление ОЗ предметами.
+<!>ID<#>25
+<!>NAME<#>Tiny Devil Gloves
+Tiny Devil Gloves<#>Крошечные дьявольские перчатки
+These look distressing and extremely uncomfortable. \#Itchy to wear, tight to stare. Cripples vitality. <#>Выглядят устрашающе и очень некомфортно.\#Вызывают зуд, раздражают глаза. Ухудшают здоровье.
+<!>ID<#>26
+<!>NAME<#>Boxing Gloves
+Boxing Gloves<#>Боксёрские перчатки
+Wearing these makes you a certified boxer. \#If only you knew the techiques... Increases defense.<#>Ношение таких сделает вас профессиональным боксёром.\#Если бы вы только знали техники... Повышает защиту.
+<!>ID<#>27
+<!>NAME<#>Barry's Switchblade
+Barry's Switchblade<#>Выкидной нож Барри
+Worn out from years of repeated use. Boosts DEF, \#EXP and mag gain. The blade allows TP preservation.<#>Изношенный долгими годами использования. Повышает защиту,\#получаемые опыт и журналы. Лезвие позволяет сохранять ОТ.

@@ -1,1789 +1,2018 @@
-<!-- File: map65535 -->
-<!-- File: map1 -->
-<!-- File: map2 -->
-<!-- File: map3 -->
-<!-- File: map4 -->
-<!-- File: map5 -->
-<!-- File: map6 -->
-<!-- File: map7 -->
-<!-- File: map8 -->
-<!-- File: map9 -->
-<!-- File: map10 -->
-<!-- File: map11 -->
-<!-- File: map12 -->
-<!-- File: map13 -->
-<!-- File: map14 -->
-<!-- File: map15 -->
-<!-- File: map16 -->
-<!-- File: map17 -->
-<!-- File: map18 -->
-<!-- File: map19 -->
-<!-- File: map20 -->
-<!-- File: map21 -->
-<!-- File: map22 -->
-<!-- File: map23 -->
-<!-- File: map24 -->
-<!-- File: map25 -->
-<!-- File: map26 -->
-<!-- File: map27 -->
-<!-- File: map28 -->
-<!-- File: map29 -->
-<!-- File: map30 -->
-<!-- File: map31 -->
-<!-- File: map32 -->
-<!-- File: map33 -->
-<!-- File: map34 -->
-<!-- File: map35 -->
-<!-- File: map36 -->
-<!-- File: map37 -->
-<!-- File: map38 -->
-<!-- File: map39 -->
-<!-- File: map40 -->
-<!-- File: map41 -->
-<!-- File: map42 -->
-<!-- File: map43 -->
-<!-- File: map44 -->
-<!-- File: map45 -->
-<!-- File: map46 -->
-<!-- File: map47 -->
-<!-- File: map48 -->
-<!-- File: map49 -->
-<!-- File: map50 -->
-<!-- File: map51 -->
-<!-- File: map52 -->
-<!-- File: map53 -->
-<!-- File: map54 -->
-<!-- File: map55 -->
-<!-- File: map56 -->
-<!-- File: map57 -->
-<!-- File: map58 -->
-<!-- File: map59 -->
-<!-- File: map60 -->
-<!-- File: map61 -->
-<!-- File: map62 -->
-<!-- File: map63 -->
-<!-- File: map64 -->
-<!-- File: map65 -->
-<!-- File: map66 -->
-<!-- File: map67 -->
-<!-- File: map68 -->
-<!-- File: map69 -->
-<!-- File: map70 -->
-<!-- File: map71 -->
-<!-- File: map72 -->
-<!-- File: map73 -->
-<!-- File: map74 -->
-<!-- File: map75 -->
-<!-- File: map76 -->
-<!-- File: map77 -->
-<!-- File: map78 -->
-<!-- File: map79 -->
-<!-- File: map80 -->
-<!-- File: map81 -->
-<!-- File: map82 -->
-<!-- File: map83 -->
-<!-- File: map84 -->
-<!-- File: map85 -->
-<!-- File: map86 -->
-<!-- File: map87 -->
-<!-- File: map88 -->
-<!-- File: map89 -->
-<!-- File: map90 -->
-<!-- File: map91 -->
-<!-- File: map92 -->
-<!-- File: map93 -->
-<!-- File: map94 -->
-<!-- File: map95 -->
-<!-- File: map96 -->
-<!-- File: map97 -->
-<!-- File: map98 -->
-<!-- File: map99 -->
-<!-- File: map100 -->
-<!-- File: map101 -->
-<!-- File: map102 -->
-<!-- File: map103 -->
-<!-- File: map104 -->
-<!-- File: map105 -->
-<!-- File: map106 -->
-<!-- File: map107 -->
-<!-- File: map108 -->
-<!-- File: map109 -->
-<!-- File: map110 -->
-<!-- File: map111 -->
-<!-- File: map112 -->
-<!-- File: map113 -->
-<!-- File: map114 -->
-<!-- File: map115 -->
-<!-- File: map116 -->
-<!-- File: map117 -->
-<!-- File: map118 -->
-<!-- File: map119 -->
-<!-- File: map120 -->
-<!-- File: map121 -->
-<!-- File: map122 -->
-<!-- File: map123 -->
-<!-- File: map124 -->
-<!-- File: map125 -->
-<!-- File: map126 -->
-<!-- File: map127 -->
-<!-- File: map128 -->
-<!-- File: map129 -->
-<!-- File: map130 -->
-<!-- File: map131 -->
-<!-- File: map132 -->
-<!-- File: map133 -->
-<!-- File: map134 -->
-<!-- File: map135 -->
-<!-- File: map136 -->
-<!-- File: map137 -->
-<!-- File: map138 -->
-<!-- File: map139 -->
-<!-- File: map140 -->
-<!-- File: map141 -->
-<!-- File: map142 -->
-<!-- File: map143 -->
-<!-- File: map144 -->
-<!-- File: map145 -->
-<!-- File: map146 -->
-<!-- File: map147 -->
-<!-- File: map148 -->
-<!-- File: map149 -->
-<!-- File: map150 -->
-<!-- File: map151 -->
-<!-- File: map152 -->
-<!-- File: map153 -->
-<!-- File: map154 -->
-<!-- File: map155 -->
-<!-- File: map156 -->
-<!-- File: map157 -->
-<!-- File: map158 -->
-<!-- File: map159 -->
-<!-- File: map160 -->
-<!-- File: map161 -->
-<!-- File: map162 -->
-<!-- File: map163 -->
-<!-- File: map164 -->
-<!-- File: map165 -->
-<!-- File: map166 -->
-<!-- File: map167 -->
-<!-- File: map168 -->
-<!-- File: map169 -->
-<!-- File: map170 -->
-<!-- File: map171 -->
-<!-- File: map172 -->
-<!-- File: map173 -->
-<!-- File: map174 -->
-<!-- File: map175 -->
-<!-- File: map176 -->
-<!-- File: map177 -->
-<!-- File: map178 -->
-<!-- File: map179 -->
-<!-- File: map180 -->
-<!-- File: map181 -->
-<!-- File: map182 -->
-<!-- File: map183 -->
-<!-- File: map184 -->
-<!-- File: map185 -->
-<!-- File: map186 -->
-<!-- File: map187 -->
-<!-- File: map188 -->
-<!-- File: map189 -->
-<!-- File: map190 -->
-<!-- File: map191 -->
-<!-- File: map192 -->
-<!-- File: map193 -->
-<!-- File: map194 -->
-<!-- File: map195 -->
-<!-- File: map196 -->
-<!-- File: map197 -->
-<!-- File: map198 -->
-<!-- File: map199 -->
-<!-- File: map200 -->
-<!-- File: map201 -->
-<!-- File: map202 -->
-<!-- File: map203 -->
-<!-- File: map204 -->
-<!-- File: map205 -->
-<!-- File: map206 -->
-<!-- File: map207 -->
-<!-- File: map208 -->
-<!-- File: map209 -->
-<!-- File: map210 -->
-<!-- File: map211 -->
-<!-- File: map212 -->
-<!-- File: map213 -->
-<!-- File: map214 -->
-<!-- File: map215 -->
-<!-- File: map216 -->
-<!-- File: map217 -->
-<!-- File: map218 -->
-<!-- File: map219 -->
-<!-- File: map220 -->
-<!-- File: map221 -->
-<!-- File: map222 -->
-<!-- File: map223 -->
-<!-- File: map224 -->
-<!-- File: map225 -->
-<!-- File: map226 -->
-<!-- File: map227 -->
-<!-- File: map228 -->
-<!-- File: map229 -->
-<!-- File: map230 -->
-<!-- File: map231 -->
-<!-- File: map232 -->
-<!-- File: map233 -->
-<!-- File: map234 -->
-<!-- File: map235 -->
-<!-- File: map236 -->
-<!-- File: map237 -->
-<!-- File: map238 -->
-<!-- File: map239 -->
-<!-- File: map240 -->
-<!-- File: map241 -->
-\et[0015]¡La carne\#de la vida!
-<!-- File: map242 -->
-<!-- File: map243 -->
-<!-- File: map244 -->
-<!-- File: map245 -->
-<!-- File: map246 -->
-<!-- File: map247 -->
-<!-- File: map248 -->
-<!-- File: map249 -->
-<!-- File: map250 -->
-<!-- File: map251 -->
-<!-- File: map252 -->
-<!-- File: map253 -->
-<!-- File: map254 -->
-<!-- File: map255 -->
-<!-- File: map256 -->
-<!-- File: map257 -->
-<!-- File: map258 -->
-<!-- File: map259 -->
-<!-- File: map260 -->
-<!-- File: map261 -->
-<!-- File: map262 -->
-<!-- File: map263 -->
-<!-- File: map264 -->
-<!-- File: map265 -->
-<!-- File: map266 -->
-<!-- File: map267 -->
-<!-- File: map268 -->
-<!-- File: map269 -->
-<!-- File: map270 -->
-<!-- File: map271 -->
-<!-- File: map272 -->
-<!-- File: map273 -->
-<!-- File: map274 -->
-<!-- File: map275 -->
-<!-- File: map276 -->
-<!-- File: map277 -->
-<!-- File: map278 -->
-<!-- File: map279 -->
-<!-- File: map280 -->
-<!-- File: map281 -->
-<!-- File: map282 -->
-<!-- File: map283 -->
-<!-- File: map284 -->
-<!-- File: map285 -->
-<!-- File: map286 -->
-<!-- File: map287 -->
-<!-- File: map288 -->
-<!-- File: map289 -->
-<!-- File: map290 -->
-<!-- File: map291 -->
-<!-- File: map292 -->
-<!-- File: map293 -->
-<!-- File: map294 -->
-<!-- File: map295 -->
-<!-- File: map296 -->
-<!-- File: map297 -->
-<!-- File: map298 -->
-<!-- File: map299 -->
-<!-- File: map300 -->
-<!-- File: map301 -->
-<!-- File: map302 -->
-<!-- File: map303 -->
-<!-- File: map304 -->
-<!-- File: map305 -->
-<!-- File: map306 -->
-<!-- File: map307 -->
-<!-- File: map308 -->
-<!-- File: map309 -->
-<!-- File: map310 -->
-<!-- File: map311 -->
-<!-- File: map312 -->
-<!-- File: map313 -->
-<!-- File: map314 -->
-<!-- File: map315 -->
-<!-- File: map316 -->
-<!-- File: map317 -->
-<!-- File: map318 -->
-<!-- File: map319 -->
-<!-- File: map320 -->
-<!-- File: map321 -->
-<!-- File: map322 -->
-<!-- File: map323 -->
-<!-- File: map324 -->
-<!-- File: map325 -->
-<!-- File: map326 -->
-<!-- File: map327 -->
-<!-- File: map328 -->
-<!-- File: map329 -->
-<!-- File: map330 -->
-<!-- File: map331 -->
-<!-- File: map332 -->
-<!-- File: map333 -->
-<!-- File: map334 -->
-<!-- File: map335 -->
-<!-- File: map336 -->
-<!-- File: map337 -->
-<!-- File: map338 -->
-<!-- File: map339 -->
-<!-- File: map340 -->
-<!-- File: map341 -->
-<!-- File: map342 -->
-<!-- File: map343 -->
-<!-- File: map344 -->
-<!-- File: map345 -->
-<!-- File: map346 -->
-<!-- File: map347 -->
-<!-- File: map348 -->
-<!-- File: map349 -->
-<!-- File: map350 -->
-<!-- File: map351 -->
-<!-- File: map352 -->
-<!-- File: map353 -->
-<!-- File: map354 -->
-<!-- File: map355 -->
-<!-- File: map356 -->
-<!-- File: map357 -->
-<!-- File: map358 -->
-<!-- File: map359 -->
-<!-- File: map360 -->
-<!-- File: map361 -->
-<!-- File: map362 -->
-<!-- File: map363 -->
-<!-- File: map364 -->
-<!-- File: map365 -->
-<!-- File: map366 -->
-<!-- File: map367 -->
-<!-- File: map369 -->
-<!-- File: map389 -->
-<!-- File: map390 -->
-<!-- File: map391 -->
-<!-- File: map392 -->
-<!-- File: map393 -->
-<!-- File: map394 -->
-<!-- File: map395 -->
-<!-- File: map396 -->
-<!-- File: map398 -->
-<!-- File: map399 -->
-<!-- File: map400 -->
-<!-- File: map401 -->
-<!-- File: map402 -->
-<!-- File: map403 -->
-<!-- File: map404 -->
-<!-- File: map405 -->
-<!-- File: map406 -->
-<!-- File: map407 -->
-<!-- File: map408 -->
-<!-- File: map409 -->
-<!-- File: map410 -->
-<!-- File: map411 -->
-<!-- File: map412 -->
-<!-- File: map413 -->
-<!-- File: map414 -->
-<!-- File: map415 -->
-<!-- File: map416 -->
-<!-- File: actors -->
-<state face: 1 Salt1 0>\#<state face: 76 Salt1 0>\#<state face: 41 Salt1 0>\#<state face: 6 Salt1 0>\#<state face: 2 Salt1 1>\#<state face: 40 Salt1 1>\#<state face: 27 Salt1 1>\#<state face: 80 Salt1 1>\#<state face: 29 Salt1 2>\#<state face: 32 Salt1 3>\#<state face: 12 Salt1 4>\#<state face: 36 Salt1 4>\#<state face: 47 Salt1 6>\#<state face: 34 Salt1 6>\#<state face: 39 Salt1 7>\#<state face: 7 Salt2 0>\#<state face: 21 Salt2 0>\#<state face: 31 Salt2 1>\#<state face: 28 Salt2 1>\#<state face: 60 Salt2 1>\#<state face: 58 Salt2 1>\#<state face: 66 Salt2 2>\#<state face: 25 Salt2 2>\#<state face: 62 Salt3 0>\#<state face: 56 Salt3 1>\#<state face: 42 Salt3 2>\#<state face: 43 Salt3 2>\#<state face: 59 Salt3 3>\#<state face: 15 Salt3 4>\#<state face: 14 Salt3 5>\#<state face: 20 Salt3 6>\#<state face: 97 Salt3 7>\#<state face: 110 Salt1 5>\#<win quotes>\#\elb Crushed 'em, HA HA!\#[new quote]\#\elb Crystallized, HA HA!\#[new quote]\#\elb That's gonna sting, HA HA!\#</win quotes>\#<level quotes>\#\elb I am unsinkable, HA HA!\#[new quote]\#\elb My power grows, HA HA!\#[new quote]\#\elb This is more like it, HA HA!\#</level quotes>\#<drops quotes>\#\elb We'll be taking that, HA HA!\#[new quote]\#\elb Ours now, HA HA!\#[new quote]\#\elb Thoroughly pilfered, HA HA!\#</drops quotes>
-<state face: 1 Joel1 0>\#<state face: 76 Joel1 0>\#<state face: 41 Joel1 0>\#<state face: 6 Joel1 0>\#<state face: 93 Joel1 0>\#<state face: 2 Joel1 1>\#<state face: 40 Joel1 1>\#<state face: 27 Joel1 1>\#<state face: 80 Joel1 1>\#<state face: 29 Joel1 2>\#<state face: 32 Joel1 3>\#<state face: 26 Joel1 4>\#<state face: 12 Joel1 5>\#<state face: 36 Joel1 5>\#<state face: 38 Joel1 6>\#<state face: 8 Joel1 6>\#<state face: 30 Joel1 6>\#<state face: 47 Joel1 7>\#<state face: 34 Joel1 7>\#<state face: 39 Joel2 0>\#<state face: 7 Joel2 1>\#<state face: 21 Joel2 1>\#<state face: 31 Joel2 2>\#<state face: 28 Joel2 2>\#<state face: 60 Joel2 2>\#<state face: 58 Joel2 2>\#<state face: 66 Joel2 3>\#<state face: 25 Joel2 3>\#<state face: 56 Joel2 4>\#<state face: 73 Joel2 5>\#<state face: 63 Joel2 6>\#<state face: 86 Joel2 7>\#<state face: 75 Joel3 0>\#<state face: 79 Joel3 1>\#<state face: 78 Joel3 2>\#<state face: 83 Joel3 3>\#<state face: 62 Joel3 4>\#<state face: 42 Joel3 5>\#<state face: 43 Joel3 5>\#<state face: 59 Joel3 7>\#<state face: 15 Joel4 0>\#<state face: 14 Joel4 1>\#<state face: 20 Joel4 2>\#<state face: 91 Joel1 4>\#<state face: 52 Joel4 3>\#<state face: 97 Joel4 4>\#<state face: 108 Joel4 5>\#<state face: 110 Joel3 6>\#<state face: 128 Joel4 7>\#<win quotes>\#\elb I never miss!\#[new quote]\#\elb You twitched.\#[new quote]\#\elb This is what you do with freedom?\#[new quote]\#\elb I am a kind man, pow pow...\#</win quotes>\#<level quotes>\#\elb I'm the greatest marksman!\#[new quote]\#\elb Always on target.\#[new quote]\#\elb I feel like a new man.\#</level quotes>\#<drops quotes>\#\elb A little extra don't hurt.\#[new quote]\#\elb Thought I quit the salvage game.\#[new quote]\#\elb Won't say no to this.\#</drops quotes>
-<!-- File: armors -->
-<!-- File: classes -->
-<command list>\#<command name: skill 833>\#skill list\#defend\#items\#</command list>
-<state face: 1 InfAlex 0>\#<state face: 76 InfAlex 0>\#<state face: 41 InfAlex 0>\#<state face: 6 InfAlex 0>\#<state face: 32 InfAlex 1>\#<state face: 8 InfAlex 2>\#<state face: 30 InfAlex 2>\#<state face: 31 InfAlex 3>\#<state face: 60 InfAlex 3>\#<state face: 28 InfAlex 3>\#<state face: 58 InfAlex 3>\#<state face: 62 InfAlex 4>\#<state face: 20 InfAlex 5>\#<state face: 110 InfAlex 6>\#<win quotes>\#\elb Done.\#[new quote]\#\elb ...\#[new quote]\#\elb Another one.\#</win quotes>\#<level quotes>\#\elb ...\#</level quotes>\#<drops quotes>\#\elb Junk.\#[new quote]\#\elb ...\#</drops quotes>\#<command list>\#<command name: skill 931>\#skill list\#items\#</command list>
+<!>Ignore Entry<#>Classes: 4
 <command list>\#<command name: skill 863>\#skill list\#defend\#items\#</command list>
-<command list>\#<command name: skill 850>\#skill list\#defend\#</command list>
-<command list>\#skill list\#defend\#items\#</command list>
-<state face: 1 Alex1 0>\#<state face: 76 Alex1 0>\#<state face: 41 Alex1 0>\#<state face: 6 Alex1 0>\#<state face: 2 Alex1 1>\#<state face: 40 Alex1 1>\#<state face: 27 Alex1 1>\#<state face: 80 Alex1 1>\#<state face: 29 Alex1 2>\#<state face: 32 Alex1 3>\#<state face: 26 Alex1 4>\#<state face: 12 Alex1 5>\#<state face: 36 Alex1 5>\#<state face: 38 Alex1 6>\#<state face: 8 Alex1 6>\#<state face: 30 Alex1 6>\#<state face: 47 Alex1 7>\#<state face: 34 Alex1 7>\#<state face: 39 Alex2 0>\#<state face: 7 Alex2 1>\#<state face: 21 Alex2 1>\#<state face: 31 Alex2 2>\#<state face: 28 Alex2 2>\#<state face: 60 Alex2 2>\#<state face: 58 Alex2 2>\#<state face: 66 Alex2 3>\#<state face: 25 Alex2 3>\#<state face: 56 Alex2 4>\#<state face: 73 Alex2 5>\#<state face: 77 Alex2 6>\#<state face: 72 Alex2 7>\#<state face: 92 Alex2 7>\#<state face: 75 Alex3 0>\#<state face: 85 Alex3 1>\#<state face: 78 Alex3 2>\#<state face: 83 Alex3 3>\#<state face: 62 Alex3 4>\#<state face: 42 Alex3 5>\#<state face: 43 Alex3 5>\#<state face: 65 Alex3 6>\#<state face: 59 Alex3 7>\#<state face: 15 Alex4 0>\#<state face: 14 Alex4 1>\#<state face: 20 Alex4 2>\#<state face: 100 Alex4 4>\#<state face: 91 Alex1 4>\#<state face: 52 Alex4 5>\#<state face: 33 Alex2 2>\#<state face: 97 Alex4 6>\#<state face: 108 Alex4 7>\#<state face: 110 Alex0 1>\#<win quotes>\#\elb Smooth as velvet.\#[new quote]\#\elb ...\#[new quote]\#\elb I did my best.\#</win quotes>\#<level quotes>\#\elb It's all coming back to me.\#[new quote]\#\elb I remember this.\#[new quote]\#\elb Feels good to get better.\#</level quotes>\#<drops quotes>\#\elb Take it and let's keep moving.\#[new quote]\#\elb Maybe there's something we can use?\#[new quote]\#\elb This should come in handy.\#</drops quotes>\#<command list>\#<command name: skill 813>\#skill list\#defend\#items\#</command list>
-<command list>\#<command name: skill 898>\#skill list\#defend\#items\#</command list>
+<!>Ignore Entry<#>Classes: 5
 <command list>\#<command name: skill 886>\#skill list\#defend\#items\#</command list>
-<!-- File: commonevents -->
-<!-- File: enemies -->
-<!-- File: items -->
-<!-- File: skills -->
-Full Charge
-Command
-Shoot
-Catapult Christening
-A blow from the right.
-Glass Shard Recoil
-Maggot Bites
-Pick weapon up (No Anim)
-Fire Punch
-Choke Rush
-Unleash your foul odor unto the world.
-Screams of the Past
-Cry
-Visceral Bathe
-Raymund Taste
-Magnifying Glass Burn
-Ends lives
-Flame Sweep
-THE KENT UNARMED--
-Whales on you!
-This is your last chance. Show them you are still\#standing. Grants use of Denier Fist.
-Devastating Chomp
-Solid Curse
-Wilbur Prepare
-Gather power for a devastating blast.
-Power Down
-Shock Strike
-Meat Chant
-Get those strings in order.
-Friendly Fire Club Strike
-Pissed Curse
-Tsunami Driver
-Break a bottle for a nifty sharp weapon!
-Peer
-The hair whips at you!
-A concentration of energy blasted from the eye.
-Pistol Aim
-Space case.
-Brandish
-Gasoline Spit
-Watery Whap
-Debuff Chord
-Deadly Stab
-Gimme that shit!
-Itty bitty bites from itty bitty mouths.
-Stuns all enemies.
-Anaconda Assault 2
-Strike one, strike two! They're out!
-Slam into the enemy.
-A modern martial art.
-Someone's got a leak.
-Focused thrust.
-Psycho Chop
-socks 'em in the jaw!
-Pick that shit up!
-Foresee their demise in your eyes...
-Hair slick
-Mikhail Boost (MDF)
-A poke at your vitals.
-Slurrrrrrrp.
-A double foot press to the chest!
-Slice and dice!
-(ADAS) An illegal move in boxing, but all is fair\#in the Franchise. Disarms Armed opponents.
-<one animation>.\#<Motion Action = 4>
-Heals all who hear the sound.
-A concentration of energy blasted from the finger.
-X Slice
-Didn't your mother tell you not to play with knives?
-Gear Up for Bone Snap
-Anaconda's pulling out all the stops!
-Bring down the wrath of the gods on their bitch asses.
-(SDDS) The unholy matrimony of a tornado and\#bloody fists. Applies Off-Balance to the user.
-Rip them apart.
-Meat Hose
-performs his Hollywood Hustle!
-Buster Punches
-Eat Maggots
-Joel Throw
-Buff Chord
-An unsuccessful weapon steal.
-Symphonic Bliss
-Bat Steal Fail
-Danger Special
-Hits an enemy twice!
-Cough up blood
-Rage build!
-Heaven's Fist
-This is the end.
-a tackle
-Gas 'er up!
-Psycho Stomp
-+50
-Leaves an Alex-shaped hole in the ground.
-Anger Management
-Force Gear
-Eat
-Sleep Pollen
-Watch me shank bruv!
-Grasp
-Peck
-Seriously?
-Purple Flair
-This will hurt you a lot more than it will hurt me.\#Enables usage of Tibby-related attacks.
-Enter NOiP
-Feed Friend
-Rando Buster
-Get that throat!
-Stretch
-Cross Chop
-Everyone's getting nicked by this.
-Vision of Violance
-Ingest 2
-Unnerving Laugh
-A sucker punch maneuver to take back their weapon.
-Gun?
-Mongolian Chop
-Scared
-Crackle slash!
-A real sight for sore eyes.
-When in doubt, punch it out.\#Has a chance to restore a small amount of SP.
-Glass Breaker Backfire
-A precarious shank aimed for the vitals.
-Vampire
-Jab Combo
-A series of wild strikes.
-A weak punch. Builds 10 TP.
-A totally kickass song.
-Eeeeeeewwwwwwwwwwww.
-Revive animation.
-Choirboy's Screach
-Give your team some much needed motivation.
-Refuel
-Prepare
-Lick
-A raining fist from above.
-Hair whip
-Limber Curse
-Observe
-Mind game chain
-Mikhail Boost (MP)
-A fearful chair slam!
-Power Clothesline
-Defend Friend
-Davy Prepare
-Executioner Slam
-Big Swing
-Pulverize their flesh.
-Grin
-150
-Slam those heels on their throat.
-Combo breaker!
-The Punch
-Someone's hungry.
-Boxer's Stance
-Blood Spit
-Shriek
-Tell these dipshits what to do!
-Back Off
-An extended gut kick.
-(SSDA) Hit them so hard their blood comes out.\#Deals a small amount of recoil damage.
-Familiar Song
-(ASDD) Send them to the clouds. Launches the\#target into the air, but misses often.
-Locked on.
-Carnage Whirl
-Windpipe Crusher
-Scythe Slash
-Makes you hard to grasp!
-Reform
-Crack the whip on a poor fool.
-Breath of Life (1)
-Thunderstorm
-Heart Squeeze
-No style. Only pure violence.
-GUN!
-Spray Water
-Richie's signature.
-A healing song.
-Poison Mist
-Spread the wildfire.
-Double Scratch
-Feels like getting slapped by a fish.
-What goes around comes around!
-Recovers user's HP.
-The ultimate disrespect.
-Maggot Spit
-Get under cover, 'cause it's about to rain.
-Think
-Fireball
-Power Bomb
-Stomp
-Classic bullying technique. Can set an opponent\#off-balance. Chance to disarm armed enemies.
-Scorpion Sting
-is defending herself...
-Puts all enemies to sleep.
-Pick it back up!
-The ultimate disrespect made\#even more disrespectful.
-An Australian classic
-<anti fail>.\#<Motion Action = 4>
-Rando Stab (Floyd)
-Spear Slash
-Yell
-Bat Steal (Pete)
-Cinderblock
-Bite
-Arnold Prepare
-(SSA) The ol' one-two-three.
-This one cuts deep.
-Beak Stab
-Aim for the eyes!
-Crystal Spew
-The tried and true ball-buster.\#Has a low chance to stun. Don't rely on it.
-Spit highly flammable liquid all over your\#opponent.
-Get juiced before tearing them apart.
-Meat Signal
-Punish the enemy.
-T. Edge Penalty
-Watch it all transpire.
-Realize you're in a fight.
-Fire Spit
-Debuff Curse
-Backwards thrust.
-Stall
-Sleep Breath
-B-Ball Bash
-Boxer's Rushdown
-A stiff push
-Gas Blast
-We're not done yet.
-Mikhail Boost (ATK)
-Claws for everyone!
-Not your everyday tire swing.
-Defend yourself. Grants Solid temporarily, reducing\#all damage taken for one turn.
-Deals fire damage to one enemy.
-Spark Spit
-Burn, baby, BURN!
-Squirm
-One whiff of this, and it's game over...
-Enemy realizes he's outnumbered.
-Divebomb
-Makes you feel like you're cool,\#but you're really not.
-Shotty Blast
-Launching Uppercut
-Poison Bite (Borislav)
-Eyes Amongst Us
-Preach of liberation in violance!
-Enemy action. Causes enemy to flee from battle.
-Triple Bottle
-Twin Fireballs
-Tune Violin
-Protects user and reduces damage taken.
-Double Eye Beam
-Kick
-Launch Tibby like a missile at one opponent.\#High chance to stun. Also stuns and damages Tibby.
-Right Jab
-Three Strikes
-Receive the scent
-Tenchi Nage
-Catapult Christening (Pete)
-A crying shame...
-Tibby Twirl
-Encourage
-Calamity Claw
-Neck Bite
-Breath of Life Heal
-Pick Swing
-Glare (Borislav)
-Borislav Prepare
-Catharsis
-Lost in thought
-A blow from down under.
-Finger Beam
-Double Attack
-Wriggle wriggle.
-Back Rub
-Hit 'em hard!
-Self-Flagellation
-Damages the enemy, twice.
-A fearful X chop
-A breath of fresh air to get them back in order.
-Gas Blast (Single Target)
-Mmmmm.
-Pick Throw
-Break Bottle
-Two muthafuckin lasers!
-Hiss
-Liquor Swig
-Wilbur Feed
-Get them pumped up!
-Graveyard Bomb
-Friendly Fire Stomp
-Anaconda's Inferno
-No one likes being pointed at.
-Spit Poison
-Score!
-Drink 'em up.
-No one is anything more or less than meat.
-One, two, three strikes, you're out!\#Beat fallen opponents into the ground.
-Roost
-If looks could kill, they'd be dead twice over.\#Can make an opponent feel weird or wary.
-Block
-Slice with a chance of burning!
-Aim
-Power Fist
-Prevents easy knockouts!
-Noxious Breath
-Rearm
-Mikhail Prepare
-Will be hard to breathe after this one.
-Flame Burst
-A quick kick with a chance to make you fall.
-Cord Lash
-Snip snip!
-Attacks three random enemies.
-Paralyzes all enemies.
-Ouch.
-Heal Chord
-Rando Bomb (Will)
-That's what you get for playing with broken glass.
-A strong attack against one enemy.
-Horrified
-Crowd Slash
-Salt in the Eyes
-Talon Rush
-Anaconda Assault
-Prevents easy knockouts.\#Increased defense and TP gain.
-Gearing Up for Chomp
-Petroleum Firebomb
-A double chop to the neck
-Everyone is fired!
-A swift arrow
-Ironbody
-Keep that moron safe!
-A strong swing sure to knock your\#opponent out of the park... if it hits.
-Cool Pose
-Noxious Fireball
-Load and Aim
-Prepare for true brutality.\#Grants use of Migraine Maker. Removes Solid.
-Scorpion Pinch
-Chopper Crush
-Blood cough
-A piercing blow with a thumb.
-Chopper Slash
-Softener Hook
-Chriss's signature move. You won't get up after\#this one.
-Apologizes
-Demon Eye
-Davy Fireball
-Helicopter Kick
-Knife Hand
-Hock Loogie
-Bellucci Buster
-Deep Exhale
-Reignite (Gremory)
-Ready to wreck your world.
-a lame looking slap type thing.
-Sparkler Slash
-Basto Swing
-Charge
-Mikhail Boost (MAT)
-Slice 'n' Dice (Lester)
-Deals fire damage to all enemies.
-Need a little juice...
-Crystal Spear
-Snap out of it, dumbass!
-Confusion Song
-Picks a victim.
-Joyous Fist
-Cranium Crusher
-Slice
-Bat Steal Success
-Aikido Stance
-Shock 'em black!
-brain chop
-Inspect
-Bludgeon
-Chop
-ENEMY ATTACKS!!!!
-SPECIAL HIDE FOR USE IN CROWD FIGHT
-200
-Making sure everything is in order.
-Meditate
-Infinite Deathmaker
-Club Strike
-Struggle
-Grab
-Pistol FIRE
-Gator Clamp
-Nutcracker
-Gun.
-Club Joust
-Atlanta Slam
-Aim Down
-Enemy cries
-This thing's a little heavy...
-See no hope
-Tenderize
-No one is safe.
-Hit yourself, let it hurt the more.
-X Chop
-Restores HP to one ally.
-Three slashes, hot and ready!
-Paralysis Curse
-An assault on the ears.
-70 Bleed
-Foul Ball Connect
-Triple Attack
-Tire Swing
-Fills hearts with lust for murder.
-Punch
-Refuse to surrender. End their life.
-Confuses all enemies.
-Solid Punch
-A fearful belly to back slam!
-Rub meat into your friend.
-A fearsome slam!
-Thumb Stab
-Spit
-Paralyzes a single enemy.
-Mikhail Boost (AGI)
-'Round and 'round it goes...
-Smile
-Stefan Prepare
-RealizationII
-Stare into the spiral... embrace the cycle.
-Shotgun Load
-Solid Guard
-Stall Out
-Wizard Poke
-Intimidation
-Brust Fire
-Tackle
-Cosmic Chop
-Firearchy
-Practiced wrist fling.
-Charge Up
-Scratch
-Double Finger Beam
-Knockout Roulette
-Power Fist (Danger)
-50
-A blast of fire that burns everyone.
-Anaconda gets his flame on.
-You know what happens next...
-A violent toss of the opponent's helpless form.
-Floyd Prepare
-Hit yourself and go nuts!
-Throws an enemy
-Joel Shield
-Absorbs enemy's HP.
-Boomerang Combo
-Blow some exhuast in your enemies\#face, it can be painful to the eyes.
-Chest Burst
-Ramble
-A burst of bullets
-Feel The Hurt
-Stabs at your heart.
-Blood for blood!
-Blood Heal
-Defend yourself
-Eye Beam
-Encourage 2
-Stiff Arm
-Feed (Lester)
-Outta gas...
-Smell the sweet scent of life.
-Pick weapon up
-Reforms.
-Quick Draw
-Rupturing Stab
-Taste
-Wait
-The ultimate disrespect. Whoever this hits will\#feel nasty, but they might become enraged.
-Left Jab
-A loving back massage...
-Super Spray
-Gainer
-Channel Power (1 Sat)
-Breath of Life (2)
-Migraine Maker
-Psycho Laugh
-Reignite
-performs his Atlanta Slam!
-Joel's gun would never do this.
-A blast from the corneas to your ass.
-Blood Punch Penalty
-120
-Protects user and reduces damage taken.\#Restores some SP.
-Give him your power.
-A huge swing to destroy the opposition.
-Charge Claws
-Party mode activate
-Wilbur's Curse
-Drilled
-The weight of a tank pressing down on you.
-Their bodies are still, but their voices are ceaseless.
-Damages the enemy.
-Your face was in the way.
-Infinite Hypnosis
-A fearful slam!
-You're in trouble now.
-Exhaust
-No Hope
-Shotty Jam
-Flail
-Special Hide
-Pure of Flesh
-A little too close for comfort.
-Pawnch.
-Bone Break
-Take a deep breath to relieve some tension.
-Steel Chair
-Claw Attack
-Foul Ball
-Swoop
-ENEMY ATTACKS
-A boring attack.
-(DASA) No one is safe. Can inflict\#Off-Balance and Fallen.
-Drop Kick
-Holiday Slam
-Behold, the power of Hell.
-does his Buster Punches!
-A flaming fist to the face!
-Nom nom nom
-An extended kick.
-Watch out watch out WATCH OUT!
-A lightning fast slash guaranteed to go first.
-Return to Earth
-Stops the opponent midair!
-Breathe In
-Blood Punch
-Tiger Suplex
-Augustus sprays
-A big chomp
-Gasoline Spew
-Grope the enemy
-Receive the signal and become divine.
-Wake-Up Call
-Preparation for devastation.
-Decapitate
-Better watch out.
-Stomp a mudhole in your ass.
-A glare
-Basto Swing Damage
-Deer Horn
-Buffalo Charge!
-Confused?
-Piledriver
-Only a real looney could cackle like this.
-Do you even know what sport you're playing?\#Inflicts bleed on hit, but disarms you.
-Wild Strike!
-Spray
-Triple Fireball
-Do Nothing
-Hollywood Hustle
-Knuckle Breaker
-Tantrum
-An empowering song.
-Eye Gouge
-Leg Clamp
-Grab Tibby
-Paddle
-Denier Fist
-Spin Tibby 'round and 'round to hit all enemies in\#a crowd. Deals severe damage to Tibby.
-Wilbur's Inferno
-Paralyzing Bite
-<anti fail>.\#<Motion Action = 5>
-Dispense the contents of your stomach on their face.
-Meat toss.
-Speak the lanuage of flames.
-Pulverizer Fist
-Fried Skin
-Basto Slam Damage
-Pistol Ready
-Tastes like cherry soda.
-A testament to the brutality of baseball. Can stun\#an opponent, but only if it connects.
-Big slice
-Laugh
-Grope
-Stretch that bod, get limber!
-Blow some exhaust in your enemies\#face, it can be painful to the eyes.
-Oil Shower
-Jeremy Prepare
-Send them to the clouds.
-SP Drain
-Kill Signal
-A successful weapon steal.
-Out of Control!
-Damages enemy
-Burn, baby, burn.
-Corps Crasher
-Enter a furious trance and lose control.\#Fury will subside after three turns, or if smacked.
-Oops...
-Show them how pissed you are.
-300
-A vicious series of talon slashes.
-Channel Power (2 Sat)
-A simple yet decisive display of carnage.
-Bully
-strikes with his stunner!
-Blade Retrieval
-Space case
-An evasive maneuver. Applies Dodged and gains\#50 TP. Can only be used while Solid.
-Ram
-You'll find this one quite shocking.
-Shoots at you!
-Paralyze Breath
-An Australian classic.
-Howling Gyser
-Pump Up
-An attack that looks like a malfunction.
-Tibby Toss
-Five-fingered demise.
-Winded Curse
-Channel Power (3 Sat)
-Send him to Hell!
-Open wide.
-Joel's coming in like a cannonball!
-Hand Slash
-Eerie Stare
-A demotivating song.
-Shag (Enemy)
-Psycho Kick
-Core Fireball
-Attacks two random enemies.
-Poison Bite
-Run away
-Bleed Chord
-Mikhail Boost (DEF)
-Skill #2 will be used when you select\#the Guard command.
-Double Thumb Jab
-Builds up for a devastating assault.
-An unhealing song.
-Buff Curse
-Shove
-Charge Up (Borislav)
-Packing heat in the most literal way.
-Pray
-Bite (Borislav)
-The ultimate headache.\#No one has ever survived this technique.
-A straight shot with the palm.
-Lash
-Sweep
-Basto Slam
-Confidence in the face of danger can be one\#of the most unnerving things.
-done.
-Dual Attack
-Feed
-Heal Curse
-One gash for every member!
-A big smile.
-Tenderize the ground to relieve some stress.\#Recovers around 40 SP.
-Deep Poison Bite
-performs his Holiday Slam!
-Rando Stab (Will)
-A one and a two!
-Talk mad trash.
-Rest but for birds.
-Bark
-Power Fist (Borislav)
-Classic bullying technique.\#Can set an opponent off-balance.
-A blow from the left.
-<one animation>.\#<Motion Action = 5>
-Don't hurt him...
-Yoke up
-What goes up...
-Boomerang Toss
-Foul Ball Fail
-Uppercut
-Jaw Grinder
-Nom nom nom.
-Slice 'n' Dice
-Realization
-*Gremory* gets his flame on.
-Brain Chop
-Wide Slash
-Chop his head off.
-Hydraulic Foot
-Joel Stroke
-At this point, it's already over.
-Bring Down the Thunder
-Anaconda Prepare
-You feel weird just watching this.
-Gear Up
-Double Joust
-A big hand clamp
-Electric Claw
-Taste Blood
-Pipe Joust
-Dirt Kick
-Trash Talk
-Moment of truth.
-Clip Dump
-smoke bomb
-Double Bite
-The wolfs blast
-Rando Bomb
-Paralyze Stare
-Take a deep, painful breath. Restores much HP,\#but makes you Winded.
-Bottle Throw
-Rag Maggot Bite
-In the face of hopelessness there is always...
-A uniquely avian technique
-Flying Bat
-Hock a bloody loogie in their eyes to inflict\#blindness. They can't hit what they can't see.
-Ouch...
-Hook Kick
-Hide
-Does nothing.
-Party Stance
-Glare
-kick dirt in the eyes of the enemy
-Arrow
-<!-- File: states -->
-Hidden Hit Rate
-Secondary Threshold
-Stacheless
-Tertiary Threshold
-Alive
-Rearm Lock
-Bellow Threshold
-Swelter
-State #1 will be automatically added when\#HP reaches 0.\#\#<popup hide add>\#<popup hide rem>\#<popup hide dur>
-Hidden Prio
-Hidden DePrio
-KO'ed fake
-<!-- File: troops -->
-<!-- File: weapons -->
-<!-- File: system -->
-Unknown
-Desperation
-Fire
-Rough
-Holy
-Horseplay
-Rags
-Ponchos
-Pants
-Censer
-Neu Style
-Wraps
-Dozing
-Airborne
-Slice
-Peckings
-Bite
-Crushing
-Songs
-Advisory
-Blades
-Loving
-Jewelry
-Neckwear
-Gentle
-Animal
-Physical
-Punjabi Poke
-Nude
-Jerseys
-Basic
-Coat
-Dark
-Electric
-Seduction
-Draw
-Batting
-Crystals
-Materials
-Absorb
-Pierce
-Slash
-Hat
-Bloodletting
-Critters
-Kat
-Killer Moves
-Heavy Armor
-Dance
-Bullet
-<!-- File: scripts -->
-の
- R
- E
-れ
-え
-ヂ
-squish step
-英数
-$Alex in rags drop
-Ｂ
-ヒ
-ó
-キ
-ｍ
-バ
-Ｅ
-ば
-ā
-ネ
-Å
-$Alex Inf. Drop
-bob normal
-Ì
-buff
-ノ
-dirt echo
-Conrad huh
-bleep
-immune
-ウ
-Ｙ
-YEA-TargetManager
-Ŵ
-M
-は
-ベ
-l
-ß
-や
-オ
-シ
-タ
-ツ
-ボ
-ラ
-YEA-EnemyHPBars
-$Alex Inf. Jump 2
-j
-ヅ
-YEA-CommandEquip
-づ
-YEA-BattleSystem-FTB
-Y
- Z
-PoisonSwamp
-o
-Ｉ
-ん
-Bow
-ぁ
-ザ
-Skill3
-$Alex in rags jump head down
-メ
-＜
-YEA-BattleCommandList
-Common event calls exceeded the limit.
-D
-à
-w
-#{sym}=
-Z
-$Alex and Joel walk
- N
-á
-ü
-ホ
-%1.2f%%
-$KENT Kent Jump Ka
-í
-Ü
-ル
-ž
- I
-é
-ぱ
-ス
-ギ
-ィ
-ぢ
-ュ
-mapID- 
-カ
-Ｆ
-r
-YEA-LunaticObjects
-$Alex Inf. Jump
- O
-Forest1
-$BOB Bob Fall
-と
-ū
-ォ
-Liam-LisaCoreMove
-Ｎ
-e
-な
-サ
-ッ
-bottle echo
-t
-Ý
-ぉ
-ロ
-Ö
-ã
-x
-Knock
-Lava
-$Alex Inf.
-ī
-カナ
-ヨ
-け
-$Alex Inf. 4
-lcm outfit for situation is 
-YEA-BattleEngine
-Water1
-YEA-VictoryAftermath
-Ø
-Ｖ
-lcmPlatformEventsToggle
-YSE - Basic Module
-\e
-î
-Û
-DirtField
-ÿ
-ダ
-モ
-Salt must have at least 2 characters.
-ä
-YEA-MessageSystem
-YEA-AdjustLimits
-y
-コ
- X
-DEFAULT
+<!>Ignore Entry<#>Classes: 6
+<command list>\#<command name: skill 898>\#skill list\#defend\#items\#</command list>
+<!>Ignore Entry<#>Classes: 7
+<command list>\#<command name: skill 850>\#skill list\#defend\#</command list>
+<!>Ignore Entry<#>Map: 241
+\et[0015]¡La carne\#de la vida!
+<!>Ignore Entry<#>Scripts: 3
 Player's starting position is not set.
-Ｓ
-m
-v
-ろ
-Book1
-YEA-ClassSystem
-lcmFollowerToggle
-ｆ
-š
-W
-change to walk
-ゔ
-keep skills
-NEGATIVE
-Ａ
-ご
-か
-Ｋ
- Y
-ｓ
-:%s
-Help description used for custom switch 1.
-ヲ
-決定
-YEA-CommandParty
-the kent bat
-Verdana
-Desert
-b
-slosh
-ｄ
-Ｘ
-Ｄ
-ズ
-ク
-Â
-つ
-ù
-き
-Ｚ
-H
-ま
-POSITIVE
-め
-$Alex and Joel jump
-ョ
-\e}
-s
-alex endless
-ふ
-vgasys
-Rustle
-DoubleX RMVXA Percentage Addon to YEA-EnemyHPBars
-ō
-｜
-$KENT Kent Jump Bat
-Decision2
-U
-$Alex in rags
-Cliff
-む
-\eC[7]
-YEA-CombatLogDisplay
-Lava1
-ざ
-ら
-セ
-alex default
-ô
-E
-ｒ
-alex and joel
-ì
-し
-ぅ
-$Joel Miller1
-alex inf. dying
-absorbed
-YEA-CommandAutobattle
-grass
-squeak
-ａ
-YEA-JPManager
-ひ
-$KENT Kent Fall Bat
-ぷ
-rope echo
-Custom Variable 1
-よ
-i
-YSE-PatchSystem
-ゃ
-A
-bottle
-#{dir}/#{filename}.#{ext}
-Ｒ
-ゾ
-ｊ
- P
-だ
-CRITICAL
-Cancel2
-ð
-Ship
-ｅ
-あ
-ゴ
-＄
-Ĳ
-て
-ド
-ñ
-YEA-AreaofEffect
-ヘ
-Î
-$Alex in rags jumps
-ゼ
-プ
-べ
-tibby dobs
-ｕ
-＞
-ガ
-\e>\eC[6]%s\eC[0]\e<\elb
-う
-Custom Text
- K
-Chime2
-Ï
-PLAYSOUND
-Œ
--%s 
- L
-グ
- eventID- 
-$KENT Tibby Walk
-text
-Damage3
-Ñ
-ｇ
- T
-Ë
-ŵ
-ペ
-weakness
-ち
-R
-\eC[17]\eC[0] 
-を
-lcmEventMovementToggle
-resistant
-$Alex in rags head down
-ぺ
- U
-ゅ
- S
-å
-Ｐ
-alex quiet
-DURSTATE
-ぼ
-で
-ATSMOSE
-g
-alex inf.
-パ
- ? 0 : 1},#{$2},#{$3}\]
-かな
-Ŷ
-Ｇ
-Ū
-こ
-Courier
-げ
-Custom Variable 2
-ヤ
-V
-ö
-ｈ
-さ
-Arial
-no zoom
-ú
-YEA-PartySystem
-ピ
-ヴ
-Ō
-ミ
-\eANIMATION\[#{$1.upcase == 
-お
-ｌ
-œ
-ワ
-ŷ
-SKILL LIST
-Ê
-$Joel Miller5
-è
-$BOB Bob Jump
-a
-Ｕ
- Q
-\eI[%d]
-ヮ
-\e{
-Skill2
-Custom Switch 1
-Ô
-み
-エ
-Ｈ
-が
- F
-û
-Ā
-Õ
-ぽ
-ト
-ｙ
-ゲ
-Š
-Balloon
-Help description used for custom switch 2.
-Q
-z
-ェ
-the kent ka
-$KENT Kent Fall Ka
-Lava2
-L
-Ä
-Unique phrase must have at least 1 character.
-c
-Shadow
-ｚ
-Custom Name
-EQUIP
-C
- J
-Ｑ
-YEA-AntiFailMessage
-ム
-wood echo
-ン
-デ
-YSE-BasicModule
-ヌ
-n
-p
-Ｃ
-B
-æ
-G
-　
-state
-h
-change to dash
-Earth5
-ｐ
-YEA-AceMenuEngine
-Ú
- M
-$KENT Tibby Jump
-ｉ
-ず
-Æ
-z8x8273ac
-abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789
- G
-Ｊ
-じ
-ソ
-s class to class 10 while preserving the actor
-Wasteland
-ｋ
-YEA-CoreEngine
-I
-Custom Switch 2
-Ž
-Ð
-Þ
-ほ
-$KENT Tibby Fall
-+%s 
-YEA-InputComboSkills
-f
-チ
-リ
-q
-N
-ý
-cl
-Hammer
-YEA-CastAnimations
-shopkeeper
-Ó
-く
-び
-lcmSeparateDashingToggle
-+%s
-õ
-ぃ
-critical
-ë
-ATTACK
-Ã
-ｏ
-ｗ
-SUBCLASS LIST
-わ
-alex inf. crawling
-ど
-ね
-そ
-ぬ
-end phase
-Dirt
-Snowfield
-テ
-ぜ
-Ē
-り
-none
-ē
-Impact
-J
-user32
--%s
-ADDSTATE
-F
-OK
-っ
-É
-ハ
-ĳ
-ナ
-ユ
-ジ
-down
-P
-V [%04d-%04d]
-X
-â
-\eATSMOSE\[#{num}\]
-ゥ
-ニ
-イ
-T
+Common event calls exceeded the limit.
+<!>Ignore Entry<#>Scripts: 31
  A
-ï
-misslisa
-MessageBox
-×%s
-ゎ
-REMSTATE
-squish echo
-$BOB Bob Walk
-Ç
-Page
-ポ
-☆
-ぎ
-VCR OSD Mono
-ê
-Grassland
-へ
-lcmScriptToggle
-Ò
-ぇ
-k
-YEA-SystemOptions
-Í
-ø
-せ
-レ
-Á
-マ
-ｎ
-ア
-ケ
-Ÿ
-ｃ
-K
-O
-フ
-S [%04d-%04d]
- H
-ぐ
-Ｌ
-ç
-ぶ
-Ｏ
-～
-ｑ
-ぴ
-$KENT Kent Walk Ka
- V
-Chime1
-NOTEXT
-u
-Ù
-ｔ
-$Alex Inf. 3
-$Alex Inf. Drop 2
-DEFEND
-ょ
  B
-S
-ビ
-up
-Help description used for custom variable 1.
-ぞ
-È
-Ｔ
-ャ
- W
-た
-Ī
-ブ
-ゆ
-も
-Ｗ
-ァ
-ｂ
-＋
-%s
  C
  D
-ò
-ｖ
-る
-MK-WindowOpacity
-#{key}=
-keep skill
-Help description used for custom variable 2.
+ E
+ F
+ G
+ H
+ I
+ J
+ K
+ L
+ M
+ N
+ O
+ P
+ Q
+ R
+ S
+ T
+ U
+ V
+ W
+ X
+ Y
+ Z
+<!>Ignore Entry<#>Scripts: 45
+Balloon
+<!>Ignore Entry<#>Scripts: 50
+Shadow
+<!>Ignore Entry<#>Scripts: 51
+Wasteland
+DirtField
+Desert
+Lava1
+Lava2
+Snowfield
 Clouds
-す
-$KENT Kent Walk Bat
-に
-＾
-Ｍ
-þ
-alex inf. quiet
-い
-ITEMS
-PX
+PoisonSwamp
+Forest1
+Cliff
+Lava
+Grassland
+Ship
+<!>Ignore Entry<#>Scripts: 54
+\e{
+\e}
+<!>Ignore Entry<#>Scripts: 80
+B
+D
+E
+a
+b
+c
+e
+G
+H
+J
+f
+g
+h
+i
+j
+K
+M
+N
+O
+k
+l
+m
+n
+o
+Q
+S
+p
+q
+r
+s
+t
+U
+V
+W
+u
+v
+w
+x
+y
+z
+Page
+OK
+Á
+É
+Í
+Ó
+Ú
+á
+é
+í
+ó
+ú
 À
+È
+Ì
+Ò
+Ù
+à
+è
+ì
+ò
+ù
+Â
+Ê
+Î
+Ô
+Û
+â
+ê
+î
+ô
+û
+Ä
+Ë
+Ï
+Ö
+Ü
+ä
+ë
+ï
+ö
+ü
+Ā
+Ē
+Ī
+Ō
+Ū
+ā
+ē
+ī
+ō
+ū
+Ã
+Å
+Æ
+Ç
+Ð
+ã
+å
+æ
+ç
+ð
+Ñ
+Õ
+Ø
+Š
+Ŵ
+ñ
+õ
+ø
+š
+ŵ
+Ý
+Ŷ
+Ÿ
+Ž
+Þ
+ý
+ÿ
+ŷ
+ž
+þ
+Ĳ
+Œ
+ĳ
+œ
+ß
+い
+う
+え
+お
+が
+ぎ
+ぐ
+げ
+ご
+か
+き
+く
+け
+こ
+ざ
+じ
+ず
+ぜ
+ぞ
+さ
+し
+す
+せ
+そ
+だ
+ぢ
+づ
+で
+ど
+た
+ち
+つ
+て
+と
+ば
+び
+ぶ
+べ
+ぼ
+な
+に
+ぬ
+ね
+の
+ぱ
+ぴ
+ぷ
+ぺ
+ぽ
+は
+ひ
+ふ
+へ
+ほ
+ぁ
+ぃ
+ぅ
+ぇ
+ぉ
+ま
+み
+む
+め
+も
+っ
+ゃ
+ゅ
+ょ
+ゎ
+や
+ゆ
+よ
+わ
+ん
+～
+☆
+ら
+り
+る
+れ
+ろ
+ゔ
+を
+カナ
+決定
+ア
+イ
+ウ
+エ
+オ
+ガ
+ギ
+グ
+ゲ
+ゴ
+カ
+キ
+ク
+ケ
+コ
+ザ
+ジ
+ズ
+ゼ
+ゾ
+サ
+シ
+ス
+セ
+ソ
+ダ
+ヂ
+ヅ
+デ
+ド
+タ
+チ
+ツ
+テ
+ト
+バ
+ビ
+ブ
+ベ
+ボ
+ナ
+ニ
+ヌ
+ネ
+ノ
+パ
+ピ
+プ
+ペ
+ポ
+ハ
+ヒ
+フ
+ヘ
+ホ
+ァ
+ィ
+ゥ
+ェ
+ォ
+マ
+ミ
+ム
+メ
+モ
+ッ
+ャ
+ュ
+ョ
+ヮ
+ヤ
+ユ
+ヨ
+ワ
+ン
+ラ
+リ
+ル
+レ
+ロ
+ヴ
+ヲ
+英数
+ａ
+ｂ
+ｃ
+ｄ
+ｅ
+ｆ
+ｇ
+ｈ
+ｉ
+ｊ
+ｋ
+ｌ
+ｍ
+ｎ
+ｏ
+ｐ
+ｑ
+ｒ
+ｓ
+ｔ
+ｕ
+ｖ
+ｗ
+ｙ
+＾
+ｚ
+｜
+＄
+＋
+＜
+＞
+かな
+<!>Ignore Entry<#>Scripts: 97
+S [%04d-%04d]
+V [%04d-%04d]
+<!>Ignore Entry<#>Scripts: 126
+Liam-LisaCoreMove
+Earth5
+Hammer
+alex default
+alex and joel
+$Alex in rags
+$Alex in rags jumps
+Rustle
+$Alex in rags drop
+$Alex in rags head down
+$Alex and Joel walk
+$Alex and Joel jump
+$Joel Miller1
+$Joel Miller5
+alex endless
+$Alex in rags jump head down
+alex inf.
+$Alex Inf.
+$Alex Inf. Jump
+$Alex Inf. Drop
+alex quiet
+alex inf. quiet
+alex inf. dying
+$Alex Inf. 3
+$Alex Inf. Jump 2
+$Alex Inf. Drop 2
+alex inf. crawling
+$Alex Inf. 4
+the kent bat
+$KENT Kent Walk Bat
+$KENT Kent Jump Bat
+$KENT Kent Fall Bat
+the kent ka
+$KENT Kent Walk Ka
+$KENT Kent Jump Ka
+$KENT Kent Fall Ka
+tibby dobs
+$KENT Tibby Walk
+$KENT Tibby Jump
+$KENT Tibby Fall
+bob normal
+$BOB Bob Walk
+$BOB Bob Jump
+$BOB Bob Fall
+lcmScriptToggle
+lcmFollowerToggle
+lcmPlatformEventsToggle
+lcmSeparateDashingToggle
+mapID- 
+ eventID- 
+lcmEventMovementToggle
+change to dash
+change to walk
+lcm outfit for situation is 
+<!>Ignore Entry<#>Scripts: 129
+×%s
+<!>Ignore Entry<#>Scripts: 130
+YSE-BasicModule
+cl
+z8x8273ac
+user32
+MessageBox
+abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789
+#{dir}/#{filename}.#{ext}
+YSE-PatchSystem
+YSE - Basic Module
+Salt must have at least 2 characters.
+Unique phrase must have at least 1 character.
+<!>Ignore Entry<#>Scripts: 131
+-%s 
++%s 
++%s
+-%s
+vgasys
+DEFAULT
+CRITICAL
+ADDSTATE
+REMSTATE
+DURSTATE
+POSITIVE
+NEGATIVE
+weakness
+resistant
+immune
+absorbed
+state
+critical
+buff
+no zoom
+down
+up
+YEA-LunaticObjects
+YEA-CastAnimations
+YEA-TargetManager
+<!>Ignore Entry<#>Scripts: 132
+Custom Name
+ATTACK
+SKILL LIST
+SUBCLASS LIST
+DEFEND
+ITEMS
+EQUIP
+Custom Text
+YEA-CombatLogDisplay
+YEA-CommandEquip
+YEA-ClassSystem
+<!>Ignore Entry<#>Scripts: 133
+YEA-InputComboSkills
+Skill2
+Skill3
+\eC[17]\eC[0] 
+\eC[7]
+\eI[%d]
+<!>Ignore Entry<#>Scripts: 134
+YEA-AntiFailMessage
+<!>Ignore Entry<#>Scripts: 135
+MK-WindowOpacity
+<!>Ignore Entry<#>Scripts: 136
+Chime2
+Decision2
+Chime1
+Cancel2
+#{key}=
+#{sym}=
+YEA-MessageSystem
+PX
+\eANIMATION\[#{$1.upcase == 
+ ? 0 : 1},#{$2},#{$3}\]
+\eATSMOSE\[#{num}\]
+ATSMOSE
+PLAYSOUND
+<!>Ignore Entry<#>Scripts: 139
+Dirt
+Knock
+Water1
+grass
+Bow
+slosh
+squeak
+squish step
+bottle
+dirt echo
+wood echo
+rope echo
+bottle echo
+squish echo
+Damage3
+Conrad huh
+<!>Ignore Entry<#>Scripts: 140
+YEA-AceMenuEngine
+<!>Ignore Entry<#>Scripts: 143
+YEA-VictoryAftermath
+bleep
+%1.2f%%
+\e>\eC[6]%s\eC[0]\e<\elb
+YEA-JPManager
+NOTEXT
+YEA-AdjustLimits
+:%s
+<!>Ignore Entry<#>Scripts: 144
+YEA-SystemOptions
+Custom Switch 1
+Help description used for custom switch 1.
+Custom Switch 2
+Help description used for custom switch 2.
+Custom Variable 1
+Help description used for custom variable 1.
+Custom Variable 2
+Help description used for custom variable 2.
+<!>Ignore Entry<#>Scripts: 150
+YEA-AreaofEffect
+<!>Ignore Entry<#>Scripts: 151
+DoubleX RMVXA Percentage Addon to YEA-EnemyHPBars
+<!>Ignore Entry<#>Scripts: 152
+shopkeeper
+Book1
+misslisa
+<!>Ignore Entry<#>Skills: 1
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 2
+Protects user and reduces damage taken.\#Restores some SP.
+Skill #2 will be used when you select\#the Guard command.
+<!>Ignore Entry<#>Skills: 3
+Dual Attack
+Hits an enemy twice!
+<!>Ignore Entry<#>Skills: 4
+Double Attack
+Attacks two random enemies.
+<!>Ignore Entry<#>Skills: 5
+Triple Attack
+Attacks three random enemies.
+<!>Ignore Entry<#>Skills: 6
+Enemy action. Causes enemy to flee from battle.
+<!>Ignore Entry<#>Skills: 7
+Wait
+Does nothing.
+<!>Ignore Entry<#>Skills: 15
+Confusion Song
+Confuses all enemies.
+<!>Ignore Entry<#>Skills: 16
+Sleep Breath
+Puts all enemies to sleep.
+<!>Ignore Entry<#>Skills: 17
+Sleep Pollen
+Puts all enemies to sleep.
+<!>Ignore Entry<#>Skills: 18
+Paralyze Breath
+Paralyzes all enemies.
+<!>Ignore Entry<#>Skills: 19
+Paralyze Stare
+Paralyzes a single enemy.
+<!>Ignore Entry<#>Skills: 20
+Bite
+A big chomp
+<!>Ignore Entry<#>Skills: 21
+Poison Bite
+A big chomp
+<!>Ignore Entry<#>Skills: 22
+Bark
+Stuns all enemies.
+<!>Ignore Entry<#>Skills: 23
+Vampire
+Absorbs enemy's HP.
+<!>Ignore Entry<#>Skills: 24
+Meditate
+Recovers user's HP.
+<!>Ignore Entry<#>Skills: 25
+Paralyzing Bite
+A big chomp
+<!>Ignore Entry<#>Skills: 26
+Break Bottle
+Break a bottle for a nifty sharp weapon!
+<!>Ignore Entry<#>Skills: 27
+Pick weapon up
+Pick it back up!
+<!>Ignore Entry<#>Skills: 28
+Rag Maggot Bite
+A big chomp
+<!>Ignore Entry<#>Skills: 29
+Pick weapon up (No Anim)
+Pick it back up!
+<!>Ignore Entry<#>Skills: 30
+Maggot Bites
+Itty bitty bites from itty bitty mouths.
+<!>Ignore Entry<#>Skills: 31
+Maggot Spit
+Eeeeeeewwwwwwwwwwww.
+<!>Ignore Entry<#>Skills: 32
+Squirm
+Wriggle wriggle.
+<!>Ignore Entry<#>Skills: 33
+Eat Maggots
+Mmmmm.
+<!>Ignore Entry<#>Skills: 39
+Raymund Taste
+Lick
+<!>Ignore Entry<#>Skills: 40
+Double Bite
+Someone's hungry.
+<!>Ignore Entry<#>Skills: 41
+Deep Poison Bite
+A big chomp
+<!>Ignore Entry<#>Skills: 42
+Gas Blast
+Unleash your foul odor unto the world.
+<!>Ignore Entry<#>Skills: 43
+Gearing Up for Chomp
+Open wide.
+<!>Ignore Entry<#>Skills: 44
+Gas Blast (Single Target)
+Unleash your foul odor unto the world.
+<!>Ignore Entry<#>Skills: 49
+Reform
+Reforms.
+<!>Ignore Entry<#>Skills: 50
+Encourage 2
+Give your team some much needed motivation.
+<!>Ignore Entry<#>Skills: 51
+Pick Throw
+Richie's signature.
+<!>Ignore Entry<#>Skills: 52
+Jaw Grinder
+Ouch.
+<!>Ignore Entry<#>Skills: 53
+Slice 'n' Dice (Lester)
+Three slashes, hot and ready!
+<!>Ignore Entry<#>Skills: 55
+Flame Burst
+A blast of fire that burns everyone.
+<!>Ignore Entry<#>Skills: 56
+Blade Retrieval
+A sucker punch maneuver to take back their weapon.
+<!>Ignore Entry<#>Skills: 57
+Brandish
+Everyone's getting nicked by this.
+<!>Ignore Entry<#>Skills: 58
+Deadly Stab
+A precarious shank aimed for the vitals.
+<!>Ignore Entry<#>Skills: 59
+Prepare
+You know what happens next...
+<!>Ignore Entry<#>Skills: 60
+Joel Throw
+Joel's coming in like a cannonball!
+<!>Ignore Entry<#>Skills: 61
+Joel Stroke
+You feel weird just watching this.
+<!>Ignore Entry<#>Skills: 62
+Joel Shield
+Don't hurt him...
+<!>Ignore Entry<#>Skills: 63
+Slice 'n' Dice
+Three slashes, hot and ready!
+<!>Ignore Entry<#>Skills: 64
+Hand Slash
+Rip them apart.
+<!>Ignore Entry<#>Skills: 65
+Fire Punch
+A flaming fist to the face!
+<!>Ignore Entry<#>Skills: 66
+Electric Claw
+Crackle slash!
+<!>Ignore Entry<#>Skills: 67
+Charge Claws
+Get juiced before tearing them apart.
+<!>Ignore Entry<#>Skills: 68
+Neck Bite
+Nom nom nom.
+<!>Ignore Entry<#>Skills: 69
+Eyes Amongst Us
+<!>Ignore Entry<#>Skills: 70
+Psycho Laugh
+Only a real looney could cackle like this.
+<!>Ignore Entry<#>Skills: 71
+Double Scratch
+A one and a two!
+<!>Ignore Entry<#>Skills: 72
+Pipe Joust
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 73
+Struggle
+This thing's a little heavy...
+<!>Ignore Entry<#>Skills: 74
+Lash
+Crack the whip on a poor fool.
+<!>Ignore Entry<#>Skills: 75
+Tire Swing
+Not your everyday tire swing.
+<!>Ignore Entry<#>Skills: 76
+Friendly Fire Stomp
+Stomp a mudhole in your ass.
+<!>Ignore Entry<#>Skills: 77
+Encourage
+Give your team some much needed motivation.
+<!>Ignore Entry<#>Skills: 78
+Spit Poison
+Dispense the contents of your stomach on their face.
+<!>Ignore Entry<#>Skills: 79
+Demon Eye
+Foresee their demise in your eyes...
+<!>Ignore Entry<#>Skills: 80
+Charge Up
+Gather power for a devastating blast.
+<!>Ignore Entry<#>Skills: 81
+Bring Down the Thunder
+Bring down the wrath of the gods on their bitch asses.
+<!>Ignore Entry<#>Skills: 82
+Spray Water
+Get under cover, 'cause it's about to rain.
+<!>Ignore Entry<#>Skills: 83
+Watery Whap
+Feels like getting slapped by a fish.
+<!>Ignore Entry<#>Skills: 84
+Peck
+A uniquely avian technique
+<!>Ignore Entry<#>Skills: 85
+Unnerving Laugh
+Confidence in the face of danger can be one\#of the most unnerving things.
+<!>Ignore Entry<#>Skills: 86
+Rupturing Stab
+This one cuts deep.
+<!>Ignore Entry<#>Skills: 91
+Anaconda Assault
+Anaconda's pulling out all the stops!
+<!>Ignore Entry<#>Skills: 92
+Catapult Christening
+A violent toss of the opponent's helpless form.
+<!>Ignore Entry<#>Skills: 93
+Grab
+Stops the opponent midair!
+<!>Ignore Entry<#>Skills: 94
+The Punch
+Ends lives
+<!>Ignore Entry<#>Skills: 95
+See no hope
+In the face of hopelessness there is always...
+<!>Ignore Entry<#>Skills: 96
+Meat Signal
+Heals all who hear the sound.
+<!>Ignore Entry<#>Skills: 97
+Meat Hose
+A huge swing to destroy the opposition.
+<!>Ignore Entry<#>Skills: 98
+Kill Signal
+Fills hearts with lust for murder.
+<!>Ignore Entry<#>Skills: 99
+Meat Signal
+Heals all who hear the sound.
+<!>Ignore Entry<#>Skills: 100
+Choirboy's Screach
+Enemy cries
+<!>Ignore Entry<#>Skills: 101
+Gasoline Spew
+Spit highly flammable liquid all over your\#opponent. 
+<!>Ignore Entry<#>Skills: 102
+Friendly Fire Club Strike
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 103
+Twin Fireballs
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 104
+Gasoline Spit
+Spit highly flammable liquid all over your\#opponent. 
+<!>Ignore Entry<#>Skills: 105
+Feed Friend
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 106
+Feed
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 107
+Paddle
+Punish the enemy.
+<!>Ignore Entry<#>Skills: 108
+Shove
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 109
+Infinite Deathmaker
+A huge swing to destroy the opposition.
+<!>Ignore Entry<#>Skills: 110
+Party Stance
+Party mode activate
+<!>Ignore Entry<#>Skills: 111
+Do Nothing
+<!>Ignore Entry<#>Skills: 112
+Bully
+Picks a victim.
+<!>Ignore Entry<#>Skills: 113
+Club Joust
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 114
+RealizationII
+Realize you're in a fight.
+<!>Ignore Entry<#>Skills: 115
+Power Fist
+Builds up for a devastating assault.
+<!>Ignore Entry<#>Skills: 116
+Feel The Hurt
+Hit yourself, let it hurt the more.
+<!>Ignore Entry<#>Skills: 117
+Finger Beam
+A concentration of energy blasted from the finger.
+<!>Ignore Entry<#>Skills: 118
+Pure of Flesh
+Rub meat into your friend.
+<!>Ignore Entry<#>Skills: 119
+Vision of Violance
+Preach of liberation in violance!
+<!>Ignore Entry<#>Skills: 120
+Meat Chant
+No one is anything more or less than meat.
+<!>Ignore Entry<#>Skills: 121
+Visceral Bathe
+Meat toss.
+<!>Ignore Entry<#>Skills: 122
+Power Fist (Danger)
+Builds up for a devastating assault.
+<!>Ignore Entry<#>Skills: 123
+Double Joust
+Strike one, strike two! They're out!
+<!>Ignore Entry<#>Skills: 124
+Aikido Stance
+Makes you hard to grasp!
+<!>Ignore Entry<#>Skills: 125
+Boxer's Stance
+Prevents easy knockouts!
+<!>Ignore Entry<#>Skills: 126
+B-Ball Bash
+What goes around comes around!
+<!>Ignore Entry<#>Skills: 127
+Screams of the Past
+Their bodies are still, but their voices are ceaseless.
+<!>Ignore Entry<#>Skills: 128
+Crystal Spew
+One whiff of this, and it's game over...
+<!>Ignore Entry<#>Skills: 129
+Crystal Spear
+Stabs at your heart.
+<!>Ignore Entry<#>Skills: 130
+X Slice
+Damages the enemy, twice.
+<!>Ignore Entry<#>Skills: 131
+Breathe In
+Take a deep breath to relieve some tension.
+<!>Ignore Entry<#>Skills: 132
+Drop Kick
+A double foot press to the chest!
+<!>Ignore Entry<#>Skills: 133
+Bellucci Buster
+Chriss's signature move. You won't get up after\#this one.
+<!>Ignore Entry<#>Skills: 134
+Feed (Lester)
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 135
+Double Finger Beam
+Two muthafuckin lasers!
+<!>Ignore Entry<#>Skills: 136
+Spit
+The ultimate disrespect.
+<!>Ignore Entry<#>Skills: 137
+Stretch
+Stretch that bod, get limber!
+<!>Ignore Entry<#>Skills: 138
+Hiss
+Show them how pissed you are.
+<!>Ignore Entry<#>Skills: 139
+Tenderize
+Pulverize their flesh.
+<!>Ignore Entry<#>Skills: 140
+Blood Spit
+The ultimate disrespect made\#even more disrespectful.
+<!>Ignore Entry<#>Skills: 141
+Gear Up for Bone Snap
+Locked on.
+<!>Ignore Entry<#>Skills: 142
+Boomerang Toss
+An Australian classic
+<!>Ignore Entry<#>Skills: 143
+Boomerang Combo
+An Australian classic.
+<!>Ignore Entry<#>Skills: 144
+Double Thumb Jab
+Aim for the eyes!
+<!>Ignore Entry<#>Skills: 145
+Thumb Stab
+A piercing blow with a thumb.
+<!>Ignore Entry<#>Skills: 146
+Infinite Hypnosis
+Stare into the spiral... embrace the cycle.
+<!>Ignore Entry<#>Skills: 147
+Boxer's Rushdown
+A modern martial art.
+<!>Ignore Entry<#>Skills: 148
+Power Clothesline
+No one is safe.
+<!>Ignore Entry<#>Skills: 150
+Executioner Slam
+Leaves an Alex-shaped hole in the ground.
+<!>Ignore Entry<#>Skills: 151
+Friendly Fire Club Strike
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 152
+Fire Spit
+Speak the lanuage of flames.
+<!>Ignore Entry<#>Skills: 153
+ENEMY ATTACKS
+<!>Ignore Entry<#>Skills: 154
+Grin
+<!>Ignore Entry<#>Skills: 155
+Grope
+Grope the enemy
+<!>Ignore Entry<#>Skills: 156
+Yell
+Enemy cries
+<!>Ignore Entry<#>Skills: 157
+Cry
+Enemy cries
+<!>Ignore Entry<#>Skills: 158
+Glare
+Enemy realizes he's outnumbered.
+<!>Ignore Entry<#>Skills: 159
+Blood cough
+Cough up blood
+<!>Ignore Entry<#>Skills: 160
+Realization
+Enemy realizes he's outnumbered.
+<!>Ignore Entry<#>Skills: 161
+Flail
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 162
+Rage build!
+Enemy realizes he's outnumbered.
+<!>Ignore Entry<#>Skills: 163
+Bottle Throw
+A strong attack against one enemy.
+<!>Ignore Entry<#>Skills: 164
+Petroleum Firebomb
+Deals fire damage to all enemies.
+<!>Ignore Entry<#>Skills: 165
+Slice
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 166
+Solid Punch
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 167
+Big Swing
+Deals fire damage to all enemies.
+<!>Ignore Entry<#>Skills: 168
+Pick Swing
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 169
+Liquor Swig
+Drink 'em up.
+<!>Ignore Entry<#>Skills: 170
+Anaconda Assault 2
+Anaconda's pulling out all the stops!
+<!>Ignore Entry<#>Skills: 171
+Eat
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 172
+Hair slick
+<!>Ignore Entry<#>Skills: 173
+Slice
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 174
+Big slice
+Damages enemy
+<!>Ignore Entry<#>Skills: 175
+Fireball
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 176
+Club Strike
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 177
+Shoot
+Damages the enemy.
+Shoots at you!
+<!>Ignore Entry<#>Skills: 178
+Cool Pose
+Makes you feel like you're cool,\#but you're really not.
+<!>Ignore Entry<#>Skills: 179
+Hair whip
+Damages the enemy.
+The hair whips at you!
+<!>Ignore Entry<#>Skills: 180
+Bottle Throw
+A strong attack against one enemy.
+<!>Ignore Entry<#>Skills: 181
+Scythe Slash
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 182
+Reignite
+Anaconda gets his flame on.
+<!>Ignore Entry<#>Skills: 183
+Spear Slash
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 184
+Breath of Life (1)
+A breath of fresh air to get them back in order.
+<!>Ignore Entry<#>Skills: 185
+Breath of Life Heal
+<!>Ignore Entry<#>Skills: 186
+Helicopter Kick
+'Round and 'round it goes...
+<!>Ignore Entry<#>Skills: 187
+Leg Clamp
+Slam those heels on their throat.
+<!>Ignore Entry<#>Skills: 188
+Crowd Slash
+Crackle slash!
+<!>Ignore Entry<#>Skills: 189
+Reignite (Gremory)
+*Gremory* gets his flame on.
+<!>Ignore Entry<#>Skills: 190
+Self-Flagellation
+Blood for blood!
+<!>Ignore Entry<#>Skills: 191
+Choke Rush
+Get that throat!
+<!>Ignore Entry<#>Skills: 192
+Eerie Stare
+A little too close for comfort.
+<!>Ignore Entry<#>Skills: 193
+Blood Heal
+Tastes like cherry soda.
+<!>Ignore Entry<#>Skills: 194
+Basto Swing
+Watch out watch out WATCH OUT!
+<!>Ignore Entry<#>Skills: 195
+Basto Slam
+Watch out watch out WATCH OUT!
+<!>Ignore Entry<#>Skills: 196
+Basto Swing Damage
+<!>Ignore Entry<#>Skills: 197
+Basto Slam Damage
+<!>Ignore Entry<#>Skills: 198
+Wilbur Feed
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 199
+Noxious Fireball
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 200
+Noxious Breath
+Speak the lanuage of flames.
+<!>Ignore Entry<#>Skills: 201
+Wilbur's Inferno
+done.
+<!>Ignore Entry<#>Skills: 202
+Wilbur's Curse
+Behold, the power of Hell.
+<!>Ignore Entry<#>Skills: 203
+Paralysis Curse
+<!>Ignore Entry<#>Skills: 204
+Debuff Curse
+<!>Ignore Entry<#>Skills: 205
+Winded Curse
+<!>Ignore Entry<#>Skills: 206
+Pissed Curse
+<!>Ignore Entry<#>Skills: 207
+Heal Curse
+<!>Ignore Entry<#>Skills: 208
+Buff Curse
+<!>Ignore Entry<#>Skills: 209
+Limber Curse
+<!>Ignore Entry<#>Skills: 210
+Solid Curse
+<!>Ignore Entry<#>Skills: 211
+Wilbur Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 212
+Scorpion Sting
+Better watch out.
+<!>Ignore Entry<#>Skills: 213
+Scorpion Pinch
+Snip snip!
+<!>Ignore Entry<#>Skills: 214
+Sparkler Slash
+Slice with a chance of burning!
+<!>Ignore Entry<#>Skills: 215
+Cord Lash
+Crack the whip on a poor fool.
+<!>Ignore Entry<#>Skills: 216
+Magnifying Glass Burn
+Burn, baby, burn.
+<!>Ignore Entry<#>Skills: 217
+Quick Draw
+A lightning fast slash guaranteed to go first.
+<!>Ignore Entry<#>Skills: 218
+Wide Slash
+One gash for every member!
+<!>Ignore Entry<#>Skills: 219
+Gainer
+A quick kick with a chance to make you fall.
+<!>Ignore Entry<#>Skills: 220
+Shock Strike
+Damages the enemy.
+strikes with his stunner!
+<!>Ignore Entry<#>Skills: 221
+Fried Skin
+Shock 'em black!
+<!>Ignore Entry<#>Skills: 222
+Firearchy
+Everyone is fired!
+<!>Ignore Entry<#>Skills: 223
+Triple Fireball
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 224
+Force Gear
+Get them pumped up!
+<!>Ignore Entry<#>Skills: 225
+Drilled
+A boring attack.
+<!>Ignore Entry<#>Skills: 226
+Heal Chord
+A healing song.
+<!>Ignore Entry<#>Skills: 227
+Bleed Chord
+An unhealing song.
+<!>Ignore Entry<#>Skills: 228
+Buff Chord
+An empowering song.
+<!>Ignore Entry<#>Skills: 229
+Debuff Chord
+A demotivating song.
+<!>Ignore Entry<#>Skills: 230
+Symphonic Bliss
+A totally kickass song.
+<!>Ignore Entry<#>Skills: 231
+Tune Violin
+Get those strings in order.
+<!>Ignore Entry<#>Skills: 232
+Talon Rush
+A vicious series of talon slashes.
+<!>Ignore Entry<#>Skills: 233
+Beak Stab
+A uniquely avian technique
+<!>Ignore Entry<#>Skills: 234
+Eye Gouge
+Ouch...
+<!>Ignore Entry<#>Skills: 235
+Swoop
+Claws for everyone!
+<!>Ignore Entry<#>Skills: 236
+Shriek
+An assault on the ears.
+<!>Ignore Entry<#>Skills: 237
+Roost
+Rest but for birds.
+<!>Ignore Entry<#>Skills: 238
+Divebomb
+a tackle
+<!>Ignore Entry<#>Skills: 239
+Channel Power (3 Sat)
+Receive the signal and become divine.
+<!>Ignore Entry<#>Skills: 240
+Channel Power (2 Sat)
+Receive the signal and become divine.
+<!>Ignore Entry<#>Skills: 241
+Channel Power (1 Sat)
+Receive the signal and become divine.
+<!>Ignore Entry<#>Skills: 242
+Eye Beam
+A concentration of energy blasted from the eye.
+<!>Ignore Entry<#>Skills: 243
+Power Fist (Borislav)
+Builds up for a devastating assault.
+<!>Ignore Entry<#>Skills: 244
+Charge Up (Borislav)
+Gather power for a devastating blast.
+<!>Ignore Entry<#>Skills: 246
+Intimidation
+Watch me shank bruv!
+<!>Ignore Entry<#>Skills: 247
+Salt in the Eyes
+A crying shame...
+<!>Ignore Entry<#>Skills: 248
+Pistol Aim
+Gun.
+<!>Ignore Entry<#>Skills: 249
+Pistol Ready
+Gun?
+<!>Ignore Entry<#>Skills: 250
+Pistol FIRE
+GUN!
+<!>Ignore Entry<#>Skills: 251
+No Hope
+At this point, it's already over.
+<!>Ignore Entry<#>Skills: 252
+Softener Hook
+Pawnch.
+<!>Ignore Entry<#>Skills: 253
+Catapult Christening (Pete)
+A violent toss of the opponent's helpless form.
+<!>Ignore Entry<#>Skills: 254
+Bat Steal (Pete)
+Gimme that shit!
+<!>Ignore Entry<#>Skills: 255
+Bat Steal Success
+A successful weapon steal.
+<!>Ignore Entry<#>Skills: 256
+Bat Steal Fail
+An unsuccessful weapon steal.
+<!>Ignore Entry<#>Skills: 257
+Anaconda's Inferno
+done.
+<!>Ignore Entry<#>Skills: 258
+Triple Bottle
+Combo breaker!
+<!>Ignore Entry<#>Skills: 259
+Shag (Enemy)
+<!>Ignore Entry<#>Skills: 260
+Core Fireball
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 265
+ENEMY ATTACKS!!!!
+<!>Ignore Entry<#>Skills: 266
+Tiger Suplex
+A fearful belly to back slam!
+<!>Ignore Entry<#>Skills: 267
+Mongolian Chop
+A double chop to the neck
+<!>Ignore Entry<#>Skills: 268
+Wizard Poke
+A poke at your vitals.
+<!>Ignore Entry<#>Skills: 269
+Pray
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 270
+Eat
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 271
+Stomp
+Stomp a mudhole in your ass.
+<!>Ignore Entry<#>Skills: 272
+Kick
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 273
+Gator Clamp
+A big hand clamp
+<!>Ignore Entry<#>Skills: 274
+Chop
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 275
+smoke bomb
+<!>Ignore Entry<#>Skills: 276
+Scratch
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 277
+Exhaust
+Blow some exhuast in your enemies\#face, it can be painful to the eyes.
+<!>Ignore Entry<#>Skills: 278
+Ram
+Slam into the enemy.
+<!>Ignore Entry<#>Skills: 279
+Out of Control!
+Deals fire damage to all enemies.
+<!>Ignore Entry<#>Skills: 280
+Stall Out
+Stomp a mudhole in your ass.
+<!>Ignore Entry<#>Skills: 281
+Confused?
+<!>Ignore Entry<#>Skills: 282
+Apologizes
+<!>Ignore Entry<#>Skills: 283
+Exhaust
+Blow some exhaust in your enemies\#face, it can be painful to the eyes.
+<!>Ignore Entry<#>Skills: 284
+Grasp
+A big hand clamp
+Whales on you!
+<!>Ignore Entry<#>Skills: 285
+Laugh
+<!>Ignore Entry<#>Skills: 286
+Ramble
+<!>Ignore Entry<#>Skills: 287
+Hide
+Protects user and reduces damage taken.
+<!>Ignore Entry<#>Skills: 288
+Cross Chop
+A double chop to the neck
+<!>Ignore Entry<#>Skills: 289
+Tsunami Driver
+A fearful belly to back slam!
+<!>Ignore Entry<#>Skills: 290
+Peer
+A glare
+<!>Ignore Entry<#>Skills: 291
+Knife Hand
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 292
+Hook Kick
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 293
+Sweep
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 294
+Deer Horn
+A poke at your vitals.
+<!>Ignore Entry<#>Skills: 295
+Heaven's Fist
+A raining fist from above.
+<!>Ignore Entry<#>Skills: 317
+Back Rub
+A loving back massage...
+<!>Ignore Entry<#>Skills: 322
+Steel Chair
+A fearful chair slam!
+<!>Ignore Entry<#>Skills: 323
+Brain Chop
+brain chop
+<!>Ignore Entry<#>Skills: 324
+Power Bomb
+A fearful slam!
+<!>Ignore Entry<#>Skills: 325
+Cosmic Chop
+brain chop
+<!>Ignore Entry<#>Skills: 326
+Poison Mist
+<!>Ignore Entry<#>Skills: 327
+Cinderblock
+A fearful chair slam!
+<!>Ignore Entry<#>Skills: 329
+Howling Gyser
+The wolfs blast
+<!>Ignore Entry<#>Skills: 330
+Buffalo Charge!
+a tackle
+<!>Ignore Entry<#>Skills: 331
+Stiff Arm
+A stiff push
+<!>Ignore Entry<#>Skills: 332
+Brust Fire
+A burst of bullets
+<!>Ignore Entry<#>Skills: 333
+Smile
+A big smile.
+<!>Ignore Entry<#>Skills: 334
+Wild Strike!
+a lame looking slap type thing.
+<!>Ignore Entry<#>Skills: 336
+Hollywood Hustle
+A series of wild strikes.
+performs his Hollywood Hustle!
+<!>Ignore Entry<#>Skills: 337
+Lost in thought
+Space case
+<!>Ignore Entry<#>Skills: 338
+Seriously?
+Space case
+<!>Ignore Entry<#>Skills: 339
+Think
+Space case
+<!>Ignore Entry<#>Skills: 340
+Piledriver
+A fearsome slam!
+<!>Ignore Entry<#>Skills: 341
+Dirt Kick
+kick dirt in the eyes of the enemy
+<!>Ignore Entry<#>Skills: 342
+Holiday Slam
+A fearful slam!
+performs his Holiday Slam!
+<!>Ignore Entry<#>Skills: 343
+Atlanta Slam
+A fearful slam!
+performs his Atlanta Slam!
+<!>Ignore Entry<#>Skills: 344
+Trash Talk
+Talk mad trash.
+<!>Ignore Entry<#>Skills: 345
+Block
+Defend yourself
+<!>Ignore Entry<#>Skills: 346
+Block
+Defend yourself
+is defending herself...
+<!>Ignore Entry<#>Skills: 347
+Arrow
+A swift arrow
+<!>Ignore Entry<#>Skills: 348
+Corps Crasher
+A fearful slam!
+<!>Ignore Entry<#>Skills: 349
+Trash Talk
+Talk mad trash.
+<!>Ignore Entry<#>Skills: 350
+Stefan Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 351
+Anaconda Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 352
+Arnold Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 372
+X Chop
+A fearful X chop
+<!>Ignore Entry<#>Skills: 373
+Joyous Fist
+A raining fist from above.
+<!>Ignore Entry<#>Skills: 383
+Aim
+Space case.
+<!>Ignore Entry<#>Skills: 384
+Claw Attack
+Slice and dice!
+<!>Ignore Entry<#>Skills: 385
+Taste Blood
+Restores HP to one ally.
+<!>Ignore Entry<#>Skills: 386
+Taste
+Lick
+<!>Ignore Entry<#>Skills: 387
+Ironbody
+Defend yourself
+<!>Ignore Entry<#>Skills: 388
+Familiar Song
+<!>Ignore Entry<#>Skills: 389
+Scared
+Talk mad trash.
+<!>Ignore Entry<#>Skills: 390
+Run away
+<!>Ignore Entry<#>Skills: 391
+Horrified
+<!>Ignore Entry<#>Skills: 392
+Tackle
+a tackle
+<!>Ignore Entry<#>Skills: 393
+Pump Up
+Hit yourself and go nuts!
+<!>Ignore Entry<#>Skills: 394
+Defend Friend
+<!>Ignore Entry<#>Skills: 395
+Yoke up
+Defend yourself
+<!>Ignore Entry<#>Skills: 396
+Graveyard Bomb
+Send him to Hell!
+<!>Ignore Entry<#>Skills: 397
+Decapitate
+Chop his head off.
+<!>Ignore Entry<#>Skills: 481
+Hydraulic Foot
+The weight of a tank pressing down on you.
+<!>Ignore Entry<#>Skills: 482
+Calamity Claw
+Five-fingered demise.
+<!>Ignore Entry<#>Skills: 483
+Oil Shower
+Someone's got a leak.
+<!>Ignore Entry<#>Skills: 484
+Thunderstorm
+You'll find this one quite shocking.
+<!>Ignore Entry<#>Skills: 485
+Spark Spit
+An attack that looks like a malfunction.
+<!>Ignore Entry<#>Skills: 486
+Full Charge
+Need a little juice...
+<!>Ignore Entry<#>Skills: 487
+Windpipe Crusher
+Will be hard to breathe after this one.
+<!>Ignore Entry<#>Skills: 488
+Pulverizer Fist
+Your face was in the way.
+<!>Ignore Entry<#>Skills: 489
+Charge
+Need a little juice...
+<!>Ignore Entry<#>Skills: 490
+Chest Burst
+Packing heat in the most literal way.
+<!>Ignore Entry<#>Skills: 491
+Borislav Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 492
+Power Down
+Outta gas...
+<!>Ignore Entry<#>Skills: 493
+Bite (Borislav)
+A big chomp
+<!>Ignore Entry<#>Skills: 494
+Glare (Borislav)
+Enemy realizes he's outnumbered.
+<!>Ignore Entry<#>Skills: 495
+Poison Bite (Borislav)
+A big chomp
+<!>Ignore Entry<#>Skills: 497
+Inspect
+Making sure everything is in order.
+<!>Ignore Entry<#>Skills: 498
+No one likes being pointed at.
+<!>Ignore Entry<#>Skills: 499
+Aim Down
+You're in trouble now.
+<!>Ignore Entry<#>Skills: 500
+Shotgun Load
+Preparation for devastation.
+<!>Ignore Entry<#>Skills: 501
+Shotty Blast
+Joel's gun would never do this.
+<!>Ignore Entry<#>Skills: 502
+Shotty Jam
+Joel's gun would never do this.
+<!>Ignore Entry<#>Skills: 503
+Flame Burst
+Packing heat in the most literal way.
+<!>Ignore Entry<#>Skills: 504
+Flame Sweep
+Spread the wildfire.
+<!>Ignore Entry<#>Skills: 505
+Chopper Slash
+This is the end.
+<!>Ignore Entry<#>Skills: 506
+Cranium Crusher
+<!>Ignore Entry<#>Skills: 507
+Jeremy Prepare
+Moment of truth.
+<!>Ignore Entry<#>Skills: 508
+Chopper Crush
+This is the end.
+<!>Ignore Entry<#>Skills: 509
+Floyd Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 510
+Launching Uppercut
+Send them to the clouds.
+<!>Ignore Entry<#>Skills: 511
+Return to Earth
+What goes up...
+<!>Ignore Entry<#>Skills: 512
+Spray
+A real sight for sore eyes.
+<!>Ignore Entry<#>Skills: 513
+Observe
+Watch it all transpire.
+<!>Ignore Entry<#>Skills: 514
+Command
+Tell these dipshits what to do!
+<!>Ignore Entry<#>Skills: 515
+Wake-Up Call
+Snap out of it, dumbass!
+<!>Ignore Entry<#>Skills: 516
+Super Spray
+A real sight for sore eyes.
+<!>Ignore Entry<#>Skills: 517
+Defend Friend
+Keep that moron safe!
+<!>Ignore Entry<#>Skills: 518
+Davy Prepare
+Burn, baby, BURN!
+<!>Ignore Entry<#>Skills: 519
+Davy Fireball
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 521
+Practiced wrist fling.
+<!>Ignore Entry<#>Skills: 522
+Backwards thrust.
+<!>Ignore Entry<#>Skills: 523
+Focused thrust.
+<!>Ignore Entry<#>Skills: 524
+An extended kick.
+<!>Ignore Entry<#>Skills: 529
+Refuel
+Gas 'er up!
+<!>Ignore Entry<#>Skills: 531
+Mikhail Boost (ATK)
+Give him your power.
+<!>Ignore Entry<#>Skills: 532
+Mikhail Boost (DEF)
+Give him your power.
+<!>Ignore Entry<#>Skills: 533
+Mikhail Boost (MAT)
+Give him your power.
+<!>Ignore Entry<#>Skills: 534
+Mikhail Boost (MDF)
+Give him your power.
+<!>Ignore Entry<#>Skills: 535
+Mikhail Boost (AGI)
+Give him your power.
+<!>Ignore Entry<#>Skills: 536
+Mikhail Boost (MP)
+Give him your power.
+<!>Ignore Entry<#>Skills: 537
+Psycho Chop
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 538
+Psycho Kick
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 539
+Psycho Stomp
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 540
+SP Drain
+Slurrrrrrrp.
+<!>Ignore Entry<#>Skills: 541
+Double Eye Beam
+A blast from the corneas to your ass.
+<!>Ignore Entry<#>Skills: 542
+Purple Flair
+Deals fire damage to one enemy.
+<!>Ignore Entry<#>Skills: 543
+Mikhail Prepare
+Ready to wreck your world.
+<!>Ignore Entry<#>Skills: 544
+Breath of Life (2)
+A breath of fresh air to get them back in order.
+<!>Ignore Entry<#>Skills: 545
+Load and Aim
+You're in trouble now.
+<!>Ignore Entry<#>Skills: 559
+Punch
+When in doubt, punch it out. \#Has a chance to restore a small amount of SP.
+<!>Ignore Entry<#>Skills: 561
+Bludgeon
+Hit 'em hard!
+<!>Ignore Entry<#>Skills: 562
+A strong swing sure to knock your \#opponent out of the park... if it hits.
+<!>Ignore Entry<#>Skills: 563
+Three Strikes
+One, two, three strikes, you're out!\#Beat fallen opponents into the ground.
+<!>Ignore Entry<#>Skills: 564
+Glare
+If looks could kill, they'd be dead twice over.\#Can make an opponent feel weird or wary.
+<!>Ignore Entry<#>Skills: 565
+Foul Ball
+A testament to the brutality of baseball. Can stun\#an opponent, but only if it connects.
+<!>Ignore Entry<#>Skills: 566
+Flying Bat
+Do you even know what sport you're playing?\#Inflicts bleed on hit, but disarms you.
+<!>Ignore Entry<#>Skills: 567
+Anger Management
+Tenderize the ground to relieve some stress.\#Recovers around 40 SP.
+<!>Ignore Entry<#>Skills: 568
+Grab Tibby
+This will hurt you a lot more than it will hurt me.\#Enables usage of Tibby-related attacks.
+<!>Ignore Entry<#>Skills: 569
+Tibby Toss
+Launch Tibby like a missile at one opponent.\#High chance to stun. Also stuns and damages Tibby.
+<!>Ignore Entry<#>Skills: 570
+Tibby Twirl
+Spin Tibby 'round and 'round to hit all enemies in\#a crowd. Deals severe damage to Tibby.
+<!>Ignore Entry<#>Skills: 571
+THE KENT UNARMED--
+<!>Ignore Entry<#>Skills: 572
+Punch
+When in doubt, punch it out. \#Has a chance to restore a small amount of SP.
+socks 'em in the jaw!
+<!>Ignore Entry<#>Skills: 573
+Shove
+Classic bullying technique. Can set an opponent \#off-balance. Chance to disarm armed enemies.
+<!>Ignore Entry<#>Skills: 574
+Hock Loogie
+The ultimate disrespect. Whoever this hits will\#feel nasty, but they might become enraged.
+<!>Ignore Entry<#>Skills: 575
+Nutcracker
+The tried and true ball-buster.\#Has a low chance to stun. Don't rely on it.
+<!>Ignore Entry<#>Skills: 576
+Tantrum
+Enter a furious trance and lose control.\#Fury will subside after three turns, or if smacked.
+<!>Ignore Entry<#>Skills: 577
+Rearm
+Pick that shit up!
+<!>Ignore Entry<#>Skills: 578
+Catharsis
+<!>Ignore Entry<#>Skills: 579
+Shove
+Classic bullying technique.\#Can set an opponent off-balance.
+<!>Ignore Entry<#>Skills: 580
+Nutcracker
+The tried and true ball-buster.\#Has a low chance to stun. Don't rely on it.
+<!>Ignore Entry<#>Skills: 581
+Foul Ball Connect
+Score!
+<!>Ignore Entry<#>Skills: 582
+Foul Ball Fail
+Oops...
+<!>Ignore Entry<#>Skills: 591
+Knockout Roulette
+A simple yet decisive display of carnage.
+<!>Ignore Entry<#>Skills: 592
+Left Jab
+A blow from the left.
+<!>Ignore Entry<#>Skills: 593
+Right Jab
+A blow from the right.
+<!>Ignore Entry<#>Skills: 594
+Uppercut
+A blow from down under.
+<!>Ignore Entry<#>Skills: 595
+Jab Combo
+(SSA) The ol' one-two-three.
+<!>Ignore Entry<#>Skills: 596
+Boxer's Stance
+Prevents easy knockouts.\#Increased defense and TP gain.
+<!>Ignore Entry<#>Skills: 597
+Knuckle Breaker
+(ADAS) An illegal move in boxing, but all is fair \#in the Franchise. Disarms Armed opponents.
+<!>Ignore Entry<#>Skills: 598
+Launching Uppercut
+(ASDD) Send them to the clouds. Launches the \#target into the air, but misses often.
+<!>Ignore Entry<#>Skills: 599
+Blood Punch
+(SSDA) Hit them so hard their blood comes out.\#Deals a small amount of recoil damage.
+<!>Ignore Entry<#>Skills: 600
+Blood Punch Penalty
+Ouch.
+<!>Ignore Entry<#>Skills: 601
+Back Off
+An evasive maneuver. Applies Dodged and gains\#50 TP. Can only be used while Solid.
+<!>Ignore Entry<#>Skills: 602
+Power Clothesline
+(DASA) No one is safe. Can inflict \#Off-Balance and Fallen.
+<!>Ignore Entry<#>Skills: 603
+Carnage Whirl
+(SDDS) The unholy matrimony of a tornado and \#bloody fists. Applies Off-Balance to the user.
+<!>Ignore Entry<#>Skills: 604
+Danger Special
+Prepare for true brutality. \#Grants use of Migraine Maker. Removes Solid.
+<!>Ignore Entry<#>Skills: 605
+Migraine Maker
+The ultimate headache. \#No one has ever survived this technique.
+<!>Ignore Entry<#>Skills: 607
+Flail
+A weak punch. Builds 10 TP.
+<!>Ignore Entry<#>Skills: 608
+Blood Spit
+Hock a bloody loogie in their eyes to inflict \#blindness. They can't hit what they can't see.
+<!>Ignore Entry<#>Skills: 609
+Solid Guard
+Defend yourself. Grants Solid temporarily, reducing\#all damage taken for one turn.
+<!>Ignore Entry<#>Skills: 610
+Deep Exhale
+Take a deep, painful breath. Restores much HP,\#but makes you Winded.
+<!>Ignore Entry<#>Skills: 611
+Gear Up
+This is your last chance. Show them you are still\#standing. Grants use of Denier Fist.
+<!>Ignore Entry<#>Skills: 612
+Denier Fist
+Refuse to surrender. End their life.
+<!>Ignore Entry<#>Skills: 613
+Enter NOiP
+We're not done yet.
+<!>Ignore Entry<#>Skills: 800
+Rando Bomb (Will)
+Send him to Hell!
+<!>Ignore Entry<#>Skills: 801
+Rando Stab (Floyd)
+Stabs at your heart.
+<!>Ignore Entry<#>Skills: 803
+Rando Bomb
+Send him to Hell!
+<!>Ignore Entry<#>Skills: 804
+Rando Buster
+Buster Punches
+does his Buster Punches!
+<!>Ignore Entry<#>Skills: 805
+Rando Stab (Will)
+Stabs at your heart.
+<!>Ignore Entry<#>Skills: 806
+Clip Dump
+A burst of bullets
+<!>Ignore Entry<#>Skills: 807
+Stall
+Space case
+<!>Ignore Entry<#>Skills: 809
+Bone Break
+done.
+<!>Ignore Entry<#>Skills: 810
+Heart Squeeze
+done.
+<!>Ignore Entry<#>Skills: 811
+Devastating Chomp
+done.
+<!>Ignore Entry<#>Skills: 814
+Practiced wrist fling.
+<!>Ignore Entry<#>Skills: 815
+Backwards thrust.
+<!>Ignore Entry<#>Skills: 816
+Focused thrust.
+<!>Ignore Entry<#>Skills: 817
+An extended kick.
+<!>Ignore Entry<#>Skills: 851
+Practiced wrist fling.
+<!>Ignore Entry<#>Skills: 852
+Backwards thrust.
+<!>Ignore Entry<#>Skills: 853
+Focused thrust.
+<!>Ignore Entry<#>Skills: 854
+An extended kick.
+<!>Ignore Entry<#>Skills: 870
+Glass Breaker Backfire
+That's what you get for playing with broken glass.
+<!>Ignore Entry<#>Skills: 877
+T. Edge Penalty
+Didn't your mother tell you not to play with knives?
+<!>Ignore Entry<#>Skills: 907
+Ingest 2
+Nom nom nom
+<!>Ignore Entry<#>Skills: 910
+Glass Shard Recoil
+That's what you get for playing with broken glass.
+<!>Ignore Entry<#>Skills: 931
+No style. Only pure violence.
+<!>Ignore Entry<#>Skills: 932
+A straight shot with the palm.
+<!>Ignore Entry<#>Skills: 933
+Backwards thrust.
+<!>Ignore Entry<#>Skills: 934
+An extended gut kick.
+<!>Ignore Entry<#>Skills: 951
+Tiger Suplex
+A fearful belly to back slam!
+<!>Ignore Entry<#>Skills: 952
+Jab Combo
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 953
+Poison Mist
+<!>Ignore Entry<#>Skills: 954
+Glare
+Enemy realizes he's outnumbered.
+<!>Ignore Entry<#>Skills: 955
+Scratch
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 956
+Punch
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 957
+The Punch
+Ends lives
+<!>Ignore Entry<#>Skills: 958
+Special Hide
+SPECIAL HIDE FOR USE IN CROWD FIGHT
+<!>Ignore Entry<#>Skills: 959
+Shove
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 960
+Wizard Poke
+A poke at your vitals.
+<!>Ignore Entry<#>Skills: 961
+Tackle
+a tackle
+<!>Ignore Entry<#>Skills: 962
+Slice
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 963
+Kick
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 964
+Bully
+Picks a victim.
+<!>Ignore Entry<#>Skills: 965
+Solid Punch
+Damages the enemy.
+<!>Ignore Entry<#>Skills: 966
+Claw Attack
+Slice and dice!
+<!>Ignore Entry<#>Skills: 986
+200
+<!>Ignore Entry<#>Skills: 987
+Cranium Crusher
+done.
+<!>Ignore Entry<#>Skills: 988
+Augustus sprays
+Revive animation.
+<!>Ignore Entry<#>Skills: 989
+Receive the scent
+Smell the sweet scent of life.
+<!>Ignore Entry<#>Skills: 990
+150
+<!>Ignore Entry<#>Skills: 991
+50
+<!>Ignore Entry<#>Skills: 992
+120
+<!>Ignore Entry<#>Skills: 993
+300
+<!>Ignore Entry<#>Skills: 994
++50
+<!>Ignore Entry<#>Skills: 995
+70 Bleed
+<!>Ignore Entry<#>Skills: 996
+Makes you hard to grasp!
+<!>Ignore Entry<#>Skills: 997
+Mind game chain
+<!>Ignore Entry<#>Skills: 998
+Tenchi Nage
+Throws an enemy
+<!>Ignore Entry<#>Skills: 999
+Jab Combo
+Damages the enemy.
+<!>Ignore Entry<#>States: 1
+State #1 will be automatically added when\#HP reaches 0.\#\#<popup hide add>\#<popup hide rem>\#<popup hide dur>
+<!>Ignore Entry<#>States: 10
+Alive
+<!>Ignore Entry<#>States: 22
+Bellow Threshold
+<!>Ignore Entry<#>States: 67
+Hidden Prio
+<!>Ignore Entry<#>States: 68
+Hidden DePrio
+<!>Ignore Entry<#>States: 69
+Secondary Threshold
+<!>Ignore Entry<#>States: 70
+Tertiary Threshold
+<!>Ignore Entry<#>States: 75
+Swelter
+<!>Ignore Entry<#>States: 76
+KO'ed fake
+<!>Ignore Entry<#>States: 90
+Hidden Hit Rate
+<!>Ignore Entry<#>States: 94
+Stacheless
+<!>Ignore Entry<#>States: 107
+Rearm Lock
+<!>Ignore Entry<#>System: 1
+Rags
+Nude
+Coat
+Hat
+Jewelry
+Wraps
+Bullet
+Neckwear
+Ponchos
+Pants
+Materials
+Crystals
+Jerseys
+Censer
+<!>Ignore Entry<#>System: 2
+Physical
+Absorb
+Fire
+Heavy Armor
+Pierce
+Slice
+Airborne
+Crushing
+Holy
+Dark
+Gentle
+Rough
+Loving
+Animal
+Basic
+Unknown
+Electric
+Slash
+Bloodletting
+Bite
+<!>Ignore Entry<#>System: 3
+Killer Moves
+Dozing
+Seduction
+ Punjabi Poke
+Songs
+Peckings
+Advisory
+Blades
+Dance
+Draw
+Kat
+Critters
+Batting
+Horseplay
+Neu Style
+Desperation

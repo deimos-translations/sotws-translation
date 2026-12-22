@@ -1,0 +1,549 @@
+<!>ID<#>275
+<!>NAME<#>Scrawny Davy
+Scrawny Davy<#>Тощий Дэви
+<!>ID<#>279
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>280
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>281
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>282
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>283
+<!>NAME<#>Lab Creep
+Lab Creep<#>Лабораторный монстр
+<!>ID<#>290
+<!>NAME<#>No One in Particular
+No One in Particular<#>Никто особенный
+<!>ID<#>291
+<!>NAME<#>No One in Particular
+No One in Particular<#>Никто особенный
+<!>ID<#>292
+<!>NAME<#>No One in Particular
+No One in Particular<#>Никто особенный
+<!>ID<#>297
+<!>NAME<#>Kein Felton
+Kein Felton<#>Кейн Фелтон
+<!>ID<#>298
+<!>NAME<#>Howard Al-Azif
+Howard Al-Azif<#>Говард аль-Азиф
+<!>ID<#>299
+<!>NAME<#>The Tenderizer
+The Tenderizer<#>Размягчитель
+<!>ID<#>300
+<!>NAME<#>Zill Rachmanov
+Zill Rachmanov<#>Зилл Рахманов
+<!>ID<#>301
+<!>NAME<#>Li'l Beezy Dreams
+Li'l Beezy Dreams<#>Лил Бизи Дримс
+<!>ID<#>302
+<!>NAME<#>Conrad Windthorn
+Conrad Windthorn<#>Конрад Вайндторн
+<!>ID<#>303
+<!>NAME<#>Birch Obsidian
+Birch Obsidian<#>Бёрч Обсидиан
+<!>ID<#>304
+<!>NAME<#>Quincy and Quebec Earheart
+Quincy and Quebec Earheart<#>Куинси и Квебек Эрхарт
+<!>ID<#>307
+<!>NAME<#>Donovan Whitehouse
+Donovan Whitehouse<#>Донован Уайтхаус
+<!>ID<#>308
+<!>NAME<#>Donovan Whitehouse
+Donovan Whitehouse<#>Донован Уайтхаус
+<!>ID<#>309
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>310
+<!>NAME<#>Salt Crab
+Salt Crab<#>Солевой краб
+<!>ID<#>311
+<!>NAME<#>Donovan Whitehouse
+Donovan Whitehouse<#>Донован Уайтхаус
+<!>ID<#>313
+<!>NAME<#>Salt Crab
+Salt Crab<#>Солевой краб
+<!>ID<#>314
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>316
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>317
+<!>NAME<#>Salt Crab
+Salt Crab<#>Солевой краб
+<!>ID<#>319
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>320
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>321
+<!>NAME<#>Salt Crab
+Salt Crab<#>Солевой краб
+<!>ID<#>323
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>325
+<!>NAME<#>Salt Cart
+Salt Cart<#>Солевая тежелка
+<!>ID<#>326
+<!>NAME<#>Salt Cart
+Salt Cart<#>Солевая тежелка
+<!>ID<#>327
+<!>NAME<#>Salt Cart
+Salt Cart<#>Солевая тежелка
+<!>ID<#>328
+<!>NAME<#>Salt Crab
+Salt Crab<#>Солевой краб
+<!>ID<#>329
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>330
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>331
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>332
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>335
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>336
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>337
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>338
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>339
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>340
+<!>NAME<#>Tibby Dobs
+Tibby Dobs<#>Тибби Добс
+<!>ID<#>341
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>342
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>343
+<!>NAME<#>Geen Jean
+Geen Jean<#>Гин Джин
+<!>ID<#>344
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>345
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>346
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>347
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>349
+<!>NAME<#>Pete Harper
+Pete Harper<#>Пит Харпер
+<!>ID<#>350
+<!>NAME<#>Mathew Harper
+Mathew Harper<#>Мэтью Харпер
+<!>ID<#>351
+<!>NAME<#>Boy Trent
+Boy Trent<#>Бой Трент
+<!>ID<#>352
+<!>NAME<#>Risky Richmond
+Risky Richmond<#>Риски Ричмонд
+<!>ID<#>353
+<!>NAME<#>Rister Syrup
+Rister Syrup<#>Ристер Сироп
+<!>ID<#>354
+<!>NAME<#>Sholo Liberty
+Sholo Liberty<#>Шоло Либерти
+<!>ID<#>356
+<!>NAME<#>Fecal Rusher
+Fecal Rusher<#>Фекальный бегун
+<!>ID<#>357
+<!>NAME<#>Bronson Irons
+Bronson Irons<#>Бронсон Айронс
+<!>ID<#>358
+<!>NAME<#>Rag Maggot
+Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>359
+<!>NAME<#>Multifold
+Multifold<#>Мультискладка
+<!>ID<#>360
+<!>NAME<#>Francis Peteywheat
+Francis Peteywheat<#>Фрэнсис Питиуит
+<!>ID<#>361
+<!>NAME<#>Francis Peteywheat
+Francis Peteywheat<#>Фрэнсис Питиуит
+<!>ID<#>362
+<!>NAME<#>Arnold Shpitz
+Arnold Shpitz<#>Арнольд Шпиц
+<!>ID<#>363
+<!>NAME<#>Clark Cunningham
+Clark Cunningham<#>Кларк Каннингем
+<!>ID<#>364
+<!>NAME<#>Bepe Stormer
+Bepe Stormer<#>Бепе Штормер
+<!>ID<#>365
+<!>NAME<#>Kein Felton
+Kein Felton<#>Кейн Фелтон
+<!>ID<#>366
+<!>NAME<#>Howard Al-Azif
+Howard Al-Azif<#>Говард аль-Азиф
+<!>ID<#>367
+<!>NAME<#>The Tenderizer
+The Tenderizer<#>Размягчитель
+<!>ID<#>368
+<!>NAME<#>Zill Rachmanov
+Zill Rachmanov<#>Зилл Рахманов
+<!>ID<#>369
+<!>NAME<#>Li'l Beezy Dreams
+Li'l Beezy Dreams<#>Лил Бизи Дримс
+<!>ID<#>370
+<!>NAME<#>Conrad Windthorn
+Conrad Windthorn<#>Конрад Вайндторн
+<!>ID<#>371
+<!>NAME<#>Birch Obsidian
+Birch Obsidian<#>Бёрч Обсидиан
+<!>ID<#>372
+<!>NAME<#>Quincy and Quebec Earheart
+Quincy and Quebec Earheart<#>Куинси и Квебек Эрхарт
+<!>ID<#>374
+<!>NAME<#>Floyd Burnside
+Floyd Burnside<#>Флойд Бёрнсайд
+<!>ID<#>375
+<!>NAME<#>Floyd Burnside
+Floyd Burnside<#>Флойд Бёрнсайд
+<!>ID<#>376
+<!>NAME<#>Floyd Burnside
+Floyd Burnside<#>Флойд Бёрнсайд
+<!>ID<#>378
+<!>NAME<#>Jeremy Denkins
+Jeremy Denkins<#>Джереми Денкинс
+<!>ID<#>380
+<!>NAME<#>Jeremy Denkins
+Jeremy Denkins<#>Джереми Денкинс
+<!>ID<#>382
+<!>NAME<#>Slim Hartmann
+Slim Hartmann<#>Слим Хартманн
+<!>ID<#>384
+<!>NAME<#>Slim Hartmann
+Slim Hartmann<#>Слим Хартманн
+<!>ID<#>385
+<!>NAME<#>Slim Hartmann
+Slim Hartmann<#>Слим Хартманн
+<!>ID<#>388
+<!>NAME<#>Slim
+Slim<#>Слим
+<!>ID<#>389
+<!>NAME<#>Slim
+Slim<#>Слим
+<!>ID<#>390
+<!>NAME<#>Something in the Dark
+Something in the Dark<#>Что-то во тьме
+<!>ID<#>392
+<!>NAME<#>Avatar of Decay
+Avatar of Decay<#>Отражение увядания
+<!>ID<#>393
+<!>NAME<#>Avatar of Decay
+Avatar of Decay<#>Отражение увядания
+<!>ID<#>394
+<!>NAME<#>Channel 88
+Channel 88<#>Канал 88
+<!>ID<#>395
+<!>NAME<#>Channel 88
+Channel 88<#>Канал 88
+<!>ID<#>396
+<!>NAME<#>Avatar of Decay
+Avatar of Decay<#>Отражение увядания
+<!>ID<#>397
+<!>NAME<#>Joel
+Joel<#>Джоэл
+<!>ID<#>398
+<!>NAME<#>Geen
+Geen<#>Гин
+<!>ID<#>399
+<!>NAME<#>Salt
+Salt<#>Солевой
+<!>ID<#>401
+<!>NAME<#>Raymund Ripe
+Raymund Ripe<#>Рэймонд Райп
+<!>ID<#>402
+<!>NAME<#>Raymund Ripe
+Raymund Ripe<#>Рэймонд Райп
+<!>ID<#>404
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>405
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>406
+<!>NAME<#>Carlton Guiles
+Carlton Guiles<#>Карлтон Гилс
+<!>ID<#>407
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>408
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>409
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>410
+<!>NAME<#>Carlton Guiles
+Carlton Guiles<#>Карлтон Гилс
+<!>ID<#>411
+<!>NAME<#>Cormack Rex
+Cormack Rex<#>Кормак Рекс
+<!>ID<#>412
+<!>NAME<#>Muffin
+Muffin<#>Маффин
+<!>ID<#>413
+<!>NAME<#>Eli Trackstar
+Eli Trackstar<#>Эли Трэкстар
+<!>ID<#>414
+<!>NAME<#>Ygor Melody
+Ygor Melody<#>Игор Мелодичный
+<!>ID<#>415
+<!>NAME<#>Barry Twister
+Barry Twister<#>Барри Твистер
+<!>ID<#>416
+<!>NAME<#>Torque Homer
+Torque Homer<#>Торк Гомер
+<!>ID<#>417
+<!>NAME<#>Torque Homer
+Torque Homer<#>Торк Гомер
+<!>ID<#>418
+<!>NAME<#>Barry Twister
+Barry Twister<#>Барри Твистер
+<!>ID<#>419
+<!>NAME<#>Olathian Giant Scorpion
+Olathian Giant Scorpion<#>Олейтский гигантский скорпион
+<!>ID<#>420
+<!>NAME<#>Olathian Colossal Scorpion
+Olathian Colossal Scorpion<#>Олейтский колоссальный скорпион
+<!>ID<#>422
+<!>NAME<#>Arch
+Arch<#>Арч
+<!>ID<#>423
+<!>NAME<#>August
+August<#>Август
+<!>ID<#>424
+<!>NAME<#>Dusty
+Dusty<#>Пыльный
+<!>ID<#>425
+<!>NAME<#>Earnest
+Earnest<#>Искренний
+<!>ID<#>426
+<!>NAME<#>Rowdy
+Rowdy<#>Буйный
+<!>ID<#>427
+<!>NAME<#>Sniffler
+Sniffler<#>Нюхач
+<!>ID<#>428
+<!>NAME<#>Chandler Sinclair
+Chandler Sinclair<#>Чендлер Синклер
+<!>ID<#>429
+<!>NAME<#>Kirk Fuseman
+Kirk Fuseman<#>Кирк Фьюзман
+<!>ID<#>430
+<!>NAME<#>Rutherford Headstrong
+Rutherford Headstrong<#>Руттерфорд Крепкоголовый
+<!>ID<#>431
+<!>NAME<#>Kirk Fuseman
+Kirk Fuseman<#>Кирк Фьюзман
+<!>ID<#>432
+<!>NAME<#>El Kobra
+El Kobra<#>Эль Кобра
+<!>ID<#>433
+<!>NAME<#>El Kobra
+El Kobra<#>Эль Кобра
+<!>ID<#>434
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>435
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>436
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>437
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>439
+<!>NAME<#>Georgy Hernandez
+Georgy Hernandez<#>Джорджи Хернандез
+<!>ID<#>440
+<!>NAME<#>Georgy Hernandez
+Georgy Hernandez<#>Джорджи Хернандез
+<!>ID<#>442
+<!>NAME<#>Georgy Hernandez
+Georgy Hernandez<#>Джорджи Хернандез
+<!>ID<#>443
+<!>NAME<#>Georgy Hernandez
+Georgy Hernandez<#>Джорджи Хернандез
+<!>ID<#>445
+<!>NAME<#>Maximus Bull
+Maximus Bull<#>Максимус Булл
+<!>ID<#>446
+<!>NAME<#>Krishna Ishmael
+Krishna Ishmael<#>Кришна Ишмаэль
+<!>ID<#>447
+<!>NAME<#>Geronimo Phantasmata
+Geronimo Phantasmata<#>Джеронимо Фантазмата
+<!>ID<#>448
+<!>NAME<#>Spence Mack
+Spence Mack<#>Спенс Отче
+<!>ID<#>449
+<!>NAME<#>Tingles The Clown
+Tingles The Clown<#>Клоун Тинглс
+<!>ID<#>450
+<!>NAME<#>Onion Ploom
+Onion Ploom<#>Онион Плум
+<!>ID<#>451
+<!>NAME<#>Spanks Star
+Spanks Star<#>Спэнкс Стар
+<!>ID<#>452
+<!>NAME<#>The Unspoken One
+The Unspoken One<#>Безмолвный
+<!>ID<#>453
+<!>NAME<#>Carrot Tail
+Carrot Tail<#>Кэррот Тейл
+<!>ID<#>454
+<!>NAME<#>Wallaby Whitaker
+Wallaby Whitaker<#>Уоллоби Уитекер
+<!>ID<#>455
+<!>NAME<#>Prizmik
+Prizmik<#>Призмик
+<!>ID<#>456
+<!>NAME<#>Prizmik
+Prizmik<#>Призмик
+<!>ID<#>457
+<!>NAME<#>Prizmik
+Prizmik<#>Призмик
+<!>ID<#>458
+<!>NAME<#>Phone
+Phone<#>Телефон
+<!>ID<#>459
+<!>NAME<#>Phone
+Phone<#>Телефон
+<!>ID<#>461
+<!>NAME<#>Tok Bim
+Tok Bim<#>Ток Бим
+<!>ID<#>462
+<!>NAME<#>Loyd Basilisk
+Loyd Basilisk<#>Лойд Василиск
+<!>ID<#>463
+<!>NAME<#>Rusty Davidson
+Rusty Davidson<#>Расти Дэвидсон
+<!>ID<#>464
+<!>NAME<#>Shurik Caukaz
+Shurik Caukaz<#>Шурик Кауказ
+<!>ID<#>465
+<!>NAME<#>Gin Hanks
+Gin Hanks<#>Джин Хэнкс
+<!>ID<#>466
+<!>NAME<#>Laser Eye Guy
+Laser Eye Guy<#>Лазерноглазый парень
+<!>ID<#>467
+<!>NAME<#>Jason Pike
+Jason Pike<#>Джейсон Пайк
+<!>ID<#>468
+<!>NAME<#>Laser Eye Guy
+Laser Eye Guy<#>Лазерноглазый парень
+<!>ID<#>469
+<!>NAME<#>Gin Hanks
+Gin Hanks<#>Джин Хэнкс
+<!>ID<#>470
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>471
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>472
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>473
+<!>NAME<#>The Doctor
+The Doctor<#>Доктор
+<!>ID<#>474
+<!>NAME<#>The Doctor
+The Doctor<#>Доктор
+<!>ID<#>476
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>477
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>479
+<!>NAME<#>Aron Richter
+Aron Richter<#>Арон Рихтер
+<!>ID<#>480
+<!>NAME<#>The Doctor
+The Doctor<#>Доктор
+<!>ID<#>482
+<!>NAME<#>Hugo Leopardi
+Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>485
+<!>NAME<#>Serjio Oman
+Serjio Oman<#>Серхио Оман
+<!>ID<#>486
+<!>NAME<#>Barny Kettle
+Barny Kettle<#>Барни Чайник
+<!>ID<#>487
+<!>NAME<#>Karl Siege
+Karl Siege<#>Карл Сидж
+<!>ID<#>488
+<!>NAME<#>Chance Sassy
+Chance Sassy<#>Ченс Сэсси
+<!>ID<#>489
+<!>NAME<#>Chao Bree
+Chao Bree<#>Чао Бри
+<!>ID<#>490
+<!>NAME<#>Jamie Diggins
+Jamie Diggins<#>Джейми Диггинс
+<!>ID<#>491
+<!>NAME<#>Rins Sagitarius
+Rins Sagitarius<#>Ринс Сагитариус
+<!>ID<#>492
+<!>NAME<#>Rins Sagitarius
+Rins Sagitarius<#>Ринс Сагитариус
+<!>ID<#>494
+<!>NAME<#>El Elephante Vintchenso
+El Elephante Vintchenso<#>Эль Элефанте Винченсо
+<!>ID<#>495
+<!>NAME<#>El Elephante Vintchenso
+El Elephante Vintchenso<#>Эль Элефанте Винченсо
+<!>ID<#>496
+<!>NAME<#>Alex Churchland
+Alex Churchland<#>Алекс Чёрчлэнд
+<!>ID<#>497
+<!>NAME<#>Serjio Oman
+Serjio Oman<#>Серхио Оман
+<!>ID<#>498
+<!>NAME<#>Car
+Car<#>Машина
+<!>ID<#>499
+<!>NAME<#>Car
+Car<#>Машина
+<!>ID<#>500
+<!>NAME<#>Turkey Wing
+Turkey Wing<#>Крылорукий
+<!>ID<#>501
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>502
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст

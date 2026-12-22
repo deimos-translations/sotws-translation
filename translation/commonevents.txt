@@ -1,19 +1,19 @@
-<!-- Event Name: Plank --><#>
-<!-- Event Name: Tournament attack --><#>
-<!-- Event Name: Rope --><#>
-<!-- Event Name: Manual --><#>
+<!>ID<#>4
+<!>NAME<#>Manual
 Garbage Insanity claims countless lives yearly.<#>Мусорное безумство ежегодно уносит бесчисленные жизни.
-<!-- Event Name: Pol Bag --><#>
-<!-- Event Name: Teen Mag --><#>
+<!>ID<#>6
+<!>NAME<#>Teen Mag
 The bright colors offend your eyes.<#>Яркие цвета режут вам глаза.
 You feel old.<#>Вы чувствуете себя старым.
 Agility decreased.<#>Ловкость понижена.
-<!-- Event Name: Add Bottle --><#>
+<!>ID<#>7
+<!>NAME<#>Add Bottle
 You got an empty bottle.<#>Вы получили пустую бутылку.
-<!-- Event Name: Crow Save --><#>
-<!-- Event Name: Dirty water --><#>
+<!>ID<#>9
+<!>NAME<#>Dirty water
 You dumped out the dirty water.<#>Вы вылили грязную воду.
-<!-- Event Name: Rando Parcel --><#>
+<!>ID<#>10
+<!>NAME<#>Rando Parcel
 A parcel given by the Rando\#Diplomat on Garbage Island.<#>Конверт, выданный дипломатом Рандо на мусорном\#острове.
 Of no use anymore.<#>Теперь бесполезен.
 There are three separate letters\#contained within the envelope.<#>В конверте лежат три разных\#письма.
@@ -24,37 +24,38 @@ Bloody Letter<#>Кровавое письмо
 Cancel<#>Отмена
 You have completed this task.<#>Вы выполнили это задание.
 "OPERATION: LEAD A HORSE TO WATER"<#>"ОПЕРАЦИЯ: ПРИВЕСТИ ЛОШАДЬ К ВОДЕ"
-"This task, should you choose to accept it,\#will see you searching for and retrieving\#clean, drinkable water from Garbage Island.<#>"Это задание, решись вы принять его, потребует\#найти и добыть чистую, питьевую воду на мусорном\#острове."
+"This task, should you choose to accept it, \#will see you searching for and retrieving \#clean, drinkable water from Garbage Island.<#>"Это задание, решись вы принять его, потребует\#найти и добыть чистую, питьевую воду на мусорном\#острове."
 "Godspeed, brave soldier."<#>"С богом, храбрый солдат."
-"It is clear to us, as living things,\#that water is a must for survival.<#>"Нам, живым существам, очевидно, что вода\#необходима для выживания."
+"It is clear to us, as living things, \#that water is a must for survival.<#>"Нам, живым существам, очевидно, что вода\#необходима для выживания."
 "Without it, no civilization can hope to survive.<#>"Без неё, ни у одной цивилизации нет надежды выжить."
-"Garbage Island's water is filthy,\#utterly toxic to anyone who hasn't\#ruined their body to get used to it.<#>"Вода мусорного острова грязна и запредельно токсична\#для всех, кто не испортил свой организм её употреблением."
+"Garbage Island's water is filthy, \#utterly toxic to anyone who hasn't \#ruined their body to get used to it.<#>"Вода мусорного острова грязна и запредельно токсична\#для всех, кто не испортил свой организм её употреблением."
 "But there was a society here before.<#>"Но даже здесь когда-то было нормальное общество."
-"There HAS to be clean water here\#somewhere, and it is your job to find it.<#>"Чистая вода ДОЛЖНА где-то быть,\#и ваша работа - найти её."
-"When you do, retrieve a sample\#and return it to your nearest official.\#They will test it to confirm its drinkability.<#>"Когда вы найдёте её, возьмите образец и\#передайте ближайшему вышестоящему лицу.\#Лицо проведёт опыты на её пригодность."
+"There HAS to be clean water here \#somewhere, and it is your job to find it.<#>"Чистая вода ДОЛЖНА где-то быть,\#и ваша работа - найти её."
+"When you do, retrieve a sample \#and return it to your nearest official. \#They will test it to confirm its drinkability.<#>"Когда вы найдёте её, возьмите образец и\#передайте ближайшему вышестоящему лицу.\#Лицо проведёт опыты на её пригодность."
 "OPERATION: PAYDAY<#>"ОПЕРАЦИЯ: ДЕНЬ РАСПЛАТЫ"
-"This task, should you choose to accept it,\#will see you laying the foundation for a new\#and revitalized economy on Garbage Island.<#>"Это задание, решись вы принять его, потребует\#заложить основы новой, возрождённой экономики\#на мусорном острове."
+"This task, should you choose to accept it, \#will see you laying the foundation for a new\#and revitalized economy on Garbage Island.<#>"Это задание, решись вы принять его, потребует\#заложить основы новой, возрождённой экономики\#на мусорном острове."
 "While nice to look at, pornographic material\#isn't the best fit for the currency of a society.<#>"Несмотря на приятный вид, порнографические материалы -\#не лучший кандидат для валюты в нормальном обществе."
 "Understanding this, Rando has established\#a more proper form of tender: Rando Coin.<#>"Понимая это, Рандо ввёл более приличное\#платёжное средство: монету Рандо."
 "The issue is that no one but soldiers\#of the Rando Army accept this money.<#>"Проблема в том, что никто не принимает эти деньги,\#кроме солдат армии Рандо."
 "We're going to change that,\#starting with Garbage Island.<#>"Мы изменим ситуацию\#и начнём с мусорного острова."
-"Enclosed in this letter\#are three Rando Coins.<#>"К этому письму приложены\#три монеты Рандо."
+"Enclosed in this letter \#are three Rando Coins.<#>"К этому письму приложены\#три монеты Рандо."
 "Your job is to give these Coins to three\#separate people on the island in order to\#officially establish the Rando economy.<#>"Ваша работа - выдать эти монеты\#трём разным людям на острове, чтобы официально объявить\#экономику Рандо."
 "Under no circumstances are you to pocket\#this money and use it to buy extra rations.\#And no using it to bribe officers, either!<#>"Ни при каких обстоятельствах не пытайтесь прикарманить\#эти деньги на покупку нескольких рационов.\#И не подкупайте ими офицеров!"
 Inside the letter were three shiny objects.<#>Внутри письма лежат три блестящих предмета.
 Got some Rando Coins!<#>Получено немного монет Рандо!
 Added to key items.<#>Добавлено в ключевые предметы.
 "OPERATION: TAKE OUT THE TRASH<#>"ОПЕРАЦИЯ: ВЫНОС МУСОРА"
-"This task, should you choose to accept it,\#will see you performing an assassination\#on the elusive leader of Garbage Island.<#>"Это задание, решись вы принять его, потребует\#убить закулисного лидера мусорного острова."
-"Though it may appear uncivilized\#and utterly dominated by filth,\#according to our intel, Garbage\#Island DOES indeed have a ruler.<#>"Хотя остров и может показаться нецивилизованной\#кучей грязи, согласно нашим\#разведданным, у мусорного острова ВСЁ ЖЕ есть\#правитель."
+"This task, should you choose to accept it, \#will see you performing an assassination\#on the elusive leader of Garbage Island.<#>"Это задание, решись вы принять его, потребует\#убить закулисного лидера мусорного острова."
+"Though it may appear uncivilized \#and utterly dominated by filth, \#according to our intel, Garbage \#Island DOES indeed have a ruler.<#>"Хотя остров и может показаться нецивилизованной\#кучей грязи, согласно нашим\#разведданным, у мусорного острова ВСЁ ЖЕ есть\#правитель."
 "From what the locals tell us, he is a recluse,\#hardly ever seen in the open, and has the\#terrifying ability to influence those who have\#the misfortune of listening to his sultry voice.<#>"Опрос местного населения даёт понять, что\#он отшельник, не показывается на глаза и имеет\#ужасающую способность влиять на тех, кому не\#посчастливилось услышать его знойный голос.
 "It is said that he can also turn invisible,\#make your brain explode by looking at you,\#control fire and ice, and even speak Chinese.<#>"Также люди говорят, что он умеет становиться невидимым,\#взрывать мозги одним взглядом, управлять\#огнём и водой и даже говорить на китайском."
 "His name? Larry Davis.<#>"Его имя? Ларри Дэвис."
 "Such a man is obviously a danger to the\#society that Rando wishes to build here.<#>"Такой человек - очевидная опасность для общества,\#которое Рандо желает построить на острове."
-"It is your responsibility to find him and\#put an end to his reign of trash mysticism.<#>"Вас назначают ответственным за его поиск и окончание\#господства мусорного мистицизма."
+"It is your responsibility to find him and \#put an end to his reign of trash mysticism.<#>"Вас назначают ответственным за его поиск и окончание\#господства мусорного мистицизма."
 "The exact methods of this hit are up to your\#discretion. However, to prove that the deed\#has been done, the body of Larry Davis must\#be recovered and presented to an official.<#>"Вы сами вольны выбрать метод достижения этой цели. \#Однако, чтобы доказать успешность операции,\#необходимо отрезать часть тела Ларри Дэвиса\#и представить официальному лицу.
 "Be absolutely sure that the person\#you decide to kill is indeed Larry\#Davis; there can be no mistakes.<#>"Полностью убедитесь, что человек, которого\#вы собираетесь убить, на самом деле является\#Ларри Дэвисом: у нас нет права на ошибку."
-<!-- Event Name: Baby Fishman --><#>
+<!>ID<#>11
+<!>NAME<#>Baby Fishman
 You checked on the Baby Fishman.<#>Вы проверили малыша-рыболюда.
 It's panting.<#>Он задыхается.
 Put the Baby Fishman in\#your Vase of Spring Water?<#>Положить малыша-рыболюда в\#вазу родниковой воды?
@@ -97,160 +98,131 @@ Some better Jerky should suffice.<#>Мясо получше должно под�
 It likes it!<#>Ему нравится!
 It really likes it!<#>Ему очень нравится!
 Learned Mucus Blast!<#>Изучен Взрыв слизи!
-<!-- Event Name: Fried Fish --><#>
-<!-- Event Name: Bob Processing --><#>
-<!-- Event Name: Aromatherapy Guide --><#>
+<!>ID<#>14
+<!>NAME<#>Aromatherapy Guide
 "Disclaimer: Results may vary.\#Contact your doctor before huffing\#any foreign gases and or substances."<#>"Предупреждение: результаты могут отличаться.\#Перед вдыханием посторонних газов и/или субстанций,\#проконсультируйтесь с вашим врачом."
-<!-- Event Name: Goat's toll --><#>
-<!-- Event Name: Twisted --><#>
-<!-- Event Name: 300 --><#>
-<!-- Event Name: Kill Transmision --><#>
-<!-- Event Name: Vase --><#>
+<!>ID<#>19
+<!>NAME<#>Vase
 Your vase was emptied.<#>Ваша ваза опустела.
-<!-- Event Name: TRAUMA --><#>
-<!-- Event Name: Party Joyed --><#>
-<!-- Event Name: Alex Broken Bones --><#>
-<!-- Event Name: Alex Brain Damage --><#>
-<!-- Event Name: Alex Heart Attack --><#>
-<!-- Event Name: Joel Broken Bones --><#>
-<!-- Event Name: Joel Brain Damage --><#>
-<!-- Event Name: Joel Heart Attack --><#>
-<!-- Event Name: Jason Broken Bones --><#>
-<!-- Event Name: Jason Brain Damage --><#>
-<!-- Event Name: Jason Heart Attack --><#>
-<!-- Event Name: Tom Broken Bones --><#>
-<!-- Event Name: Tom Brain Damage --><#>
-<!-- Event Name: Tom Heart Attack --><#>
-<!-- Event Name: Stan Broken Bones --><#>
-<!-- Event Name: Stan Brain Damage --><#>
-<!-- Event Name: Stan Heart Attack --><#>
-<!-- Event Name: Trauma Kit --><#>
+<!>ID<#>75
+<!>NAME<#>Trauma Kit
 We need to get to a safer place.<#>Нам нужно добраться до более безопасного места.
-<!-- Event Name: Revive Trauma --><#>
-<!-- Event Name: Alex Rupture --><#>
-<!-- Event Name: Joel Rupture --><#>
-<!-- Event Name: Jason Rupture --><#>
-<!-- Event Name: Tom Rupture --><#>
-<!-- Event Name: Stan Rupture --><#>
-<!-- Event Name: Manual2 --><#>
+<!>ID<#>82
+<!>NAME<#>Manual2
 Contact law enforcement upon first symptoms.<#>При проявлении симптомов, свяжитесь с представителями власти.
-<!-- Event Name: Presence --><#>
-<!-- Event Name: Darry Party --><#>
-<!-- Event Name: Crow Save (Sub-Stories) --><#>
-<!-- Event Name: Gummy Worm Eaten --><#>
-<!-- Event Name: Roland Processing --><#>
-<!-- Event Name: Remove Electrified --><#>
-<!-- Event Name: Joel Learns Cowboy Stance --><#>
+<!>ID<#>89
+<!>NAME<#>Joel Learns Cowboy Stance
 Joel is reading the toilet paper...<#>Джоэл читает туалетную бумагу...
 The text has revealed a new technique!<#>Текст раскрыл ему новую технику!
 Joel learned the Cowboy Stance!<#>Джоэл изучил Ковбойскую стойку!
-<!-- Event Name: Alex Learns Steadfast Stance --><#>
+<!>ID<#>90
+<!>NAME<#>Alex Learns Steadfast Stance
 Alex is reading the scroll...<#>Алекс читает свиток...
+The text has revealed a new technique!<#>
 Alex learned the Steadfast Stance!<#>Алекс изучил Твёрдую стойку!
-<!-- Event Name: Georgy Learns Shine Bright --><#>
-<!-- Event Name: Remove Geared Up + Withdrawal --><#>
-<!-- Event Name: Propaganda Poster --><#>
+<!>ID<#>93
+<!>NAME<#>Propaganda Poster
 "In case I forget."<#>"На случай, если забуду."
-<!-- Event Name: Inflatable Head + Mannequin Torso --><#>
+<!>ID<#>94
+<!>NAME<#>Inflatable Head + Mannequin Torso
 You examine the inflatable head next to the\#decapitated mannequin torso.<#>Вы изучаете надувную голову рядом с обезглавленным\#торсом манекена.
 The green slime from the torso's neck hole\#is awfully sticky...<#>Зелёная слизь в месте крепления головы\#до ужаса липкая...
 Attach the head to the torso?<#>Прикрепить голову к торсу?
+Yes<#>
+No<#>
 The head fits perfectly.<#>Голова встала идеально.
 Got a jerryrigged doll!<#>Получена самодельная кукла!
-<!-- Event Name: Major Iris Penalty --><#>
-<!-- Event Name: Exotic Pipe Counter --><#>
-<!-- Event Name: Remove Geared --><#>
-<!-- Event Name: Book of Tactics --><#>
-"Book of Tactics:\#A Guide to Strategy on the Battlefield"<#>"Книга тактики:\#Руководство по стратегии на поле боя"
+<!>ID<#>98
+<!>NAME<#>Book of Tactics
+"Book of Tactics: \#A Guide to Strategy on the Battlefield"<#>"Книга тактики:\#Руководство по стратегии на поле боя"
 View which page?<#>Какую страницу посмотреть?
 Intimidation<#>Запугивание
 Scheming<#>Планирование
 Deception<#>Хитрость
 Misdirection<#>Дезориентация
 "CHAPTER 1: INTIMIDATION"<#>"ЧАСТЬ 1: ЗАПУГИВАНИЕ"
-"One of the most important aspects of war\#is being able to challenge your opponent\#mentally as well as physically.<#>"Один из важнейших аспектов войны - уметь\#противостоять соперникам\#как духовно, так и физически."
-"To this end, intimidation is a major\#component of any fighter's toolkit.<#>"И запугивание является важным инструментом\#в наборе каждого бойца."
+"One of the most important aspects of war \#is being able to challenge your opponent \#mentally as well as physically.<#>"Один из важнейших аспектов войны - уметь\#противостоять соперникам\#как духовно, так и физически."
+"To this end, intimidation is a major \#component of any fighter's toolkit.<#>"И запугивание является важным инструментом\#в наборе каждого бойца."
 "If you can get inside your enemy's head,\#convince them that you are the mightier\#combatant, then you have already won."<#>"Если вы сможете проникнуть в голову\#врага, убедить его, что вы более умелый\#боец - вы уже победили."
 "CHAPTER 2: SCHEMING"<#>"ЧАСТЬ 2: ПЛАНИРОВАНИЕ"
-"As the ancient adage goes,\#knowing is half the battle.<#>"Как гласит древняя пословица,\#знание - это половина битвы."
+"As the ancient adage goes, \#knowing is half the battle.<#>"Как гласит древняя пословица,\#знание - это половина битвы."
 "Only a fool goes to war without a proper\#plan of action, but a true tactician is able\#to adapt to changing circumstances.<#>"Лишь дурак пойдёт сражаться без хорошего\#плана действий, но истинный тактик способен\#адаптироваться даже к неожиданным изменениям."
 "Even as the battle rages on, it is prudent\#to stop and observe the situation at hand.<#>"Даже в самый разгар боя, тактик может\#остановиться и проанализировать текущую ситуацию."
-"A moment of careful reflection may even\#reveal strategies you once thought impossible."<#>"Секунда тщательного размышления может обнажить\#вам стратегии, которые считались невозможными."
+"A moment of careful reflection may even \#reveal strategies you once thought impossible."<#>"Секунда тщательного размышления может обнажить\#вам стратегии, которые считались невозможными."
 This page is missing.<#>Страница отсутствует.
 "CHAPTER 3: DECEPTION"<#>"ЧАСТЬ 3: ХИТРОСТЬ"
 "The art of trickery is one not easily\#mastered, yet so invaluable all the same.<#>"Искусство хитрости нелегко освоить, но оттого\#оно и ценнее."
 "To deceive an opponent is to control them,\#to guide their actions as you see fit.<#>"Обмануть соперника равно контролировать его,\#направлять его действия своей рукой."
-"But know that every lie contains a gram\#of truth. If the backbone of your battle is\#only deception, then do not be surprised\#when it suddenly snaps in half."<#>"Но знайте, что каждая ложь содержит в себе частицу\#правды. Если ваш бой выстроен на почве одной только хитрости,\#не удивляйтесь, если он не устоит."
+"But know that every lie contains a gram\#of truth. If the backbone of your battle is\#only deception, then do not be surprised \#when it suddenly snaps in half."<#>"Но знайте, что каждая ложь содержит в себе частицу\#правды. Если ваш бой выстроен на почве одной только хитрости,\#не удивляйтесь, если он не устоит."
 "CHAPTER 4: MISDIRECTION"<#>"ЧАСТЬ 4: ДЕЗОРИЕНТАЦИЯ"
-"In most battles, your opponent's\#focus will be entirely on you.<#>"В большинстве боёв, ваш оппонент будет сконцентрирован\#исключительно на вас."
-"As such, one of the most invaluable\#scenarios you can encounter in war\#is a situation where your enemy's\#concentration is directed somewhere else.<#>"Поэтому, одним из самых ценных исходов войны\#считается тот, в котором внимание врага\#перенаправлено на другие проблемы."
-"A convenient way to force this\#circumstance is to fool your enemy\#into thinking that you are not their only foe.<#>"Такого удобнее всего достичь, заставив\#врага поверить, что вы - не единственный\#его противник."
+"In most battles, your opponent's \#focus will be entirely on you.<#>"В большинстве боёв, ваш оппонент будет сконцентрирован\#исключительно на вас."
+"As such, one of the most invaluable\#scenarios you can encounter in war \#is a situation where your enemy's \#concentration is directed somewhere else.<#>"Поэтому, одним из самых ценных исходов войны\#считается тот, в котором внимание врага\#перенаправлено на другие проблемы."
+"A convenient way to force this \#circumstance is to fool your enemy \#into thinking that you are not their only foe.<#>"Такого удобнее всего достичь, заставив\#врага поверить, что вы - не единственный\#его противник."
 "You may be surprised to learn just how\#far a small sleight of hand can carry you."<#>"Вы невероятно удивитесь, как небольшая ловкость рук\#может выручить вас."
-<!-- Event Name: Blade Retrieval --><#>
-<!-- Event Name: Joel Gun Toss Change --><#>
+<!>ID<#>100
+<!>NAME<#>Joel Gun Toss Change
 All of a sudden, Joel had an epiphany!<#>Совершенно внезапно, Джоэлу пришло озарение!
 Gun Toss has become Gun Spin!<#>Бросок пистолета стал Вращением пистолета!
-<!-- Event Name: Ingest --><#>
+<!>ID<#>101
+<!>NAME<#>Ingest
 You have no salt.<#>У вас нет соли.
-<!-- Event Name: Salt Crab Fall --><#>
-<!-- Event Name: Minor Iris Penalty --><#>
-<!-- Event Name: Dorimere Rewards --><#>
+<!>ID<#>104
+<!>NAME<#>Dorimere Rewards
 Exchanged ten jerseys for some Horse Jerky!<#>10 маек были обменяны на лошадиное мясо!
 Exchanged ten jerseys for a Fancy Perfume!<#>10 маек были обменяны на изысканные духи!
 Exchanged ten jerseys for a Cocola Cola!<#>10 маек были обменяны на Кокола-колу!
-<!-- Event Name: Item Counters --><#>
-<!-- Event Name: Gum Counter --><#>
-<!-- Event Name: Disarmament --><#>
-<!-- Event Name: Hot Sauce Counter --><#>
-<!-- Event Name: Instant Coffee --><#>
+<!>ID<#>109
+<!>NAME<#>Instant Coffee
 Use the instant coffee tin\#with your bottle of water?<#>Вылить воду из бутылки в банку растворимого\#кофе?
+Yes<#>
+No<#>
 Made some cold coffee!<#>Получен холодный кофе!
-<!-- Event Name: Gun Danger --><#>
-<!-- Event Name: Cooldown --><#>
-<!-- Event Name: Wine Counter --><#>
-<!-- Event Name: Party Pack --><#>
+<!>ID<#>112
+<!>NAME<#>Wine Counter
+You got an empty bottle.<#>
+<!>ID<#>113
+<!>NAME<#>Party Pack
 You got three empty bottles.<#>Вы получили три пустые бутылки.
-<!-- Event Name: Jeremy Disarmament --><#>
-<!-- Event Name: Life or Death --><#>
-<!-- Event Name: Floyd Winded --><#>
-<!-- Event Name: Floyd Trauma --><#>
-<!-- Event Name: Jeremy Bellow --><#>
-<!-- Event Name: Geen Full Stretch --><#>
-<!-- Event Name: War Paint --><#>
-<!-- Event Name: Anaconda Reignition --><#>
-<!-- Event Name: Avatar Iris Penalty --><#>
-<!-- Event Name: Cat Postcard --><#>
+<!>ID<#>123
+<!>NAME<#>Cat Postcard
 The cat on the postcard is incredibly cute.<#>Кошка на открытке невероятно милая.
-<!-- Event Name: Gremory Reignition --><#>
-<!-- Event Name: Sprats --><#>
-<!-- Event Name: Basto Swing --><#>
-<!-- Event Name: Basto Slam --><#>
-<!-- Event Name: Wilbur's Curse --><#>
-<!-- Event Name: Foul Ball --><#>
-<!-- Event Name: Dropkick Penalty --><#>
-<!-- Event Name: Knuckle Penalty --><#>
-<!-- Event Name: Flesh Heal --><#>
-<!-- Event Name: Alex Burns --><#>
-<!-- Event Name: Joel Burns --><#>
-<!-- Event Name: Geen Burns --><#>
-<!-- Event Name: Tactics: Scheming --><#>
+<!>ID<#>136
+<!>NAME<#>Tactics: Scheming
 Joel is reading the torn page.<#>Джоэл читает вырванную страницу.
+"CHAPTER 2: SCHEMING"<#>
+"As the ancient adage goes, \#knowing is half the battle.<#>
+"Only a fool goes to war without a proper\#plan of action, but a true tactician is able\#to adapt to changing circumstances.<#>
+"Even as the battle rages on, it is prudent\#to stop and observe the situation at hand.<#>
+"A moment of careful reflection may even \#reveal strategies you once thought impossible."<#>
+The text has revealed a new technique!<#>
 Joel learned Scheme!<#>Джоэл изучил Планирование!
 Page added to the Book of Tactics.<#>Страница добавлена в книгу тактики.
-<!-- Event Name: Tactics: Deception --><#>
+<!>ID<#>137
+<!>NAME<#>Tactics: Deception
+Joel is reading the torn page.<#>
+"CHAPTER 3: DECEPTION"<#>
+"The art of trickery is one not easily\#mastered, yet so invaluable all the same.<#>
+"To deceive an opponent is to control them,\#to guide their actions as you see fit.<#>
+"But know that every lie contains a gram\#of truth. If the backbone of your battle is\#only deception, then do not be surprised \#when it suddenly snaps in half."<#>
+The text has revealed a new technique!<#>
 Joel learned Play Dead!<#>Джоэл изучил Притвориться мёртвым!
-<!-- Event Name: Tactics: Misdirection --><#>
+Page added to the Book of Tactics.<#>
+<!>ID<#>138
+<!>NAME<#>Tactics: Misdirection
+Joel is reading the torn page.<#>
+"CHAPTER 4: MISDIRECTION"<#>
+"In most battles, your opponent's \#focus will be entirely on you.<#>
+"As such, one of the most invaluable\#scenarios you can encounter in war \#is a situation where your enemy's \#concentration is directed somewhere else.<#>
+"A convenient way to force this \#circumstance is to fool your enemy \#into thinking that you are not their only foe.<#>
+"You may be surprised to learn just how\#far a small sleight of hand can carry you."<#>
+The text has revealed a new technique!<#>
 Joel learned Misdirection!<#>Джоэл изучил Дезориентацию!
-<!-- Event Name: Manual Scrap --><#>
+Page added to the Book of Tactics.<#>
+<!>ID<#>139
+<!>NAME<#>Manual Scrap
 Authorized by the Centers for Disease\#Control and Prevention (CDC).<#>Одобрено Центром по контролю и профилактике заболеваний\#(ЦКПЗ).
-<!-- Event Name: Mikhail Enlightenment --><#>
-<!-- Event Name: Davy Firebombs --><#>
-<!-- Event Name: Bench Timer --><#>
-<!-- Event Name: Ticket's Shame --><#>
-<!-- Event Name: Shaman Trauma --><#>
-<!-- Event Name: Borislav Power Down --><#>
-<!-- Event Name: Borislav Power Up --><#>
-<!-- Event Name: Cosmonaut Food Tubes --><#>
+<!>ID<#>147
+<!>NAME<#>Cosmonaut Food Tubes
 It was sweet as honey. +500 HP!<#>Вкус сладкий, словно мёд. +500 ОЗ!
 It was minty fresh. You feel Cool!<#>Вкус мятной свежести. Вы чувствуете себя круто!
 It was thick and savory. ATK. up!<#>Вкус вязкий и пикантный. Атака возрастает!
@@ -261,21 +233,13 @@ It was rotten... You are nauseated.<#>Тухлятина... Вас тошнит.
 It was aggressively sour... You are paralyzed.<#>Чересчур кисло... Вы парализованы.
 It was extremely salty... You feel nasty.<#>Чересчур солёно... Вы чувствуете себя мерзко.
 It was vile... You can't even move.<#>Отвратительно... Вы не можете даже двинуться.
-<!-- Event Name: Disarm Kent --><#>
-<!-- Event Name: Kent SP --><#>
-<!-- Event Name: Pete Bat Steal --><#>
+<!>ID<#>150
+<!>NAME<#>Pete Bat Steal
 {Pete Constantine}Hmph.\| Not bad.<#>{Пит Константин}Хм.\| Неплохо.
 {Pete Constantine}I'll be taking that.<#>{Пит Константин}Я это возьму.
-<!-- Event Name: Remove Pretending --><#>
-<!-- Event Name: Spring Timer --><#>
-<!-- Event Name: Glass Breaker Backfire --><#>
-<!-- Event Name: Family Photos --><#>
+<!>ID<#>154
+<!>NAME<#>Family Photos
 You never see smiles like these anymore.<#>Таких улыбок больше не увидишь.
-<!-- Event Name: Glass Shard Recoil --><#>
-<!-- Event Name: Gun Danger 2 --><#>
-<!-- Event Name: Edge Penalty --><#>
-<!-- Event Name: Enter NOiP --><#>
+<!>ID<#>197
+<!>NAME<#>Enter NOiP
 {Arnold Shpitz}I'm no one in particular.<#>{Арнольд Шпиц}Я - никто особенный.
-<!-- Event Name: Carnage Whirl Dizzy --><#>
-<!-- Event Name: Blood Punch Recoil --><#>
-<!-- Event Name: Testing Protocol --><#>

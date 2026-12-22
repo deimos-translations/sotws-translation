@@ -1,0 +1,154 @@
+<!>ID<#>21
+<!>NAME<#>Metal Vase
+The Baby Fishman is worried.<#>Малыш-рыболюд взволнован.
+Put it in your\#Metal Vase?<#>Положить его в металлическую вазу?
+Yes<#>
+No<#>
+The Baby Fishman now inhabits the Metal Vase.<#>Малыш-рыболюд теперь обитает в металлической вазе.
+It feels fortified.<#>Он чувствует себя, как за каменной стеной.
+<!>ID<#>39
+<!>NAME<#>Speed Changer
+Change your walking speed?<#>Изменить скорость ходьбы?
+Yes<#>
+No<#>
+Select a preference:<#>Выберите желаемую:
+Cancel<#>
+<!>ID<#>76
+<!>NAME<#>Revive Trauma
+You got an empty bottle.<#>
+<!>ID<#>98
+<!>NAME<#>Book of Tactics
+"Book of Tactics: \#A Guide to Strategy on the Battlefield"<#>
+The book is complete.<#>
+Suddenly,\| Joel remembered something...<#>
+“Never give up, \#for that is just the place and time \#that the tide will turn.”<#>
+Joel learned Gun Whirl!<#>
+View which page?<#>
+Intimidation<#>
+Scheming<#>
+Deception<#>
+Misdirection<#>
+"CHAPTER 1: INTIMIDATION"<#>
+"One of the most important aspects of war \#is being able to challenge your opponent \#mentally as well as physically.<#>
+"To this end, intimidation is a major \#component of any fighter's toolkit.<#>
+"If you can get inside your enemy's head,\#convince them that you are the mightier\#combatant, then you have already won."<#>
+"CHAPTER 2: SCHEMING"<#>
+"As the ancient adage goes, \#knowing is half the battle.<#>
+"Only a fool goes to war without a proper\#plan of action, but a true tactician is able\#to adapt to changing circumstances.<#>
+"Even as the battle rages on, it is prudent\#to stop and observe the situation at hand.<#>
+"A moment of careful reflection may even \#reveal strategies you once thought impossible."<#>
+This page is missing.<#>
+"CHAPTER 3: DECEPTION"<#>
+"The art of trickery is one not easily\#mastered, yet so invaluable all the same.<#>
+"To deceive an opponent is to control them,\#to guide their actions as you see fit.<#>
+"But know that every lie contains a gram\#of truth. If the backbone of your battle is\#only deception, then do not be surprised \#when it suddenly snaps in half."<#>
+"CHAPTER 4: MISDIRECTION"<#>
+"In most battles, your opponent's \#focus will be entirely on you.<#>
+"As such, one of the most invaluable\#scenarios you can encounter in war \#is a situation where your enemy's \#concentration is directed somewhere else.<#>
+"A convenient way to force this \#circumstance is to fool your enemy \#into thinking that you are not their only foe.<#>
+"You may be surprised to learn just how\#far a small sleight of hand can carry you."<#>
+<!>ID<#>104
+<!>NAME<#>Dorimere Rewards
+Exchanged ten jerseys for a Creamy Cola!<#>10 маек были обменяны на кремовую колу!
+<!>ID<#>123
+<!>NAME<#>Cat Postcard
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Stats increased!<#>Характеристики повышены!
+<!>ID<#>160
+<!>NAME<#>Composite Letter Opened
+Alex is inspecting the letter...<#>Алекс изучает письмо...
+It's written in a foreign language.<#>Оно написано на неизвестном языке.
+You somehow understand it.<#>Вы каким-то образом понимаете его.
+It reads:<#>Оно гласит:
+"Bobby the sex from the complex."<#>"Бобби секс населяет комплекс."
+You feel inspired.<#>Вы чувствуете вдохновение.
+Stats increased!<#>
+<!>ID<#>187
+<!>NAME<#>Cosmonaut Food (Borislav)
+This one has enough for everyone.<#>Здесь хватит всем.
+It was extremely fulfilling.\| Stats up!<#>Было безумно аппетитно.\| Характеристики повышены!
+<!>ID<#>194
+<!>NAME<#>Book of Tactics
+"Book of Tactics: \#A Guide to Strategy on the Battlefield"<#>
+The book is complete.<#>
+Suddenly,\| Joel remembered something...<#>
+“Never give up, \#for that is just the place and time \#that the tide will turn.”<#>
+Joel learned Gun Whirl!<#>
+View which page?<#>
+Intimidation<#>
+Scheming<#>
+Deception<#>
+Next Chapter<#>
+"CHAPTER 1: INTIMIDATION"<#>
+"One of the most important aspects of war \#is being able to challenge your opponent \#mentally as well as physically.<#>
+"To this end, intimidation is a major \#component of any fighter's toolkit.<#>
+"If you can get inside your enemy's head,\#convince them that you are the mightier\#combatant, then you have already won."<#>
+"CHAPTER 2: SCHEMING"<#>
+"As the ancient adage goes, \#knowing is half the battle.<#>
+"Only a fool goes to war without a proper\#plan of action, but a true tactician is able\#to adapt to changing circumstances.<#>
+"Even as the battle rages on, it is prudent\#to stop and observe the situation at hand.<#>
+"A moment of careful reflection may even \#reveal strategies you once thought impossible."<#>
+This page is missing.<#>
+"CHAPTER 3: DECEPTION"<#>
+"The art of trickery is one not easily\#mastered, yet so invaluable all the same.<#>
+"To deceive an opponent is to control them,\#to guide their actions as you see fit.<#>
+"But know that every lie contains a gram\#of truth. If the backbone of your battle is\#only deception, then do not be surprised \#when it suddenly snaps in half."<#>
+Misdirection<#>
+Perseverance<#>
+Go Back<#>
+Cancel<#>
+"CHAPTER 4: MISDIRECTION"<#>
+"In most battles, your opponent's \#focus will be entirely on you.<#>
+"As such, one of the most invaluable\#scenarios you can encounter in war \#is a situation where your enemy's \#concentration is directed somewhere else.<#>
+"A convenient way to force this \#circumstance is to fool your enemy \#into thinking that you are not their only foe.<#>
+"You may be surprised to learn just how\#far a small sleight of hand can carry you."<#>
+"CHAPTER 5: PERSEVERANCE"<#>
+"There might be times when your\#opponent is not fazed by\#your gunplay."<#>
+"When such a scenario happens,\#the only thing you can do is to\#rely on your physical strength\#to offer resistance.<#>
+"Take a deep breath and focus\#your inner energy.<#>
+"The strongest man is the one who does\#not need to rely on others."<#>
+<!>ID<#>195
+<!>NAME<#>Tactics: Perseverance
+Joel is reading the torn page.<#>
+"CHAPTER 5: PERSEVERANCE"<#>
+"There might be times when your\#opponent is not fazed by\#your gunplay."<#>
+"When such a scenario happens,\#the only thing you can do is to\#rely on your physical strength\#to offer resistance.<#>
+"Take a deep breath and focus\#your inner energy.<#>
+"The strongest man is the one who does\#not need to rely on others."<#>
+The text has revealed a new technique!<#>
+Joel learned Finger Gun!<#>Джоэл выучил Пальцелет!
+Page added to the Book of Tactics.<#>
+<!>ID<#>233
+<!>NAME<#>Heartfelt Letter
+Alex is reading the note...<#>Алекс читает записку...
+"I don't know how else to say this,\#but thanks for playing my mod."<#>"Не знаю, как это сформулировать, но спасибо\#за игру в мой мод."
+"I know it's not much. I'm not very skilled at making games."<#>"Я знаю, что он небольшой. Я не очень опытен в создании игр."
+"All I wanted to do was create a mod simply for the sake of it."<#>"Я лишь хотел создать мод просто для того, чтобы было."
+"Which honestly wasn't the smartest idea...\#Making something like this by yourself, even if it's small,\#is pretty tedious."<#>"Что, на самом деле, было не слишком умной идеей...\#Делать что-то такое в одиночку, даже маленькое -\#неимоверно утомительно."
+"Nevertheless, if at least one person genuinely enjoyed this\#experience, then I'll know I have succeeded."<#>"Так или иначе, если хоть кому-то понравился опыт,\#мне удалось выполнить свою задачу."
+"Thanks again for trying it out \#and deciding to give it a chance." <#>"Спасибо, что попробовали.\#Это немного, но это честная работа."
+Now,\| go ahead.<#>Теперь,\| иди.
+Spread the carnage.<#>Устрой бойню.
+\et[000]Meaningless piece of paper.<#>Бессмысленная бумажка.
+You crumpled the paper in your hand.<#>Вы скомкали бумажку в руке.
+<!>ID<#>258
+<!>NAME<#>bottle soup
+You got an empty bottle.<#>
+<!>ID<#>306
+<!>NAME<#>Traveler's Logbook
+Activate Spoiler-Free Achievements?<#>Активировать достижения без спойлеров?
+Yes<#>
+No<#>
+View which page?<#>
+Trashy Recollection<#>Мусорные воспоминания
+Dusty Memoir<#>Пыльный мемуар
+Violent Remembrance<#>Жестокая память
+Next Chapter<#>
+Ataractic Dreams<#>Атарактические мечты
+Lavender Harvest<#>Сбор лаванды
+Meaningless Honors<#>Бессмысленные почести
+Go Back<#>
+<!>ID<#>309
+<!>NAME<#>SCALPEL PARRY
+{Joel Miller}Get away from him!<#>{Джоэл Миллер}Отойди от него!
+{Joel Miller}U-Ugh...\| Lucky!\|\#Block his stabs at the correct time!<#>{Джоэл Миллер}У-уф...\| Счастливчик!\|\#Блокируй его удары в подходящий момент!

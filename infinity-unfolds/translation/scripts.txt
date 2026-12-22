@@ -1,0 +1,221 @@
+<!>ID<#>130
+<!>NAME<#>Lisa Core Movement
+none<#>
+<!>ID<#>133
+<!>NAME<#>Yanfly Core Engine
+YEA-CoreEngine<#>
+VCR OSD Mono<#>
+Impact<#>
+Arial<#>
+Courier<#>
+<!>ID<#>134
+<!>NAME<#>Yami Engine
+L<#>
+P<#>
+I<#>
+<!>ID<#>135
+<!>NAME<#>Yanfly
+YEA-BattleEngine<#>
+All Foes<#>Все враги
+One Random Foe<#>Один случайный враг
+%d Random Foes<#>%d случайных врагов
+All Allies<#>Все союзники
+All Dead Allies<#>Все мёртвые союзники
+One Random Ally<#>Один случайный союзник
+%d Random Allies<#>%d случайных союзников
+-%s SP<#>-%s ОН
++%s SP<#>+%s ОН
+-%s TP<#>-%s ОТ
++%s TP<#>+%s ОТ
+DRAIN<#>ВЫСАСЫВАНИЕ
+CRITICAL!<#>КРИТ!
+MISS<#>ПРОМАХ
+EVADE!<#>УКЛОНЕНИЕ!
+FAILED<#>НЕУДАЧА
+%s<#>
+WEAKPOINT<#>СЛАБОЕ МЕСТО
+RESIST<#>СОПРОТИВЛЕНИЕ
+IMMUNE<#>ИММУНИТЕТ
+ABSORB<#>ПОГЛОЩЕНИЕ
+Impact<#>
+Verdana<#>
+Arial<#>
+Courier<#>
+BUFF<#>БОНУС
+DEBUFF<#>СТАТУС
+YEA-CoreEngine<#>
+YEA-BattleSystem-FTB<#>
+YEA-BattleCommandList<#>
+YEA-CommandParty<#>
+<!>ID<#>136
+<!>NAME<#>Command List
+YEA-BattleCommandList<#>
+Execute<#>Исполнить
+YEA-BattleSystem-FTB<#>
+YEA-CommandAutobattle<#>
+YEA-PartySystem<#>
+YEA-CommandParty<#>
+YEA-BattleEngine<#>
+<!>ID<#>137
+<!>NAME<#>Combo skills
+Input Attacks<#>Ввод атак
+L<#>
+R<#>
+X<#>
+Y<#>
+Z<#>
+<!>ID<#>140
+<!>NAME<#>ATS: Message Options
+text<#>
+%s<#>
+A<#>
+X<#>
+L<#>
+P<#>
+F<#>
+T<#>
+\e<#>
+<!>ID<#>144
+<!>NAME<#>Yanfly Engine Ace - Party System
+YEA-PartySystem<#>
+Change<#>Изменить
+Remove<#>Убрать
+Revert<#>Вернуть
+Finish<#>Завершить
+-Empty-<#>- Пусто -
+-Remove-<#>- Удалить -
+- No Data -<#>- Нет данных -
+Equipment<#>Снаряжение
+YEA-CoreEngine<#>
+<!>ID<#>147
+<!>NAME<#>Battle Results
+text<#>
+New Skills<#>Новые навыки
+Your gang<#>Ваша группа
+%s won the battle.<#>%s выигрывает битву.
+%s has leveled up!<#>%s повышает уровень!
+Leftovers<#>Добыча
++%sEXP<#>+%s ОПЫТА
+LEVEL UP!<#>НОВЫЙ УРОВЕНЬ!
+MAX LEVEL<#>МАКС. УРОВЕНЬ
+"We won! What an exciting fight!"<#>"Мы победили! Какой захватывающий бой!"
+"I didn\'t even break a sweat."<#>"Я даже не вспотел."
+"That wasn\'t so tough."<#>"Было не так тяжело."
+"Let\'s fight something harder!"<#>"Нужна битва потяжелее!"
+"Yes! Level up!"<#>"Да! Новый уровень!"
+"I\'ve gotten stronger!"<#>"Я стал сильнее!"
+"Try to keep up with me!"<#>"Поспевайте за мной!"
+"I\'ve grown again!"<#>"Я снова расту!"
+"I\'ll be taking these."<#>"Это я заберу."
+"To the victor goes the spoils."<#>"Добыча достаётся победителю."
+"The enemies dropped something!"<#>"Враги что-то обронили!"
+"Hey, what\'s this?"<#>"О, что это?"
+YEA-CoreEngine<#>
+YEA-CommandAutobattle<#>
+ NOW<#>->
+<!>ID<#>148
+<!>NAME<#>Options Menu
+Options/Quit<#>Настройки/Выход
+OFF<#>ВЫКЛ
+ON<#>ВКЛ
+None<#>Ничего
+Window Red<#>Красный цвет
+Change the red colour tone for windows.\n<#>Изменить оттенок красного цвета для окон.\n
+Hold SHIFT to change increment by 10.<#>Зажмите SHIFT, чтобы изменять по 10.
+Window Green<#>Зелёный цвет
+Change the green colour tone for windows.\n<#>Изменить оттенок зелёного цвета для окон.\n
+Window Blue<#>Синий цвет
+Change the blue colour tone for windows.\n<#>Изменить оттенок синего цвета для окон.\n
+BGM Volume<#>Громкость фоновой музыки
+Change the volume used for background music.\n<#>Изменить громкость фоновой музыки.\n
+BGS Volume<#>Громкость фоновых звуков
+Change the volume used for background sound.\n<#>Изменить громкость фоновых звуков.\n
+SFX Volume<#>Громкость эффектов
+Change the volume used for sound effects.\n<#>Изменить громкость звуковых эффектов.\n
+Auto-Dash<#>Автобег
+Walk<#>Ходьба
+Dash<#>Бег
+Automatically dash without holding the run button.<#>Автоматически бежать без зажатой кнопки.
+Instant Text<#>Мгновенный текст
+Normal<#>Выключен
+Instant<#>Включён
+Set message text to appear one-by-one or instantly.<#>Настройка отображения текста мгновенно или по буквам.
+Battle Animations<#>Анимации в бою
+Hide<#>Скрывать
+Show<#>Показывать
+Hide animations during battle to speed up battles?<#>Скрывать анимации в бою, чтобы ускорить бои?
+Return to Title Screen<#>Выйти в главное меню
+Go back to the title screen.<#>Вернуться в главное меню.
+Quit Game<#>Выйти из игры
+Quit the game.<#>Выйти из игры.
+%d%%<#>
+<!>ID<#>149
+<!>NAME<#>title trans
+VCR OSD Mono<#>
+Impact<#>
+Verdana<#>
+Arial<#>
+Courier<#>
+<!>ID<#>152
+<!>NAME<#>Add States
+YEA-BattleEngine<#>
+<!>ID<#>154
+<!>NAME<#>HP BARS
+YEA-EnemyHPBars<#>
+YEA-BattleEngine<#>
+<!>ID<#>155
+<!>NAME<#>UPDATE
+YEA-BattleEngine<#>
+YEA-EnemyHPBars<#>
+YEA-CoreEngine<#>
+<!>ID<#>156
+<!>NAME<#>Galv Shop
+Welcome! Take a look around!<#>Добро пожаловать! Взгляните на товар!
+Thank you for your purchase!<#>Благодарю за покупку!
+I'll make good use of this.<#>Я найду этому применение.
+Do you need anything else?<#>Нужно что-нибудь ещё?
+Just window shopping, huh?<#>Просто глазеешь, да?
+Are you wasting my time or what?<#>Ты тратишь моё время?
+You don't have enough money!<#>У тебя недостаточно денег!
+I can't buy that...<#>Я не могу купить это...
+You can't carry any more of that!<#>Больше унести не выйдет!
+Thank you, come back again soon!<#>Спасибо, возвращайтесь!
+You can't view details of that!<#>Тут рассказывать не о чем!
+We are all sold out of those!<#>Мы всё распродали!
+In Inventory<#>В инвентаре
+How many?<#>Сколько?
+In Stock<#>в наличии
+Sold Out<#>Распродано
+%+d<#>
+Inflicts<#>Накладывает
+Resists<#>Сопротивление
+ Damage<#>
+ Restore<#>
+ Drain<#>
+ Increase<#>
+Learn<#>
+Applies<#>
+Removes<#>
+YEA-EquipDynamicStats<#>
+<!>ID<#>161
+<!>NAME<#>Extra Save Data by LIAM
+Liam-ExSaveData<#>
+<!>ID<#>162
+<!>NAME<#>Battler Sprite Transitions LIAM
+Liam-BattlerSpriteTransitions<#>
+BATTLER TRANSITION FADEOUT STARTED!!!!<#>
+battlerSpriteFadeoutSE<#>
+battlerSpriteFadeoutTime<#>
+battlerSpriteFadewaitTime<#>
+battlerSpriteFadeinTime<#>
+BATTLER TRANSITION FADEWAIT STARTED!!!!<#>
+battlerSpriteFadewaitSE<#>
+BATTLER TRANSITION FADEIN STARTED!!!!<#>
+battlerSpriteFadeinSE<#>
+BATTLER TRANSITION FADEIN ENDED!!!!<#>
+@doFadeForNextBattleSpriteChange currently active????????????? <#>
+<!>ID<#>163
+<!>NAME<#>State Skill Usability Refresh LIAM
+Liam-StateSkillUsabilityRefresh<#>
+new<#>
+none<#>

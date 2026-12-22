@@ -1,0 +1,105 @@
+<!>ID<#>7
+<!>NAME<#>Real Sugar Cocola Cola
+The original taste of Cocola, lost to time.\#Recovers all SP. The flavor grants another use.<#>Оригинальный вкус Коколы, потерянный во времени.\#Восстанавливает все ОН. Можно выпить дважды.
+<!>ID<#>11
+<!>NAME<#>Bird Feed
+A mix of damp seeds and dead grub.\#Restores HP and some SP. (Bulk Food)<#>Комбикорм из влажных семян и мертвых личинок.\#Восстанавливает ОЗ и немного ОН. (Некачественная еда)
+<!>ID<#>23
+<!>NAME<#>Eerie Record
+A record comprised of old men groaning. It is rather  \#sharp. Perfect for playing Frisbee with your friends. <#>Запись старческих стонов. Довольно жуткая.\#Идеальна для игры в Фрисби с друзьями.
+<!>ID<#>41
+<!>NAME<#>Exclusive Gummy
+Limited edition gummy worm.\#Recovers 360 HP. Don't cry now.<#>Желейный червяк из ограниченной серии.\#Восстанавливает 360 ОЗ. Можно пустить\#ностальгическую слезу.
+<!>ID<#>70
+<!>NAME<#>Squirrel Jerky
+Dried squirrel meat.\#Recovers 450 HP.<#>Вяленое мясо белки.\#Восстанавливает 450 ОЗ.
+<!>ID<#>73
+<!>NAME<#>Rubber Projectile
+Rubber Projectile<#>Резиновый снаряд
+Rubber-based projectile weapon.\#Can also be used to play basketball.<#>Оружие в виде снаряда, сделанного из резины.\#С ним можно поиграть в баскетбол.
+<!>ID<#>74
+<!>NAME<#>Heartfelt Letter
+Heartfelt Letter<#>Сердечное письмо
+Meaningless.<#>Бесполезно.
+<!>ID<#>75
+<!>NAME<#>Composite Letter
+Composite Letter<#>Составное письмо
+The writing is extremely difficult to decipher.\#Seriously, what does it say?<#>Текст очень тяжело расшифровать.\#Серьёзно, что тут написано?
+<!>ID<#>91
+<!>NAME<#>Antique Ham
+More legend than actual food.\#Full party HP, SP and TP restore.<#>Больше легендарная вещь, чем настоящая еда.\#Восстанавливает ОЗ, ОН и ОТ всей группы.
+<!>ID<#>92
+<!>NAME<#>Crutch
+Primitive weapon of a barbarous age. Can be thrown.\#But why would you even do that?<#>Примитивное оружие первобытных времён. Можно\#бросить. Но в кого и зачем?
+<!>ID<#>94
+<!>NAME<#>Meat Shake
+Meat Shake<#>Змеиное мясо
+A delicious treat made from meat.\#Fully restores SP, but will nauseate.<#>Блюдо-деликатес, сделанное из мяса змеи.\#Полностью восстанавливает ОН, но вызывает тошноту.
+<!>ID<#>104
+<!>NAME<#>Fried Fish
+Gone too soon... Restores 800 HP.<#>Ушёл слишком рано... Восстанавливает 800 ОЗ.
+<!>ID<#>115
+<!>NAME<#>Medicinal Herb
+Medicinal Herb<#>Целебная трава
+Beautiful blooming thyme with many health benefits. \#Heals 800 HP. Boosts DEF and your immune system. <#>Прекрасный цветущий тимьян, полезный для здоровья.\#Восстанавливает 800 ОЗ. Повышает защиту и улучшает иммунитет.
+<!>ID<#>137
+<!>NAME<#>Rooty Carrot
+Fresh from the sacred earth. \#Restores 100 HP and helps your eyes. (Bulk Food)<#>Свежесорванная со священной земли. Восстанавливает 100 ОЗ\#и благоприятно влияет на зрение. (Некачественная еда)
+<!>ID<#>145
+<!>NAME<#>Ice Pack
+A bag of ice to sooth your aching head. Alleviates\#stun, rage, pissed and cools you down.<#>Мешок льда, чтобы приложить к больной голове.\#Справится с оглушением, яростью, гневом и раздражённостью.
+<!>ID<#>188
+<!>NAME<#>Metal Vase
+Metal Vase<#>Металлическая ваза
+A reinforced metal vase that comes with a lid.\#Looks like it could survive a high fall.<#>Укреплённая металлическая ваза с крышкой.\#Выглядит так, будто переживёт даже высокое падение.
+<!>ID<#>189
+<!>NAME<#>Baby Fishman in M. Vase
+Baby Fishman in M. Vase<#>Малыш-рыболюд в метал. вазе
+A protected infant fishman. \#It nows lives rent-free inside a metal vase of water.<#>Малыш-рыболюд в броне.\#Теперь он живёт в вашей металлической вазе и не платит за аренду.
+<!>ID<#>191
+<!>NAME<#>Cosmonaut Food Tube
+Cosmonaut Food Tube<#>Пищевой тюбик
+Sustanence for space men. The labels are all in \#Russian, but this one looks flavorful.<#>Пища для космонавтов. Вся этикетка на украинском,\#и этот тюбик выглядит более аппетитно.
+<!>ID<#>193
+<!>NAME<#>test
+Restores all HP and SP.<#>Восстанавливает все ОЗ и ОН.
+<!>ID<#>194
+<!>NAME<#>Q. Physics For Babies
+Q. Physics For Babies<#>Квант. физика для чайников
+You can't even comprehend the contents of this book. \#Makes you feel smart just by carrying it with you.<#>Вам и в малейшей степени не осознать наполнение этой\#книги. Придаёт вам умный вид от ношения с собой.
+<!>ID<#>195
+<!>NAME<#>Tactics: Perseverance
+Tactics: Perseverance<#>Тактика: упорство
+A missing page from a Book of Tactics.\#Joel should be able to glean something from it.<#>Недостающая страница из книги тактики.\#Джоэл, наверное, сможет что-нибудь усвоить из неё.
+<!>ID<#>196
+<!>NAME<#>Meat Nugget
+Meat Nugget<#>Кусочек мяса
+An appetizing hunk of viscera. (Bulk Food)<#>Аппетитный шарик из потрохов. (Некачественная еда)
+<!>ID<#>197
+<!>NAME<#>Teenager Crow
+Teenager Crow<#>Ворон-подросток
+Crows are very intelligent and this one is a 157 IQ \#genius kid prodigy. Never forgets. Ever.<#>Вороны очень умны, а этот - и вовсе вундеркинд\#с 157-ю IQ. Ничего не забывает. Никогда.
+<!>ID<#>198
+<!>NAME<#>Melon Gum
+Melon Gum<#>Арбузная жвачка
+Melon flavored chewing gum. Restores 60 SP\#per chew, but its flavor will fade after three uses.<#>Жвачка со вкусом арбуза. Восстанавливает 60 ОН\#за укус, но вкус пропадёт спустя три использования.
+<!>ID<#>199
+<!>NAME<#>Rusty Wrench
+Rusty Wrench<#>Ржавый ключ
+A mechanic's trusty tool.\#It has seen better days.<#>Верный инструмент механика.\#Видал и лучшие дни.
+<!>ID<#>200
+<!>NAME<#>Traveler's Logbook
+Traveler's Logbook<#>Журнал путешественника
+A set of memories from your past or those from the \#future yet to be made. Are you willing to look back? <#>Коллекция воспоминаний из вашего прошлого, которую\#предстоит заполнить будущим. Хотите ли вы взглянуть назад?
+<!>ID<#>202
+<!>NAME<#>Speed Changer
+Speed Changer<#>Изменитель скорости
+Activate to adjust your in-game walking speed.\#Current speed: 1x<#>Используйте, чтобы изменить скорость ходьбы.\#Текущая скорость: x1
+<!>ID<#>203
+<!>NAME<#>Speed Changer
+Speed Changer<#>Изменитель скорости
+Activate to adjust your in-game walking speed.\#Current speed: 2x<#>Используйте, чтобы изменить скорость ходьбы.\#Текущая скорость: x2
+<!>ID<#>204
+<!>NAME<#>Speed Changer
+Speed Changer<#>Изменитель скорости
+Activate to adjust your in-game walking speed.\#Current speed: 4x<#>Используйте, чтобы изменить скорость ходьбы.\#Текущая скорость: x4

@@ -1,320 +1,652 @@
+<!>ID<#>1
+<!>NAME<#>Mystery Jerky
 Mystery Jerky<#>Неизвестное мясо
 Dried meat of common Olathian animals.\#Recovers 300 HP.<#>Вяленое мясо распространённых олейтских животных.\#Восстанавливает 300 ОЗ.
+<!>ID<#>2
+<!>NAME<#>Domestic Jerky
 Domestic Jerky<#>Домашнее мясо
 Dried meat of domestic animals.\#Recovers 700 HP.<#>Вяленое мясо домашнего скота.\#Восстанавливает 700 ОЗ.
+<!>ID<#>3
+<!>NAME<#>Horse Jerky
 Horse Jerky<#>Лошадиное мясо
 Dried meat of a horse.\#Recovers 1000 HP.<#>Вяленое мясо лошади.\#Восстанавливает 1000 ОЗ.
+<!>ID<#>4
+<!>NAME<#>Diet Cocola Cola
 Diet Cocola Cola<#>Диетическая Кокола-кола
 If you throw this can at someone it won't\#hurt, it's a soft drink! Recovers 50% of SP.<#>Если эту банку кинуть в кого-нибудь, ему не будет\#горько, ведь это сладкий напиток! Восстанавливает 50% ОН.
+<!>ID<#>5
+<!>NAME<#>Cocola Cola
 Cocola Cola<#>Кокола-кола
 If you throw this can at someone it won't\#hurt, it's a soft drink! Recovers 75% of SP.<#>Если эту банку кинуть в кого-нибудь, ему не будет\#горько, ведь это сладкий напиток! Восстанавливает 75% ОН.
+<!>ID<#>6
+<!>NAME<#>Creamy Cocola
 Creamy Cocola<#>Кремовая Кокола
 If you throw this can at someone it won't\#hurt, it's a soft drink! Recovers all SP.<#>Если эту банку кинуть в кого-нибудь, ему не будет\#горько, ведь это сладкий напиток! Восстанавливает все ОН.
+<!>ID<#>7
+<!>NAME<#>Real Sugar Cocola Cola
 Real Sugar Cocola Cola<#>Кокола-кола с настоящим сахаром
+If you throw this can at someone it won't\#hurt, it's a soft drink! Recovers all SP.<#>Если эту банку кинуть в кого-нибудь, ему не будет\#горько, ведь это сладкий напиток! Восстанавливает все ОН.
+<!>ID<#>8
+<!>NAME<#>Iced Coffee
 Iced Coffee<#>Холодный кофе
 Restores all HP and SP.<#>Восстанавливает все ОЗ и ОН.
+<!>ID<#>9
+<!>NAME<#>Perfume
 Perfume<#>Духи
 The sweet scent revives an ally.<#>Приятный запах поднимает союзников на ноги.
+<!>ID<#>10
+<!>NAME<#>Fancy Perfume
 Fancy Perfume<#>Изысканные духи
 The sweet scent revives an ally fully.<#>Приятный запах поднимает союзников на ноги и\#полностью исцеляет.
+<!>ID<#>11
+<!>NAME<#>Bird Feed
 Bird Feed<#>Птичий корм
 A mix of damp seeds and dead grub.\#Restores HP and some SP.<#>Комбикорм из влажных семян и мертвых личинок.\#Восстанавливает ОЗ и немного ОН.
+<!>ID<#>12
+<!>NAME<#>Bottle of Soup
 Bottle of Soup<#>Бутылка супа
 Recovers 500 HP.<#>Восстанавливает 500 ОЗ.
+<!>ID<#>13
+<!>NAME<#>Bottle of Water
 Bottle of Water<#>Бутылка воды
 A drink so refreshing - it can bring back the dead.\#Restores both HP and SP.<#>Настолько освежающая жидкость, что может вернуть\#мёртвых к жизни. Восстанавливает ОЗ и ОН.
+<!>ID<#>14
+<!>NAME<#>Potato Liquor
 Potato Liquor<#>Картофельный ликёр
 Capable of getting you drunk.\#Recovers 200 HP.<#>Может опьянить.\#Восстанавливает 200 ОЗ.
+<!>ID<#>15
+<!>NAME<#>Bottle of Dirty Water
 Bottle of Dirty Water<#>Бутылка грязной воды
 Contaminated water. Try throwing it at your\#enemies. Can reduce their speed in combat.<#>Загрязнённая вода. Попробуйте кинуть её во\#врага. Снижает скорость противника в бою.
+<!>ID<#>16
+<!>NAME<#>Rotten Fruit
 Rotten Fruit<#>Тухлый фрукт
 Mold, now with twenty percent fruit!\#May hurt your tummy bad. (Bulk Food)<#>Плесень, теперь с 20-ю процентами фрукта в\#составе! От такой будет сильно болеть живот. (Некачественная еда)
+<!>ID<#>17
+<!>NAME<#>Mud Pie
 Mud Pie<#>Грязевой пирог
 Give a hungry man bread, he will thank you. Teach\#him to eat mud, he will never go hungry. (Bulk Food)<#>Дай голодному хлеб - и ты накормишь его на один день. Научи голодного\#есть грязь - и ты накормишь его на всю жизнь. (Некачественная еда)
+<!>ID<#>18
+<!>NAME<#>Empty Bottle
 Empty Bottle<#>Пустая бутылка
 An empty glass bottle.<#>Пустая стеклянная бутылка.
+<!>ID<#>19
+<!>NAME<#>Palladium Tile
 Palladium Tile<#>Палладиевая плита
-A very stylish palladium tile of an extraterrestrial\#origin. The back reads: "Made in USSR".<#>Очень стильная палладиевая плита неземного происхождения.\#На обороте написано: "Сделано в СССР".
+A very stylish palladium tile of an extraterrestrial \#origin. The back reads: "Made in USSR".<#>Очень стильная палладиевая плита неземного происхождения.\#На обороте написано: "Сделано в СССР".
+<!>ID<#>20
+<!>NAME<#>Infinity Jersey
 Infinity Jersey<#>Майка Бесконечности
 A knockoff jersey made infamous by being worn by\#anyone wanting to seem hard through association.<#>Дешёвая майка, печально известная тем, что её носят\#все подряд, кто хочет выглядеть круто.
+<!>ID<#>21
+<!>NAME<#>Skateboard
 Skateboard<#>Скейтборд
 Plank with wheels.<#>Доска с колёсами.
+<!>ID<#>22
+<!>NAME<#>School Basement Key
 School Basement Key<#>Ключ от школьного подвала
 It is marked with a letter. The rust\#makes it unreadable.<#>Ключ помечен каким-то словом, но из-за ржавчины прочитать\#невозможно.
+<!>ID<#>23
+<!>NAME<#>Eerie Record
 Eerie Record<#>Жуткая запись
 A record comprised of old men groaning.<#>Запись старческих стонов.
+<!>ID<#>24
+<!>NAME<#>Nightmare Bile
 Nightmare Bile<#>Кошмарная желчь
 A plastic cup filled with bile.\#Brings back a fallen ally into a waking nightmare.<#>Пластиковый стакан, наполненный желчью.\#Способен пробудить упавшего союзника в кошмар наяву.
+<!>ID<#>25
+<!>NAME<#>Silver Angel
 Silver Angel<#>Серебряный ангел
 Statuette of archangel Jegudiel. It's hollow.\#(Barter Item)<#>Статуэтка архангела Иегудиила. Она полая.\#(Предмет для обмена)
+<!>ID<#>26
+<!>NAME<#>Rando Ration
 Rando Ration<#>Рацион Рандо
 A high quality meal.\#Restores all HP and SP.<#>Высококачественный рацион.\#Восстанавливает все ОЗ и ОН.
+<!>ID<#>27
+<!>NAME<#>Condition Killer
 Condition Killer<#>Убийца недугов
 Ammonia, in the form of moisturising body cream.\#Removes most bad status effects, but tenses up.<#>Аммиак в виде увлажняющего бальзама для кожи.\#Снимает большинство негативных эффектов,\#но вы становитесь напряжённым.
+<!>ID<#>28
+<!>NAME<#>Nice Berries
 Nice Berries<#>Вкусные ягоды
 They are just nice. (Bulk Food)<#>Они просто вкусные. (Некачественная еда)
+<!>ID<#>29
+<!>NAME<#>Trauma Kit
 Trauma Kit<#>Хирургический набор
-"Surgeon in a bag". Alleviates: broken bones,\#brain damage, heart attacks, burns, and rupturing!<#>"Хирург в сумке". Полезен при переломах,\#сотрясении, инфаркте, ожогах и рваных ранах!
+"Surgeon in a bag". Alleviates: broken bones,\#brain damage, heart attacks, burns, and rupturing! <#>"Хирург в сумке". Полезен при переломах,\#сотрясении, инфаркте, ожогах и рваных ранах!
+<!>ID<#>30
+<!>NAME<#>Fermented Mystery
 Fermented Mystery<#>Забродившее нечто
 An enigma in a jar. (Barter Item)<#>Тайна в бутылке. (Предмет для обмена)
+<!>ID<#>31
+<!>NAME<#>Toilet Seat
 Toilet Seat<#>Туалетная сидушка
 Harkens back to a time of luxury.\#(Barter Item)<#>Отсылает ко временам зажиточности.\#(Предмет для обмена)
+<!>ID<#>32
+<!>NAME<#>Dollar
 Dollar<#>Доллар
 A beat up dollar bill, held together by duct tape.\#(Barter Item)<#>Помятая долларовая купюра, скреплённая изолентой.\#(Предмет для обмена)
+<!>ID<#>33
+<!>NAME<#>Manual I
 Manual I<#>Руководство I
 Spotting common symptoms of Garbage Insanity.*\#*Garbage Insanity not limited to listed symptoms.<#>Обнаружение базовых симптомов мусорного безумства.*\#*Мусорное безумство не ограничивается перечисленными симптомами.
+<!>ID<#>34
+<!>NAME<#>Polyethylene Bag
 Polyethylene Bag<#>Полиэтилентовый пакет
 It rustles at the sight of you.\#Keep away from strong gusts of wind.<#>Шуршит от одного прикосновения. Держите подальше\#от сильных порывов ветра.
+<!>ID<#>35
+<!>NAME<#>Rubber Projectile
 Rubber Projectile<#>Резиновый снаряд
 Rubber-based projectile weapon.\#Can also be used to play basketball.<#>Оружие в виде снаряда, сделанного из резины.\#С ним можно поиграть в баскетбол.
+<!>ID<#>36
+<!>NAME<#>Inflatable Head
 Inflatable Head<#>Надувная голова
 It's still warm.<#>Ещё тёплая.
+<!>ID<#>37
+<!>NAME<#>Teen Magazine
 Teen Magazine<#>Подростковый журнал
-Teen magazine, top seller\#ages: seven through twelve.<#>Популярный подростковый журнал,\#бестселлер у аудитории от 7 до 12 лет.
+Teen magazine, top seller \#ages: seven through twelve.<#>Популярный подростковый журнал,\#бестселлер у аудитории от 7 до 12 лет.
+<!>ID<#>38
+<!>NAME<#>Family Photos
 Family Photos<#>Семейные фотографии
 A set of beautiful memories.<#>Набор прекрасных воспоминаний.
+<!>ID<#>39
+<!>NAME<#>Gummy Worm
 Gummy Worm<#>Желейный червяк
 Antique confectionery. Kids' all time favourite.\#Recovers 160 HP. Don't cry now.<#>Антикварное кондитерское изделие, любимое детьми во все времена.\#Восстанавливает 160 ОЗ. Можно пустить ностальгическую слезу.
+<!>ID<#>40
+<!>NAME<#>Specific Key
 Specific Key<#>Особый ключ
 A very specific key.<#>Очень особый ключ.
+<!>ID<#>41
+<!>NAME<#>Exclusive Gummy
 Exclusive Gummy<#>Особый желейный червяк
 Limited edition gummy worm.\#Recovers 160 HP. Don't cry now.<#>Желейный червяк из ограниченной серии.\#Восстанавливает 160 ОЗ. Можно пустить\#ностальгическую слезу.
+<!>ID<#>42
+<!>NAME<#>Firebomb
 Firebomb<#>Огненная бомба
 A firebomb, can cause burning.<#>Огненная бомба, может легко поджечь.
+<!>ID<#>43
+<!>NAME<#>Joy
 Joy<#>Джой
 This drug makes you feel nothing.\#Use it in a pinch.<#>Этот наркотик отнимает у вас все чувства.\#Используйте лишь в крайнем случае.
+<!>ID<#>44
+<!>NAME<#>Green Paste
 Green Paste<#>Зелёная паста
 A strange mossy paste... Recovers some SP\#if drank. Will upset your stomach.<#>Странная моховая паста... Восстанавливает немного\#ОН при употреблении. Явно вызовет несварение.
+<!>ID<#>45
+<!>NAME<#>Bottle of Water...?
 Bottle of Water...?<#>Бутылка воды...?
 A drink so refreshing, it can bring back the dead...\#...this IS water, right?<#>Настолько освежающая жидкость, что может вернуть мёртвых...\#...Это же ТОЧНО вода?
+<!>ID<#>46
+<!>NAME<#>Lucrative Tea
 Lucrative Tea<#>Дешёвый чай
 An unsafe blend of tea.\#Maxes out TP, but makes you wary.<#>Нездоровая чайная смесь.\#Повышает ОТ до предела, но делает вас беспокойным.
+<!>ID<#>47
+<!>NAME<#>Bottle of Water...?
+Bottle of Water...?<#>Бутылка воды...?
 A bottle of something that resembles water.\#Likely the only drinkable thing left on the island.<#>Бутылка чего-то похожего на воду. Скорее всего,\#это единственная питьевая жидкость, оставшаяся на острове.
+<!>ID<#>48
+<!>NAME<#>Spiked Soda
 Spiked Soda<#>Крепкая газировка
 Diet Cocola Cola spiked with cheap alcohol.\#Recovers 50% of SP and gets you drunk.<#>Диетическая Кокола-кола, смешанная с дешёвым алкоголем.\#Восстанавливает 50% ОН и опьяняет.
+<!>ID<#>49
+<!>NAME<#>Muddy Cloth
 Muddy Cloth<#>Грязная одежда
-A mud-coated piece of fabric. So crusty it is no\#longer able to be worn. Appears to be a jersey.<#>Покрытый грязью кусок ткани. Настолько затвердевший,\#что его больше не надеть. Вроде как, это майка.
+A mud-coated piece of fabric. So crusty it is no \#longer able to be worn. Appears to be a jersey.<#>Покрытый грязью кусок ткани. Настолько затвердевший,\#что его больше не надеть. Вроде как, это майка.
+<!>ID<#>50
+<!>NAME<#>Cigarette Butt
 Cigarette Butt<#>Окурок
 The muddy remnants of a once-pristine cigarette.\#Its smell makes you nostalgic.<#>Грязные остатки того, что однажды было сигаретой.\#Запах пробуждает в вас ностальгию.
+<!>ID<#>51
+<!>NAME<#>Nugget
 Nugget<#>Кусочек курицы
 Try rubbing it on yourself in battle.\#Makes you stink.<#>Попробуйте потереть им себя в бою.\#Сделает вас вонючим.
+<!>ID<#>61
+<!>NAME<#>Party Pack
 Party Pack<#>Праздничный набор
 Drinks for everyone! Restores 200 HP to all party\#members. Capable of getting you drunk.<#>Выпивка для всех! Восстанавливает 200 ОЗ всем членам\#вашей группы. Опьяняет.
+<!>ID<#>62
+<!>NAME<#>Onion Vodka
 Onion Vodka<#>Луковая водка
 High chance of getting you drunk.\#Recovers 300 HP.<#>Скорее всего, опьянит вас.\#Восстанавливает 300 ОЗ.
+<!>ID<#>63
+<!>NAME<#>Olathian Whiskey
 Olathian Whiskey<#>Олейтский виски
 Guaranteed to get you wasted.\#Recovers 500 HP.<#>После него вы будете в стельку.\#Восстанавливает 500 ОЗ.
+<!>ID<#>68
+<!>NAME<#>Tissue
 Tissue<#>Платок
 The ultimate for drying your tears...\#When you have an issue.<#>Универсальное решение против слёз...\#Когда проблем впрок.
+<!>ID<#>70
+<!>NAME<#>Squirrel Jerky
 Squirrel Jerky<#>Мясо белки
 Dried squirrel meat.\#Recovers 300 HP.<#>Вяленое мясо белки.\#Восстанавливает 300 ОЗ.
+<!>ID<#>77
+<!>NAME<#>Cigarette
 Cigarette<#>Сигарета
 Flavor so smooth, it heals poison!\#(This ad is sponsored by Martlo Cigarettes)<#>Настолько приятная, что исцеляет отравление!\#(Эта реклама проспонсирована "Сигаретами Мартло")
+<!>ID<#>78
+<!>NAME<#>Pink Pill
 Pink Pill<#>Розовая таблетка
 Qualitas occulta.<#>Скрытое качество.
+<!>ID<#>79
+<!>NAME<#>Impeccable Gold Brolex
 Impeccable Gold Brolex<#>Безупречные золотые Бролексы
 Worth a small African country.\#(Barter Item)<#>За них можно купить небольшую африканскую страну.\#(Предмет для обмена)
+<!>ID<#>80
+<!>NAME<#>Imitation Gold Watch
 Imitation Gold Watch<#>Реплика золотых часов
-Worthless piece of plastic with\#a yellow coat of paint.<#>Бесполезный кусок пластика, покрытый жёлтой краской.
+Worthless piece of plastic with \#a yellow coat of paint.<#>Бесполезный кусок пластика, покрытый жёлтой краской.
+<!>ID<#>81
+<!>NAME<#>Cockroach Chalk
 Cockroach Chalk<#>Мел от тараканов
 Draw to kill.<#>Убийственная живопись.
+<!>ID<#>82
+<!>NAME<#>Stew in a Bag
 Stew in a Bag<#>Рагу в пакете
 Greasy meat stew. It squirms.\#Recovers 250 HP.<#>Масляное рагу из мяса. Скользкое.\#Восстанавливает 250 ОЗ.
+<!>ID<#>83
+<!>NAME<#>Manual II
 Manual II<#>Руководство II
-Authorized by the American High Court of\#Epidemiologists and Esteemed Clairvoyants.<#>За авторством эпидемиологов и почётных ясновидящих\#Верховного суда Америки.
+Authorized by the American High Court of \#Epidemiologists and Esteemed Clairvoyants.<#>За авторством эпидемиологов и почётных ясновидящих\#Верховного суда Америки.
+<!>ID<#>84
+<!>NAME<#>Cotton Candy
 Cotton Candy<#>Сладкая вата
 Sugar in the form of fluff.\#Recovers 200 HP and 20 SP.<#>Сахар в форме ваты.\#Восстанавливает 200 ОЗ и 20 ОН.
+<!>ID<#>85
+<!>NAME<#>Man Made Salts
 Man Made Salts<#>Искусственная соль
-Accidentaly developed during the 'Peak Potassium'\#crisis. Removes burning, oiled and buffs s. def.<#>Была создана случайно, во время кризиса "запредельного калия".\#Снимает статусы горения, масла, и усиливает сп. защиту.
+Accidentaly developed during the 'Peak Potassium' \#crisis. Removes burning, oiled and buffs s. def.<#>Была создана случайно, во время кризиса "запредельного калия".\#Снимает статусы горения, масла, и усиливает сп. защиту.
+<!>ID<#>86
+<!>NAME<#>Anaconda Virtue
 Anaconda Virtue<#>Анаконда Добродетель
 The cold, lifeless corpse of the\#"hottest" snake in The Franchise.<#>Холодный, безжизненный труп "самой горячей"\#змеи во Франшизе.
+<!>ID<#>87
+<!>NAME<#>Stefan Kindchild
 Stefan Kindchild<#>Стефан Добряк
 Snuffed out at his prime.\#Deceptively light to carry.<#>Погиб в самом расцвете сил.\#Неожиданно лёгкий.
+<!>ID<#>88
+<!>NAME<#>Jessie Mack
 Jessie Mack<#>Джесси Отче
 Genetic origins for most Olathian children.\#Sufferer of advanced cranial-bananism.<#>Генетический отец почти всех детей Олейта.\#Страдал острым черепномозговым бананизмом.
+<!>ID<#>89
+<!>NAME<#>Moe's Special Blend
 Moe's Special Blend<#>Особая смесь Мо
 Rumoured to be rich in protein and tomato sauce.\#Recovers 380 HP. 30 SP.<#>По слухам, богата белком и томатной пастой.\#Восстанавливает 380 ОЗ и 30 ОН.
+<!>ID<#>90
+<!>NAME<#>Tomato Sauce Packet
 Tomato Sauce Packet<#>Пакетик томатной пасты
 Chew on it and the tomato flavoured\#dust inside will be your reward. (Bulk Food)<#>Разгрызите его, и пыль со вкусом томата станет\#вашей наградой. (Некачественная еда)
+<!>ID<#>91
+<!>NAME<#>Antique Ham
 Antique Ham<#>Антикварный окорок
 More legend than actual food.\#Full party HP and SP restore.<#>Больше легедарная вещь, чем настоящая еда.\#Восстанавливает ОЗ и ОН всей группы.
+<!>ID<#>92
+<!>NAME<#>Crutch
 Crutch<#>Костыль
 Primitive weapon of a barbarous age.<#>Примитивное оружие первобытных времён.
+<!>ID<#>93
+<!>NAME<#>Baby Crow
 Baby Crow<#>Ворон-малыш
 This baby crow only has the brain span\#to remember what you tell it once.<#>У этого ворона-малыша хватает извилин\#запомнить только одну фразу.
+<!>ID<#>96
+<!>NAME<#>Storeroom Key
 Storeroom Key<#>Ключ от хранилища
-A literal skeleton key. Unlocks the\#Rando Army storeroom.<#>Ключ-отмычка. Открывает хранилище\#армии Рандо.
+A literal skeleton key. Unlocks the \#Rando Army storeroom.<#>Ключ-отмычка. Открывает хранилище\#армии Рандо.
+<!>ID<#>97
+<!>NAME<#>Rando Bobblehead
 Rando Bobblehead<#>Башкотряс Рандо
 A bobblehead toy made in Rando's image.\#It's in mint condition. (Barter Item)<#>Игрушка-башкотряс в виде Рандо.\#В отличном состоянии. (Предмет для обмена)
+<!>ID<#>98
+<!>NAME<#>Ripe Fruit
 Ripe Fruit<#>Спелый фрукт
 Piece of fruit indigenous to Garbage Island.\#By some miracle, it is fresh. Heals 200 HP.<#>Местный фрукт мусорного острова.\#Каким-то чудом свежий. Восстанавливает 200 ОЗ.
+<!>ID<#>100
+<!>NAME<#>Forbidden Magazine
 Forbidden Magazine<#>Запретный журнал
-"Deeply Depraved: True Degeneracy Edition"\#Banned in eighty-seven countries. (Barter Item)<#>"Глубокий разврат: версия истинной деградации" \#Запрещён в восьмидесяти семи странах. (Предмет для обмена)
+"Deeply Depraved: True Degeneracy Edition" \#Banned in eighty-seven countries. (Barter Item)<#>"Глубокий разврат: версия истинной деградации" \#Запрещён в восьмидесяти семи странах. (Предмет для обмена)
+<!>ID<#>101
+<!>NAME<#>Crow Jerky
 Crow Jerky<#>Воронье мясо
 Jerky made from the meat of a crow. It's tough,\#chewy, and generally flavorless. Heals 100 HP.<#>Вяленое мясо ворона. Жёсткое, резиновое,\#и обычно безвкусное. Восстанавливает 100 ОЗ.
+<!>ID<#>102
+<!>NAME<#>Weird Cassette Tape
 Weird Cassette Tape<#>Странная кассета
 A cassette tape that contains an otherworldly song.\#Valuable to the fishmen. (Barter Item)<#>Кассета, на которую записана потусторонняя песня.\#Ценна для рыболюдов. (Предмет для обмена)
+<!>ID<#>103
+<!>NAME<#>Baby Fishman
 Baby Fishman<#>Малыш-рыболюд
-An infant fishman.\#It nows lives rent-free inside your pockets.<#>Новорожденный рыболюд.\#Поселился в ваших карманах и не платит за аренду.
+An infant fishman. \#It nows lives rent-free inside your pockets.<#>Новорожденный рыболюд.\#Поселился в ваших карманах и не платит за аренду.
+<!>ID<#>104
+<!>NAME<#>Fried Fish
 Fried Fish<#>Жареная рыба
 Gone too soon... Restores 500 HP.<#>Ушла слишком рано... Восстанавливает 500 ОЗ.
+<!>ID<#>105
+<!>NAME<#>Monkey Wrench
 Monkey Wrench<#>Разводной ключ
 A handy tool for any job, both constructive and\#destructive. Mechanic's best friend.<#>Полезный инструмент для любого вида работ,\#от сборки до разборки. Лучший друг механика.
+<!>ID<#>106
+<!>NAME<#>Exotic Toilet Paper
 Exotic Toilet Paper<#>Экзотическая туалетная бумага
 The perfect commodity for cleaning your bum.\#Perhaps Joel can read what is written on it.<#>Идеальная продукция для подтирания задницы.\#Возможно, Джоэл сможет прочитать, что на ней написано.
+<!>ID<#>107
+<!>NAME<#>Velvet Scroll
 Velvet Scroll<#>Свиток Вельвета
 A scroll emblazoned with a technique of the Velvet\#arts. Alex may learn something from reading it.<#>Свиток, в котором расписана техника Вельветовых искусств.\#Алекс может что-то усвоить из него.
+<!>ID<#>108
+<!>NAME<#>Sean Shawn
 Sean Shawn<#>Шон Шоун
 A young Rando soldier driven insane by isolation.\#Acquired a taste for human flesh prior to death.<#>Молодой солдат Рандо, сошедший с ума в изоляции.\#Пристрастился к вкусу человеческой плоти перед смертью.
+<!>ID<#>109
+<!>NAME<#>Versace Bag Balloon
 Versace Bag Balloon<#>Шар-пакет Версаче
 Balloon made from an inflated polyethylene bag.\#A trademark creation of the Versace family.<#>Шар, сделанный из раздутого полиэтиленового пакета.\#Брендовая разработка семьи Версаче.
+<!>ID<#>110
+<!>NAME<#>Green Glob
 Green Glob<#>Зелёный сгусток
 A glob of viscous green slime. It emanates an odor\#almost reminiscent of raw fish.<#>Сгусток из вязкой зелёной слизи. Испускает вонь,\#напоминающую сырую рыбу.
+<!>ID<#>111
+<!>NAME<#>Small Key
 Small Key<#>Маленький ключ
 A small key to some door in the town hall.<#>Маленький ключ, открывающий одну из дверей\#в городском муниципалитете.
+<!>ID<#>112
+<!>NAME<#>Large Key
 Large Key<#>Большой ключ
 A large key to some door in the town hall.<#>Большой ключ, открывающий одну из дверей\#в городском муниципалитете.
+<!>ID<#>113
+<!>NAME<#>Propaganda Poster
 Propaganda Poster<#>Агитплакат
 A poster advocating for a local politican.\#Something is written on the back.<#>Плакат, продвигающий местного политика.\#Что-то написано на обороте.
+<!>ID<#>114
+<!>NAME<#>Mannequin Torso
 Mannequin Torso<#>Торс манекена
-The decrepit torso of a long-gone mannequin. A\#green substance leaks from its holes. (Barter Item)<#>Дряхлый торс манекена, давно отжившего своё. Из его дыр\#вытекает зелёная жидкость. (Предмет для обмена)
+The decrepit torso of a long-gone mannequin. A \#green substance leaks from its holes. (Barter Item)<#>Дряхлый торс манекена, давно отжившего своё. Из его дыр\#вытекает зелёная жидкость. (Предмет для обмена)
+<!>ID<#>116
+<!>NAME<#>Jerryrigged Doll
 Jerryrigged Doll<#>Самодельная кукла
 The torso of a mannequin combined with the\#head of a blowup doll. Oh my. (Barter Item)<#>Торс манекена с приделанной головой секс-куклы.\#О боже. (Предмет для обмена)
+<!>ID<#>117
+<!>NAME<#>Half-Eaten Jerky
 Half-Eaten Jerky<#>Недоеденное мясо
 A piece of mystery jerky with a big bite taken\#out of it. Recovers 150 HP.<#>Неизвестное мясо, от которого откушен\#большой кусок. Восстанавливает 150 ОЗ.
+<!>ID<#>118
+<!>NAME<#>Stank Perfume
 Stank Perfume<#>Вонючие духи
 The rancid odor will revive an ally, at a cost.<#>Мерзкий запах поднимет союзника на ноги, но какой ценой?
+<!>ID<#>119
+<!>NAME<#>Moldy Pizza
 Moldy Pizza<#>Плесневелая пицца
 A pizza that has been reclaimed by nature. Heals\#the entire party fully, but with some side effects.<#>Пицца, которой завладела природа. Полностью восстанавливает\#ОЗ всей группы, но с некоторыми побочными эффектами.
+<!>ID<#>120
+<!>NAME<#>Rusty Spade
 Rusty Spade<#>Ржавая лопата
 A shovel coated in many layers of rust. One can\#only imagine how many graves it was used to dig.<#>Лопата, покрытая несколькими слоями ржавчины. Можно\#лишь представить, сколько могил ей выкопали.
+<!>ID<#>121
+<!>NAME<#>Dried Herb
 Dried Herb<#>Высушенная трава
 Brittle snack for desert-farers. Restores 150 HP and\#relieves weirdness.<#>Ломкая закуска для пустынных странников. Восстанавливает\#150 ОЗ и облегчает странные чувства.
+<!>ID<#>122
+<!>NAME<#>Healthy Herb
 Healthy Herb<#>Целебная трава
 A leafy green that lifts your spirits with\#every bite. Heals 350 HP and cures poison.<#>Зелёная трава, повышающая боевой дух с каждым\#укусом. Восстанавливает 350 ОЗ и исцеляет отравление.
+<!>ID<#>123
+<!>NAME<#>Cactus Fruit
 Cactus Fruit<#>Кактусовый плод
 A sweet treat that hurts to eat. Recovers 50 SP\#in exchange for 50 HP.<#>Грустно, но вкусно. Восстанавливает 50 ОН\#в обмен на 50 ОЗ.
+<!>ID<#>124
+<!>NAME<#>Squirmy Cheese
 Squirmy Cheese<#>Разлезшийся сыр
 A hunk of cheese with a crunchy surprise inside.\#Heals 500 HP, but has a high chance to nauseate.<#>Кусочек сыра с хрустящей сердцевиной.\#Восстанавливает 500 ОЗ, но с большим шансом вызовет тошноту.
+<!>ID<#>125
+<!>NAME<#>Exotic Pipe
 Exotic Pipe<#>Экзотическая трубка
 A cornpipe loaded with strange herbs and spices.\#Heals poison for three uses, but applies weirdness.<#>Трубка, набитая странными травами и специями. Исцеляет отравление\#за три использования, но накладывает странность.
+<!>ID<#>126
+<!>NAME<#>Muck Rum
 Muck Rum<#>Дрянной ром
 Chemical runoff mixed with a prick of ginger.\#Restores 250 HP, but fucks you up bad.<#>Химическая бодяга, смешанная со щепоткой имбиря.\#Восстанавливает 250 ОЗ, но сильно хуёвит.
+<!>ID<#>127
+<!>NAME<#>Gold Tooth
 Gold Tooth<#>Золотой зуб
 Painted with gold to hide its rotten core.\#Largely useless.<#>Покрыт золотой краской, чтобы скрыть кариес.\#Очень бесполезен.
+<!>ID<#>128
+<!>NAME<#>Book of Tactics
 Book of Tactics<#>Книга тактики
 An old novel that Joel likes to read in his\#spare time. Several pages are missing.<#>Старый роман, который Джоэл любит читать в свободное\#время. Несколько страниц отсутствуют.
+<!>ID<#>129
+<!>NAME<#>Bloodstained Cleaver
 Bloodstained Cleaver<#>Кровавый тесак
-If you listen closely, you can hear the screams\#of its former victims. (Barter Item)<#>Если хорошо прислушаться, можно услышать крики его\#прошлых жертв. (Предмет для обмена)
+If you listen closely, you can hear the screams \#of its former victims. (Barter Item)<#>Если хорошо прислушаться, можно услышать крики его\#прошлых жертв. (Предмет для обмена)
+<!>ID<#>130
+<!>NAME<#>Fetid Lung
 Fetid Lung<#>Вонючее лёгкое
 Human lung marinated in decades' worth of highly\#toxic gases. Smells unpleasant. (Barter Item)<#>Человеческое лёгкое, мариновавшееся в токсичных газах\#десятки лет. Пахнет неприятно. (Предмет для обмена)
+<!>ID<#>131
+<!>NAME<#>Salt Cake
 Salt Cake<#>Солевой торт
 Sodium-based confection. Big enough to share\#with the whole party. Removes burning and oiled up.<#>Сладость, основным ингредиентом которой является натрий. Достаточно\#большой, чтобы поделиться со всеми. Снимает статусы горения и масла.
+<!>ID<#>132
+<!>NAME<#>Mustache Trimmer
 Mustache Trimmer<#>Триммер для усов
 The sworn enemy of facial hairs everywhere.\#So rusty it barely even cuts anymore.<#>Заклятый враг лицевой растительности по всему миру.\#Настолько ржавый, что едва режет.
+<!>ID<#>133
+<!>NAME<#>Minty Gum
 Minty Gum<#>Мятная жвачка
 A piece of minty chewing gum. Restores 100 SP\#per chew, but its flavor will fade after five uses.<#>Кусок мятной жвачки. Восстанавливает 100 ОН за раз,\#но вкус пропадёт спустя пять использований.
+<!>ID<#>134
+<!>NAME<#>Satan's Sauce
 Satan's Sauce<#>Соус Сатаны
-Devilishly hot sauce. Increases attack, but sets you\#ablaze. Three drops left in the bottle.<#>Дьявольски острый соус. Повышает атаку, но буквально\#воспламеняет вас. В бутылке осталось три капельки.
+Devilishly hot sauce. Increases attack, but sets you \#ablaze. Three drops left in the bottle.<#>Дьявольски острый соус. Повышает атаку, но буквально\#воспламеняет вас. В бутылке осталось три капельки.
+<!>ID<#>135
+<!>NAME<#>Rare Fang
 Rare Fang<#>Редкий клык
-A razor-sharp fang coated with poison. Belonged to a\#species of snake that is now extinct. (Barter Item)<#>Острый как бритва клык, покрытый ядом. Принадлежал\#ныне вымершему виду змей. (Предмет для обмена)
+A razor-sharp fang coated with poison. Belonged to a \#species of snake that is now extinct. (Barter Item)<#>Острый как бритва клык, покрытый ядом. Принадлежал\#ныне вымершему виду змей. (Предмет для обмена)
+<!>ID<#>136
+<!>NAME<#>Bottle of Oil
 Bottle of Oil<#>Бутылка масла
 A vat of the slickest oil around. Move twice\#in one turn; just don't get burned.<#>Ёмкость самого липкого масла в округе. Двигайтесь дважды\#за один ход; только не сгорите.
+<!>ID<#>137
+<!>NAME<#>Rooty Carrot
 Rooty Carrot<#>Коренастая морковь
-Fresh from the sacred earth.\#Restores 50 HP and helps your eyes. (Bulk Food)<#>Свежесорванная со священной земли. Восстанавливает 50 ОЗ\#и благоприятно влияет на зрение. (Низкокачественная еда)
+Fresh from the sacred earth. \#Restores 50 HP and helps your eyes. (Bulk Food)<#>Свежесорванная со священной земли. Восстанавливает 50 ОЗ\#и благоприятно влияет на зрение. (Низкокачественная еда)
+<!>ID<#>138
+<!>NAME<#>Instant Coffee Tin
 Instant Coffee Tin<#>Банка растворимого кофе
 A can of instant coffee. If only you had\#some water to use it with...<#>Банка растворимого кофе. Если бы у вас только\#была вода...
+<!>ID<#>139
+<!>NAME<#>Bottle of Coffee
 Bottle of Coffee<#>Бутылка кофе
 A jolt for the system. Recovers 75% of HP and\#SP and removes sleep.<#>Встряска для мозгов. Восстанавливает 75% ОЗ и\#пробуждает ото сна.
+<!>ID<#>140
+<!>NAME<#>Cup of Water
 Cup of Water<#>Стакан воды
 Two and a half swigs of crisp goodness. Splash on\#a party member to remedy fright and burning.<#>Два с половиной глотка освежающей вкуснятины.\#Брызните на члена группы, чтобы снять страх и горение.
+<!>ID<#>141
+<!>NAME<#>Malicious Stereo
 Malicious Stereo<#>Зловредная стереосистема
 A busted car stereo that still makes noise.\#Sometimes talks in unknown tongues. (Barter Item)<#>Сломанная стереосистема из машины, которая всё ещё издаёт\#звук. Иногда разговаривает неизвестным языком. (Предмет для обмена)
+<!>ID<#>142
+<!>NAME<#>Blood Wine
 Blood Wine<#>Кровавое вино
 A life-stealing drink. Cuts maximum HP by 100\#to fully restore HP and SP. Good for three uses.<#>Напиток, похищающий жизнь. Снижает максимальное ОЗ на 100,\#и полностью восстанавливает ОЗ и ОН. Его тут на три глотка.
+<!>ID<#>143
+<!>NAME<#>Petroleum Firebomb
 Petroleum Firebomb<#>Бензиновая бомба
 A crudely made bomb filled with crude.\#Can cause burning.<#>Кустарно смастерённая бомба, наполненная бензином.\#Вызывает горение.
+<!>ID<#>144
+<!>NAME<#>Premium Cigar
 Premium Cigar<#>Премиумная сигара
 A powerful cigar that must be treated with respect.\#Heals most ailments, but makes you winded.<#>Могущественная сигара, заслужившая уважение.\#Исцеляет большинство статусов, но добавляет вам одышку.
+<!>ID<#>145
+<!>NAME<#>Ice Pack
 Ice Pack<#>Мешок льда
 A bag of ice to sooth your aching head. Alleviates\#stun, rage, and pissed.<#>Мешок льда, смягчающий головную боль.\#Облегчает оглушение, ярость и раздражённость.
+<!>ID<#>146
+<!>NAME<#>Mack Key
 Mack Key<#>Ключ Отче
 An old silver key. Can be used to unlock\#the Mack Shack.<#>Старый серебряный ключ. Им можно\#открыть хижину Отче.
+<!>ID<#>147
+<!>NAME<#>Spray Can
 Spray Can<#>Баллончик с краской
 A can of white spray paint. Well-used.<#>Баллончик белой краски. Неполный.
+<!>ID<#>148
+<!>NAME<#>Crow Egg
 Crow Egg<#>Воронье яйцо
 Spawn of an Olathian crow, yet to hatch.\#Restores 200 HP.<#>Место рождения олейтской вороны, через которое ей ещё\#предстоит проклюнуться. Восстанавливает 200 ОЗ.
+<!>ID<#>149
+<!>NAME<#>Scrambled Crow Egg
 Scrambled Crow Egg<#>Разбитое воронье яйцо
 A crow egg that's seen better days.\#Restores 500 HP, but nauseates.<#>Воронье яйцо, видавшее лучшие деньки.\#Восстанавливает 500 ОЗ, но вызывает тошноту.
+<!>ID<#>150
+<!>NAME<#>Silver Bullet
 Silver Bullet<#>Серебряная пуля
 That which can kill the unkillable. Does not fit any\#known firearm. (Barter Item)<#>Та, что может убить неубиваемое. Не помещается ни в одно\#известное оружие. (Предмет для обмена)
+<!>ID<#>151
+<!>NAME<#>Meat Nugget
 Meat Nugget<#>Кусочек мяса
 A debatably edible hunk of viscera. Can nauseate\#and make you feel nasty. (Bulk Food)<#>С натяжкой съедобный шарик из потрохов. Вызывает тошноту и\#омерзение. (Некачественная еда)
+<!>ID<#>152
+<!>NAME<#>Scummy Valve
 Scummy Valve<#>Мерзкий вентиль
 Old valve slathered in slime and other gunk.\#An engraving on the side reads "S.R."<#>Старый вентиль, покрытый слизью и прочей дрянью.\#Гравировка на обороте гласит: "С. Р."
+<!>ID<#>153
+<!>NAME<#>Bloody Valve
 Bloody Valve<#>Кровавый вентиль
 Old valve covered in blood and soft tissue.\#An engraving on the side reads "U.S."<#>Старый вентиль, покрытый кровью и кусочками мяса.\#Гравировка на обороте гласит: "С. С."
+<!>ID<#>154
+<!>NAME<#>Cat Postcard
 Cat Postcard<#>Открытка с котом
 A postcard with an adorable cat drawn on the front.\#Just looking at it makes your heart melt.<#>Открытка с милым котом на лицевой части.\#Лишь от одного взгляда ваше сердце тает.
+<!>ID<#>155
+<!>NAME<#>Diet Rando Ration
 Diet Rando Ration<#>Диетический рацион Рандо
 A slight-less high quality meal.\#Restores 75% of HP and SP.<#>Чуть менее высококачественный рацион.\#Восстанавливает 75% ОЗ и ОН.
+<!>ID<#>156
+<!>NAME<#>Vagabond's Globe
 Vagabond's Globe<#>Глобус бродяги
 Antique factory defect. No countries, paths, or\#borders: a true wanderer's treasure. (Barter Item)<#>Антикварный производственный брак. Ни стран, ни дорог,\#ни границ: настоящее сокровище странника. (Предмет для обмена)
+<!>ID<#>157
+<!>NAME<#>Century Sprats
 Century Sprats<#>Вековые шпроты
 Old Soviet delicacy. More oil than fish; full HP\#restore, raises agility and HP. Lowers defenses.<#>Старый советский деликатес. Больше масла чем рыбы: полностью\#восстанавливают и повышают ОЗ, а также ловкость. Понижают защиту.
+<!>ID<#>158
+<!>NAME<#>Bottle of Blood
 Bottle of Blood<#>Бутылка крови
 A drink for vampires. For humans, a decent weapon.\#Throw to nauseate most foes.<#>Напиток вампиров. Для людей - солидное оружие.\#Бросьте, чтобы вызвать у противника тошноту.
+<!>ID<#>159
+<!>NAME<#>Tactics: Scheming
 Tactics: Scheming<#>Тактика: планирование
 A missing page from a Book of Tactics.\#Joel should be able to glean something from it.<#>Недостающая страница из книги тактики.\#Джоэл, наверное, сможет что-нибудь усвоить из неё.
+<!>ID<#>160
+<!>NAME<#>Tactics: Deception
 Tactics: Deception<#>Тактика: хитрость
+A missing page from a Book of Tactics.\#Joel should be able to glean something from it.<#>Недостающая страница из книги тактики.\#Джоэл, наверное, сможет что-нибудь усвоить из неё.
+<!>ID<#>161
+<!>NAME<#>Tactics: Misdirection
 Tactics: Misdirection<#>Тактика: дезориентация
+A missing page from a Book of Tactics.\#Joel should be able to glean something from it.<#>Недостающая страница из книги тактики.\#Джоэл, наверное, сможет что-нибудь усвоить из неё.
+<!>ID<#>162
+<!>NAME<#>Manual Scrap
 Manual Scrap<#>Страница из руководства
 Page torn from a book that mysteriously\#disappeared from shelves across Olathe.<#>Страница, вырванная из книги, которая загадочно\#пропала со всех полок магазинов Олейта.
+<!>ID<#>163
+<!>NAME<#>Cosmonaut Food Tube
 Cosmonaut Food Tube<#>Пищевой тюбик
-Sustanence for space men. The labels are all in\#Russian, so eat with caution. (Bulk Food)<#>Пища для космонавтов. Вся этикетка на украинском,\#так что ешьте с осторожностью. (Некачественная еда)
+Sustanence for space men. The labels are all in \#Russian, so eat with caution. (Bulk Food)<#>Пища для космонавтов. Вся этикетка на украинском,\#так что ешьте с осторожностью. (Некачественная еда)
+<!>ID<#>164
+<!>NAME<#>Loitering Ticket
 Loitering Ticket<#>Талон за тунеядство
-"By the powers vested in me, by God and Nixon,\#I hereby fine you 10 magazines." - Copper Silver<#>"Властью, данной мне богом и Никсоном, настоящим я\#налагаю на вас штраф в размере 10 журналов." - Сильвер Коппер.
+"By the powers vested in me, by God and Nixon, \#I hereby fine you 10 magazines." - Copper Silver<#>"Властью, данной мне богом и Никсоном, настоящим я\#налагаю на вас штраф в размере 10 журналов." - Сильвер Коппер.
+<!>ID<#>165
+<!>NAME<#>Suite Key
 Suite Key<#>Ключ от номера
 Key for a suite in the Sweet Breeze Hotel.\#The room number is not listed.<#>Ключ постояльца отеля "Тёплый бриз".\#Комната с таким номером не числится.
+<!>ID<#>166
+<!>NAME<#>Mystery Jerky
+Mystery Jerky<#>Неизвестное мясо
+Dried meat of common Olathian animals.\#Recovers 300 HP.<#>Вяленое мясо распространённых олейтских животных.\#Восстанавливает 300 ОЗ.
+<!>ID<#>167
+<!>NAME<#>Salt Souffle
 Salt Souffle<#>Солевое суфле
 The only dish comprised of 100% pure sodium.\#Heals 350 HP and removes oiled up, burning.<#>Единственное блюдо, состоящее из 100%-го чистого натрия.\#Восстанавливает 350 ОЗ и снимает статусы масла и горения.
+<!>ID<#>168
+<!>NAME<#>Balloon Snake
 Balloon Snake<#>Шарик-змея
 Serpentus helius. Friendlier than most snakes.<#>Serpentus helius. Дружелюбнее большинства змей.
+<!>ID<#>169
+<!>NAME<#>Meat Shake
 Meat Shake<#>Змеиное мясо
 A delicious treat made from meat.<#>Блюдо-деликатес, сделанное из мяса змеи.
+<!>ID<#>170
+<!>NAME<#>Salty Jerky
 Salty Jerky<#>Солёное мясо
 The salt overpowers any flavor the meat once had.\#Restores 400 HP, but makes you feel nasty.<#>Соль перебивает любые вкусы, которые это мясо когда-то имело.\#Восстанавливает 400 ОЗ, но ценой омерзения.
+<!>ID<#>171
+<!>NAME<#>Downer Cake
 Downer Cake<#>Занудный пирог
 Bizarre cuisine of Downertown origin. It's crunchy.\#Restores 80 SP. Ups Sp. Def. May nauseate.<#>Чудная кухня занудноградного происхождения. Хрустит.\#Восстанавливает 80 ОН и повышает сп. защиту. Может вызвать тошноту.
+<!>ID<#>172
+<!>NAME<#>Raddish Gin
 Raddish Gin<#>Редисовый джин
 Weak alcohol. Low chance of getting you drunk.\#Recovers 100 HP.<#>Слабоалкогольный. Вероятно, не опьянит.\#Восстанавливает 100 ОЗ.
+<!>ID<#>173
+<!>NAME<#>Kennedy's Binos
 Kennedy's Binos<#>Бинокль Кеннеди
-Double-wide spyglass used to see what the naked\#eye cannot. The lenses are cracked.<#>Удвоенная подзорная труба, позволяет увидеть то, что\#не видно невооружённым глазом. Линзы треснули.
+Double-wide spyglass used to see what the naked \#eye cannot. The lenses are cracked.<#>Удвоенная подзорная труба, позволяет увидеть то, что\#не видно невооружённым глазом. Линзы треснули.
+<!>ID<#>174
+<!>NAME<#>Filthy Razor
 Filthy Razor<#>Грязная бритва
 Instrument of war against facial hair.\#It's disgusting, but still sharp enough to cut.<#>Инструмент ведения войны против лицевой растительности.\#Отвратительная, но всё ещё достаточно острая для резки.
+<!>ID<#>175
+<!>NAME<#>Rando Parcel
 Rando Parcel<#>Конверт Рандо
 An envelope containing multiple letters.\#Sealed with official Rando Army red wax.<#>Конверт с несколькими письмами внутри.\#Запечатан официальным красным штампом армии Рандо.
+<!>ID<#>176
+<!>NAME<#>Fishy Jerky
 Fishy Jerky<#>Рыбье мясо
 Dried meat of a fishman. Something about the taste\#makes you uncomfortable. Heals 250 HP.<#>Вяленое мясо рыболюда. Что-то во вкусе вызывает в вас\#неприятные чувства. Восстанавливает 250 ОЗ.
+<!>ID<#>177
+<!>NAME<#>Rando Coin
 Rando Coin<#>Монета Рандо
 The official currency of the Rando Army.\#Not recognized by any other group or individual.<#>Основная валюта армии Рандо.\#Ничего не стоит у других группировок и людей.
+<!>ID<#>178
+<!>NAME<#>Warm Bag
 Warm Bag<#>Тёплый пакет
 The trashbag formerly humped by Larry Davis.\#It reeks of decomposition.<#>Мусорный пакет, который ранее долбил Ларри Дэвис.\#Воняет разложением.
+<!>ID<#>179
+<!>NAME<#>Broken AK
 Broken AK<#>Сломанный АК
 A Kalashnikov assault rifle.\#Old, mishandled, and inoperable.<#>Штурмовая винтовка Калашникова.\#Старая, испорченная и нерабочая.
+<!>ID<#>180
+<!>NAME<#>Antique Rifle
 Antique Rifle<#>Антикварная винтовка
-A WWII era bolt-action rifle.\#The chamber is empty.<#>Винтовка со скользящим затвором периода Второй\#мировой войны. Патронник пуст.
+A WWII era bolt-action rifle. \#The chamber is empty.<#>Винтовка со скользящим затвором периода Второй\#мировой войны. Патронник пуст.
+<!>ID<#>181
+<!>NAME<#>Jeremy's Shotgun
 Jeremy's Shotgun<#>Дробовик Джереми
 A double-barrel shotgun formerly owned by Jeremy\#Denkins. Worn-out from years of repeated use.<#>Двуствольный дробовик, ранее принадлежавший Джереми Денкинсу.\#Износился с годами постоянного пользования.
+<!>ID<#>182
+<!>NAME<#>Dull Pickaxe
 Dull Pickaxe<#>Тупая кирка
 A well-used mining implement.\#Can be thrown in battle. Causes bleeding.<#>Побывавший в интенсивной эксплуатации инструмент добычи\#ископаемых. Можно бросить в бою. Вызывает кровотечение.
+<!>ID<#>183
+<!>NAME<#>Mysterious Key
 Mysterious Key<#>Загадочный ключ
 A key to an unspecified door.<#>Ключ от неизвестной двери.
+<!>ID<#>184
+<!>NAME<#>Aromatherapy Guide
 Aromatherapy Guide<#>Руководство по ароматерапии
 A booklet promoting the use and benefits of\#aromatherapy. The pages are salty.<#>Буклет, рекламирующий ароматерапию и рассказывающий о её\#преимуществах. Страницы все в соли.
+<!>ID<#>185
+<!>NAME<#>Antique Vase
 Antique Vase<#>Антикварная ваза
 Ancient pottery of Marauder design.\#Looks like it could carry a lot of water.<#>Древнее керамическое изделие в мародёрском стиле.\#На вид, в неё вместится много воды.
+<!>ID<#>186
+<!>NAME<#>Vase of Spring Water
 Vase of Spring Water<#>Ваза родниковой воды
 Ancient pottery filled with spring water.\#So refreshing, it can revive the dead.<#>Древнее керамическое изделие, наполненное родниковой водой.\#Настолько освежает, что может возродить из мёртвых.
+<!>ID<#>187
+<!>NAME<#>Baby Fishman in Vase
 Baby Fishman in Vase<#>Малыш-рыбюлюд в вазе
-An infant fishman.\#It nows lives rent-free inside a vase of water.<#>Новорожденный рыболюд.\#Теперь поселился в вазе с водой и не платит за аренду.
+An infant fishman. \#It nows lives rent-free inside a vase of water.<#>Новорожденный рыболюд.\#Теперь поселился в вазе с водой и не платит за аренду.

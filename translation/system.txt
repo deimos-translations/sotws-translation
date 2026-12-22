@@ -1,5 +1,8 @@
-Mags<#>Журналы
-Flourish<#>Доп.
+<!>ID<#>1
+<!>NAME<#>Armor Types
+Flourish<#>
+<!>ID<#>3
+<!>NAME<#>Skill Types
 Techniques<#>Техники
 Hints<#>Подсказки
 Topics<#>Темы
@@ -9,9 +12,20 @@ Stances<#>Стойки
 Trashy Tricks<#>Мусорные трюки
 Smooth Moves<#>Плавные движения
 Investments<#>Инвестиции
-Moves<#>Движения
 Artistry<#>Артистичность
 Skulduggery<#>Надувательство
+Moves<#>Движения
+<!>ID<#>4
+<!>NAME<#>Weapon Types
+Pistol<#>Пистолет
+Trowel<#>Лопатка
+Ring<#>Кольцо
+Bottle<#>Бутылка
+Knife<#>Нож
+Hands<#>Руки
+Bats<#>Биты
+<!>ID<#>6
+<!>NAME<#>Terms
 MaxHP<#>Макс. ОЗ
 MaxSP<#>Макс. ОН
 ATK<#>АТК
@@ -21,6 +35,7 @@ S.DEF<#>СП. ЗЩТ
 AGI<#>ЛОВ
 LUCK<#>УДЧ
 Weapon<#>Оружие
+Flourish<#>
 Head<#>Голова
 Body<#>Тело
 Accessory<#>Аксессуар
@@ -53,11 +68,9 @@ Skill Points<#>Очки навыков
 SP<#>ОН
 Tech Points<#>Очки техники
 TP<#>ОТ
-Pistol<#>Пистолет
-Trowel<#>Лопатка
-Ring<#>Кольцо
-Bottle<#>Бутылка
-Knife<#>Нож
-Hands<#>Руки
-Bats<#>Биты
+<!>ID<#>7
+<!>NAME<#>Currency Unit
+Mags<#>Журналы
+<!>ID<#>8
+<!>NAME<#>Game Title
 LISA: The Pointless - Scholar of the Wilbur Sin<#>

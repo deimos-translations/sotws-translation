@@ -1,166 +1,795 @@
+<!>ID<#>1
+<!>NAME<#>Darry Sweets
 Darry Sweets<#>Дэрри Сладостный
+<!>ID<#>2
+<!>NAME<#>Dex Muldoon
 Dex Muldoon<#>Декс Малдун
+<!>ID<#>3
+<!>NAME<#>Pedro Rodrigez
 Pedro Rodrigez<#>Педро Родригез
+<!>ID<#>4
+<!>NAME<#>Sean Shawn
 Sean Shawn<#>Шон Шоун
+<!>ID<#>5
+<!>NAME<#>Roland Von Buckingham
 Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>6
+<!>NAME<#>Richie Cheasedust
 Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>7
+<!>NAME<#>Bob Versace
 Bob Versace<#>Боб Версаче
+<!>ID<#>8
+<!>NAME<#>Rag Maggot
 Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>9
+<!>NAME<#>Rag Maggot
+Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>10
+<!>NAME<#>Rag Maggot
+Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>11
+<!>NAME<#>Rag Maggot
+Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>12
+<!>NAME<#>Rag Maggot
+Rag Maggot<#>Тряпичный опарыш
+<!>ID<#>13
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>14
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>15
+<!>NAME<#>Chaz
 Chaz<#>Чаз
+<!>ID<#>16
+<!>NAME<#>Rubber Projectile
 Rubber Projectile<#>Резиновый снаряд
+<!>ID<#>17
+<!>NAME<#>Vinny Ramón
 Vinny Ramón<#>Винни Рамон
+<!>ID<#>18
+<!>NAME<#>Lin Rhodes
 Lin Rhodes<#>Лин Родс
+<!>ID<#>19
+<!>NAME<#>Chet Blur
 Chet Blur<#>Чет Блюр
+<!>ID<#>20
+<!>NAME<#>Anaconda Virtue
 Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>21
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>22
+<!>NAME<#>Arnold Shpitz
 Arnold Shpitz<#>Арнольд Шпиц
+<!>ID<#>23
+<!>NAME<#>Core
 Core<#>Ядро
+<!>ID<#>24
+<!>NAME<#>Polyfold
 Polyfold<#>Полискладка
+<!>ID<#>25
+<!>NAME<#>Monofold
 Monofold<#>Моноскладка
+<!>ID<#>26
+<!>NAME<#>Wilbur Sin
 Wilbur Sin<#>Уилбур Грех
+<!>ID<#>27
+<!>NAME<#>Doyle Muscare
 Doyle Muscare<#>Дойл Мускейр
+<!>ID<#>28
+<!>NAME<#>Competitor
 Competitor<#>Соперник
+<!>ID<#>29
+<!>NAME<#>Lord Baxter Umpire
 Lord Baxter Umpire<#>Лорд Бакстер Умпайр
+<!>ID<#>30
+<!>NAME<#>Cormack Rex
 Cormack Rex<#>Кормак Рекс
+<!>ID<#>31
+<!>NAME<#>Muffin
 Muffin<#>Маффин
+<!>ID<#>32
+<!>NAME<#>Alcohol Keeth
 Alcohol Keeth<#>Алкоголь Кит
+<!>ID<#>33
+<!>NAME<#>Senyor Keister
 Senyor Keister<#>Сеньор Кейстер
+<!>ID<#>34
+<!>NAME<#>Jessie Mack
 Jessie Mack<#>Джесси Отче
+<!>ID<#>35
+<!>NAME<#>Alejandro Babbage
 Alejandro Babbage<#>Алехандро Бэббэдж
+<!>ID<#>36
+<!>NAME<#>Alejandro Babbage
+Alejandro Babbage<#>Алехандро Бэббэдж
+<!>ID<#>37
+<!>NAME<#>Clyde Cyclone
 Clyde Cyclone<#>Клайд Циклон
+<!>ID<#>38
+<!>NAME<#>Bob Versace
+Bob Versace<#>Боб Версаче
+<!>ID<#>39
+<!>NAME<#>Bob Versace
+Bob Versace<#>Боб Версаче
+<!>ID<#>40
+<!>NAME<#>Bob Versace
+Bob Versace<#>Боб Версаче
+<!>ID<#>41
+<!>NAME<#>Obsessed Bag
 Obsessed Bag<#>Одержимый пакет
+<!>ID<#>42
+<!>NAME<#>Cruel Sack
 Cruel Sack<#>Жестокий пакет
+<!>ID<#>43
+<!>NAME<#>Raymund Ripe
 Raymund Ripe<#>Рэймонд Райп
+<!>ID<#>44
+<!>NAME<#>Dex Muldoon
+Dex Muldoon<#>Декс Малдун
+<!>ID<#>45
+<!>NAME<#>Silvester de Maistre
 Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>46
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>47
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>48
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>49
+<!>NAME<#>Avatar of Hatred
 Avatar of Hatred<#>Отражение ненависти
+<!>ID<#>50
+<!>NAME<#>Donnie Sand
 Donnie Sand<#>Донни Сэнд
+<!>ID<#>51
+<!>NAME<#>Ross Hillock
 Ross Hillock<#>Росс Хиллок
+<!>ID<#>52
+<!>NAME<#>Kirf Dinkle
 Kirf Dinkle<#>Кирф Динкл
+<!>ID<#>53
+<!>NAME<#>Shadowy Figure
 Shadowy Figure<#>Тёмный силуэт
+<!>ID<#>54
+<!>NAME<#>Shadowy Figure
+Shadowy Figure<#>Тёмный силуэт
+<!>ID<#>55
+<!>NAME<#>Shadowy Figure
+Shadowy Figure<#>Тёмный силуэт
+<!>ID<#>56
+<!>NAME<#>Shadowy Figure
+Shadowy Figure<#>Тёмный силуэт
+<!>ID<#>57
+<!>NAME<#>Infinimobile
 Infinimobile<#>Бесконечномобиль
+<!>ID<#>58
+<!>NAME<#>Infinimobile
+Infinimobile<#>Бесконечномобиль
+<!>ID<#>59
+<!>NAME<#>Tingles The Clown
 Tingles The Clown<#>Клоун Тинглс
+<!>ID<#>60
+<!>NAME<#>Onion Ploom
 Onion Ploom<#>Онион Плум
+<!>ID<#>61
+<!>NAME<#>Spence Mack
 Spence Mack<#>Спенс Отче
+<!>ID<#>62
+<!>NAME<#>Spanks Star
 Spanks Star<#>Спэнкс Стар
+<!>ID<#>63
+<!>NAME<#>The Unspoken One
 The Unspoken One<#>Безмолвный
+<!>ID<#>64
+<!>NAME<#>Geronimo Phantasmata
 Geronimo Phantasmata<#>Джеронимо Фантазмата
+<!>ID<#>65
+<!>NAME<#>Carrot Tail
 Carrot Tail<#>Кэррот Тейл
+<!>ID<#>66
+<!>NAME<#>Douglass Fiat
 Douglass Fiat<#>Дуглас Фиат
+<!>ID<#>67
+<!>NAME<#>Maurice Falcon
 Maurice Falcon<#>Морис Фэлкон
+<!>ID<#>68
+<!>NAME<#>William Double J Palmer
 William Double J Palmer<#>Уильям Дабл Джей Палмер
+<!>ID<#>69
+<!>NAME<#>Matty Mack
 Matty Mack<#>Мэтти Отче
+<!>ID<#>70
+<!>NAME<#>Derb Wesley Jr.
 Derb Wesley Jr.<#>Дерб Уэсли мл.
+<!>ID<#>71
+<!>NAME<#>The Kent
 The Kent<#>Кент
+<!>ID<#>73
+<!>NAME<#>Russel Bats
 Russel Bats<#>Рассел Бэтс
+<!>ID<#>74
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>75
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>76
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>77
+<!>NAME<#>Chandler Sinclair
 Chandler Sinclair<#>Чендлер Синклер
+<!>ID<#>78
+<!>NAME<#>Tibby Dobs
 Tibby Dobs<#>Тибби Добс
+<!>ID<#>79
+<!>NAME<#>Stefan Kindchild
 Stefan Kindchild<#>Стефан Добряк
+<!>ID<#>80
+<!>NAME<#>Stefan Kindchild
+Stefan Kindchild<#>Стефан Добряк
+<!>ID<#>81
+<!>NAME<#>Chandler Sinclair
+Chandler Sinclair<#>Чендлер Синклер
+<!>ID<#>82
+<!>NAME<#>Chandler Sinclair
+Chandler Sinclair<#>Чендлер Синклер
+<!>ID<#>83
+<!>NAME<#>Television
 Television<#>Телевизор
+<!>ID<#>84
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>85
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>86
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>87
+<!>NAME<#>No One in Particular
 No One in Particular<#>Никто особенный
+<!>ID<#>88
+<!>NAME<#>Augustus Estrada
 Augustus Estrada<#>Август Эстрада
+<!>ID<#>89
+<!>NAME<#>Augustus Estrada
+Augustus Estrada<#>Август Эстрада
+<!>ID<#>90
+<!>NAME<#>Twisty
 Twisty<#>Извилистый
+<!>ID<#>91
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>95
+<!>NAME<#>Darry Sweets
+Darry Sweets<#>Дэрри Сладостный
+<!>ID<#>96
+<!>NAME<#>Will Killjoy
 Will Killjoy<#>Уилл Безрадостный
+<!>ID<#>97
+<!>NAME<#>Foam Styro
 Foam Styro<#>Пласт Пено
+<!>ID<#>98
+<!>NAME<#>Cooper Kelp
 Cooper Kelp<#>Купер Келп
+<!>ID<#>99
+<!>NAME<#>Flynt Woodpecker
 Flynt Woodpecker<#>Флинт Дятел
+<!>ID<#>100
+<!>NAME<#>Flynt Woodpecker
+Flynt Woodpecker<#>Флинт Дятел
+<!>ID<#>101
+<!>NAME<#>Flighty Crow
 Flighty Crow<#>Летучий ворон
+<!>ID<#>102
+<!>NAME<#>Aggressive Crow
 Aggressive Crow<#>Агрессивный ворон
+<!>ID<#>104
+<!>NAME<#>Parasol Fishman
 Parasol Fishman<#>Рыболюд с зонтом
+<!>ID<#>105
+<!>NAME<#>Demon-Eye Fishman
 Demon-Eye Fishman<#>Рыболюд с дьявольским оком
+<!>ID<#>106
+<!>NAME<#>Elder Fishman
 Elder Fishman<#>Пожилой рыболюд
+<!>ID<#>107
+<!>NAME<#>Garbage Gull
 Garbage Gull<#>Мусорная чайка
+<!>ID<#>108
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>109
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>110
+<!>NAME<#>Gunther Scourge
 Gunther Scourge<#>Гюнтер Бич
+<!>ID<#>111
+<!>NAME<#>Serpentine Figure
 Serpentine Figure<#>Змеевидный
+<!>ID<#>112
+<!>NAME<#>Amorphous Figure
 Amorphous Figure<#>Аморфный силуэт
+<!>ID<#>113
+<!>NAME<#>Contorted Figure
 Contorted Figure<#>Искажённый силуэт
+<!>ID<#>114
+<!>NAME<#>Chaz
+Chaz<#>Чаз
+<!>ID<#>117
+<!>NAME<#>Looming Figure
 Looming Figure<#>Нависающый силуэт
+<!>ID<#>119
+<!>NAME<#>Gremory Gorgonzola
 Gremory Gorgonzola<#>Гремори Горгонзола
+<!>ID<#>120
+<!>NAME<#>Flailing Centipede
 Flailing Centipede<#>Изворачивающийся сколопендр
+<!>ID<#>123
+<!>NAME<#>Rubber Projectile
+Rubber Projectile<#>Резиновый снаряд
+<!>ID<#>124
+<!>NAME<#>Mine Creature
 Mine Creature<#>Шахтёр-монстр
+<!>ID<#>125
+<!>NAME<#>Chriss Bellucci
 Chriss Bellucci<#>Крисс Белуччи
+<!>ID<#>126
+<!>NAME<#>Chriss Bellucci
+Chriss Bellucci<#>Крисс Белуччи
+<!>ID<#>127
+<!>NAME<#>Chriss Bellucci
+Chriss Bellucci<#>Крисс Белуччи
+<!>ID<#>128
+<!>NAME<#>Mes Tez
 Mes Tez<#>Мес Тез
+<!>ID<#>129
+<!>NAME<#>Wing Sping
 Wing Sping<#>Винг Спинг
+<!>ID<#>130
+<!>NAME<#>Lester Bean
 Lester Bean<#>Лестер Бин
+<!>ID<#>131
+<!>NAME<#>Barry Twister
 Barry Twister<#>Барри Твистер
+<!>ID<#>133
+<!>NAME<#>Ron Constitution
 Ron Constitution<#>Рон Конститушен
+<!>ID<#>134
+<!>NAME<#>Ron Constitution
+Ron Constitution<#>Рон Конститушен
+<!>ID<#>135
+<!>NAME<#>Nicky B
 Nicky B<#>Никки Б.
+<!>ID<#>136
+<!>NAME<#>Richie Cheasedust
+Richie Cheasedust<#>Ричи Чейздаст
+<!>ID<#>137
+<!>NAME<#>Sid Bloodheart
 Sid Bloodheart<#>Сид Кровавый
+<!>ID<#>138
+<!>NAME<#>Pope Slaughter
 Pope Slaughter<#>Поуп Убойный
+<!>ID<#>139
+<!>NAME<#>Pope Slaughter
+Pope Slaughter<#>Поуп Убойный
+<!>ID<#>140
+<!>NAME<#>Palisade Dipper
 Palisade Dipper<#>Палисейд Диппер
+<!>ID<#>141
+<!>NAME<#>Billiard Esquire
 Billiard Esquire<#>Биллиард Эскуайр
+<!>ID<#>142
+<!>NAME<#>Clover
 Clover<#>Кловер
+<!>ID<#>143
+<!>NAME<#>Trip
 Trip<#>Трип
+<!>ID<#>144
+<!>NAME<#>Oliver Rang
 Oliver Rang<#>Оливер Ранг
+<!>ID<#>145
+<!>NAME<#>Finn Gur
 Finn Gur<#>Финн Гур
+<!>ID<#>146
+<!>NAME<#>Alcohol Keeth
+Alcohol Keeth<#>Алкоголь Кит
+<!>ID<#>147
+<!>NAME<#>The Kent
+The Kent<#>Кент
+<!>ID<#>148
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>149
+<!>NAME<#>Television
+Television<#>Телевизор
+<!>ID<#>150
+<!>NAME<#>Geronimo Phantasmata
+Geronimo Phantasmata<#>Джеронимо Фантазмата
+<!>ID<#>151
+<!>NAME<#>The Kent
+The Kent<#>Кент
+<!>ID<#>152
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>153
+<!>NAME<#>Anaconda Virtue
+Anaconda Virtue<#>Анаконда Добродетель
+<!>ID<#>154
+<!>NAME<#>Jacob Mertz
 Jacob Mertz<#>Джейкоб Мерц
+<!>ID<#>155
+<!>NAME<#>Jeremy Denkins
 Jeremy Denkins<#>Джереми Денкинс
+<!>ID<#>156
+<!>NAME<#>Jeremy Denkins
+Jeremy Denkins<#>Джереми Денкинс
+<!>ID<#>157
+<!>NAME<#>Kryzsztof the Cruncher
 Kryzsztof the Cruncher<#>Кристоф Измельчитель
+<!>ID<#>158
+<!>NAME<#>Rutherford Headstrong
 Rutherford Headstrong<#>Руттерфорд Крепкоголовый
+<!>ID<#>159
+<!>NAME<#>Randy Mack
 Randy Mack<#>Рэнди Отче
+<!>ID<#>160
+<!>NAME<#>Graeme Lucifer
 Graeme Lucifer<#>Грэм Люцифер
+<!>ID<#>161
+<!>NAME<#>Ed Nobb
 Ed Nobb<#>Эд Нобб
+<!>ID<#>162
+<!>NAME<#>Floyd Burnside
 Floyd Burnside<#>Флойд Бёрнсайд
+<!>ID<#>163
+<!>NAME<#>Floyd Burnside
+Floyd Burnside<#>Флойд Бёрнсайд
+<!>ID<#>164
+<!>NAME<#>Wallaby Whitaker
 Wallaby Whitaker<#>Уоллоби Уитекер
+<!>ID<#>165
+<!>NAME<#>Kroger Cleveland
 Kroger Cleveland<#>Крогер Кливленд
+<!>ID<#>166
+<!>NAME<#>Francis Gizmo Jr.
 Francis Gizmo Jr.<#>Фрэнсис Гизмо мл.
+<!>ID<#>167
+<!>NAME<#>Francis Gizmo Jr.
+Francis Gizmo Jr.<#>Фрэнсис Гизмо мл.
+<!>ID<#>168
+<!>NAME<#>Tony Jones
 Tony Jones<#>Тони Джонс
+<!>ID<#>169
+<!>NAME<#>Danny DeMarco
 Danny DeMarco<#>Дэнни ДеМарко
+<!>ID<#>170
+<!>NAME<#>Manny Kluth
 Manny Kluth<#>Мэнни Клуф
+<!>ID<#>171
+<!>NAME<#>Shammi Beltraime
 Shammi Beltraime<#>Шэмми Белтрейм
+<!>ID<#>172
+<!>NAME<#>Joel Miller
 Joel Miller<#>Джоэл Миллер
+<!>ID<#>173
+<!>NAME<#>Glenn Cletus
 Glenn Cletus<#>Гленн Клетус
+<!>ID<#>174
+<!>NAME<#>Huckleberry Cletus
 Huckleberry Cletus<#>Гекльберри Клетус
+<!>ID<#>175
+<!>NAME<#>Scrawny Davy
 Scrawny Davy<#>Тощий Дэви
+<!>ID<#>176
+<!>NAME<#>Avatar of Failure
 Avatar of Failure<#>Отражение ошибки
+<!>ID<#>177
+<!>NAME<#>The Guttinator
 The Guttinator<#>Кишконатор
+<!>ID<#>178
+<!>NAME<#>The Guttinator
+The Guttinator<#>Кишконатор
+<!>ID<#>179
+<!>NAME<#>Weez Finkerton
 Weez Finkerton<#>Уиз Финкертон
+<!>ID<#>181
+<!>NAME<#>Mikhail "Milo" Zhnebrowski
 Mikhail "Milo" Zhnebrowski<#>Михаил "Мило" Жнебровский
+<!>ID<#>182
+<!>NAME<#>Mulad Vanseer
 Mulad Vanseer<#>Мулад Вансеер
+<!>ID<#>183
+<!>NAME<#>Svad Batistava
 Svad Batistava<#>Свад Батистава
+<!>ID<#>184
+<!>NAME<#>Manie Evanescence
 Manie Evanescence<#>Мэни Эванисенс
+<!>ID<#>185
+<!>NAME<#>Anaha St. Germaine
 Anaha St. Germaine<#>Анаха св. Гермэйн
+<!>ID<#>186
+<!>NAME<#>Vis Audinaut
 Vis Audinaut<#>Вис Аудинот
+<!>ID<#>187
+<!>NAME<#>Ajn Kareeme
 Ajn Kareeme<#>Айн Карим
+<!>ID<#>188
+<!>NAME<#>Dwight Boyak
 Dwight Boyak<#>Дуайт Бояк
+<!>ID<#>190
+<!>NAME<#>Arnold Shpitz
+Arnold Shpitz<#>Арнольд Шпиц
+<!>ID<#>191
+<!>NAME<#>Core
+Core<#>Ядро
+<!>ID<#>192
+<!>NAME<#>Monofold
+Monofold<#>Моноскладка
+<!>ID<#>193
+<!>NAME<#>Polyfold
+Polyfold<#>Полискладка
+<!>ID<#>194
+<!>NAME<#>No One in Particular
+No One in Particular<#>Никто особенный
+<!>ID<#>195
+<!>NAME<#>Kein Felton
 Kein Felton<#>Кейн Фелтон
+<!>ID<#>196
+<!>NAME<#>Howard Al-Azif
 Howard Al-Azif<#>Говард аль-Азиф
+<!>ID<#>197
+<!>NAME<#>The Tenderizer
 The Tenderizer<#>Размягчитель
+<!>ID<#>198
+<!>NAME<#>Zill Rachmanov
 Zill Rachmanov<#>Зилл Рахманов
+<!>ID<#>199
+<!>NAME<#>Li'l Beezy Dreams
 Li'l Beezy Dreams<#>Лил Бизи Дримс
+<!>ID<#>200
+<!>NAME<#>Conrad Windthorn
 Conrad Windthorn<#>Конрад Вайндторн
+<!>ID<#>201
+<!>NAME<#>Birch Obsidian
 Birch Obsidian<#>Бёрч Обсидиан
+<!>ID<#>202
+<!>NAME<#>Quincy and Quebec Earheart
 Quincy and Quebec Earheart<#>Куинси и Квебек Эрхарт
+<!>ID<#>203
+<!>NAME<#>Benedictus Freeman
 Benedictus Freeman<#>Бенедикт Фриман
+<!>ID<#>204
+<!>NAME<#>Frisko Benson
 Frisko Benson<#>Фриско Бенсон
+<!>ID<#>205
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>206
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>207
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>208
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>209
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>210
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>211
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>212
+<!>NAME<#>Silvester de Maistre
+Silvester de Maistre<#>Сильвестр де Мейстр
+<!>ID<#>213
+<!>NAME<#>Hugo Leopardi
 Hugo Leopardi<#>Хьюго Леопарди
+<!>ID<#>214
+<!>NAME<#>Wilbur Sin
+Wilbur Sin<#>Уилбур Грех
+<!>ID<#>215
+<!>NAME<#>Fragment of Sin
 Fragment of Sin<#>Фрагмент Греха
+<!>ID<#>216
+<!>NAME<#>Remnant of Sin
 Remnant of Sin<#>След Греха
+<!>ID<#>217
+<!>NAME<#>Spirit of Sin
 Spirit of Sin<#>Дух Греха
+<!>ID<#>218
+<!>NAME<#>Apparition of Sin
 Apparition of Sin<#>Явление Греха
+<!>ID<#>219
+<!>NAME<#>Wilbur Sin
+Wilbur Sin<#>Уилбур Грех
+<!>ID<#>220
+<!>NAME<#>Gremory Gorgonzola
+Gremory Gorgonzola<#>Гремори Горгонзола
+<!>ID<#>221
+<!>NAME<#>Joel Miller
+Joel Miller<#>Джоэл Миллер
+<!>ID<#>222
+<!>NAME<#>Hank Abner
 Hank Abner<#>Хэнк Эбнер
+<!>ID<#>223
+<!>NAME<#>Hank Abner
+Hank Abner<#>Хэнк Эбнер
+<!>ID<#>224
+<!>NAME<#>Basto Angel Jr.
 Basto Angel Jr.<#>Басто Энджел мл.
+<!>ID<#>225
+<!>NAME<#>Rodrigo Chainman
 Rodrigo Chainman<#>Родриго Чейнмэн
+<!>ID<#>226
+<!>NAME<#>Shammi
 Shammi<#>Шэмми
+<!>ID<#>227
+<!>NAME<#>Frederico Daemonico
 Frederico Daemonico<#>Фредерико Демонико
+<!>ID<#>228
+<!>NAME<#>Wilbur Sin
+Wilbur Sin<#>Уилбур Грех
+<!>ID<#>229
+<!>NAME<#>Wily Knight
 Wily Knight<#>Уили Рыцарь
+<!>ID<#>230
+<!>NAME<#>Cecil Flairs
 Cecil Flairs<#>Сэсил Находчивый
+<!>ID<#>231
+<!>NAME<#>June the Goon
 June the Goon<#>Юн Придурок
+<!>ID<#>232
+<!>NAME<#>Ygor Melody
 Ygor Melody<#>Игор Мелодичный
+<!>ID<#>233
+<!>NAME<#>Scooter Screwloose
 Scooter Screwloose<#>Скутер Беспредельщик
+<!>ID<#>234
+<!>NAME<#>Mother Maggot
 Mother Maggot<#>Мать опарышей
+<!>ID<#>235
+<!>NAME<#>Pile of Maggots
 Pile of Maggots<#>Комок опарышей
+<!>ID<#>236
+<!>NAME<#>Mound of Maggots
 Mound of Maggots<#>Бугор опарышей
+<!>ID<#>237
+<!>NAME<#>Clump of Maggots
 Clump of Maggots<#>Холм опарышей
+<!>ID<#>238
+<!>NAME<#>Horde of Maggots
 Horde of Maggots<#>Полчище опарышей
+<!>ID<#>239
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>240
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>241
+<!>NAME<#>Roland Von Buckingham
+Roland Von Buckingham<#>Роланд фон Бакингем
+<!>ID<#>242
+<!>NAME<#>Mikhail "Milo" Zhnebrowski
+Mikhail "Milo" Zhnebrowski<#>Михаил "Мило" Жнебровский
+<!>ID<#>243
+<!>NAME<#>Mulad Vanseer
+Mulad Vanseer<#>Мулад Вансеер
+<!>ID<#>244
+<!>NAME<#>Svad Batistava
+Svad Batistava<#>Свад Батистава
+<!>ID<#>245
+<!>NAME<#>Manie Evanescence
+Manie Evanescence<#>Мэни Эванисенс
+<!>ID<#>246
+<!>NAME<#>Anaha St. Germaine
+Anaha St. Germaine<#>Анаха св. Гермэйн
+<!>ID<#>247
+<!>NAME<#>Vis Audinaut
+Vis Audinaut<#>Вис Аудинот
+<!>ID<#>248
+<!>NAME<#>Ajn Kareeme
+Ajn Kareeme<#>Айн Карим
+<!>ID<#>249
+<!>NAME<#>Olathian Giant Scorpion
 Olathian Giant Scorpion<#>Олейтский гигантский скорпион
+<!>ID<#>250
+<!>NAME<#>Chris Kringle
 Chris Kringle<#>Крис Крингл
+<!>ID<#>251
+<!>NAME<#>Fuel Tank
 Fuel Tank<#>Топливный бак
+<!>ID<#>252
+<!>NAME<#>Serjio Oman
 Serjio Oman<#>Серхио Оман
+<!>ID<#>253
+<!>NAME<#>Vasyl Jerudich
 Vasyl Jerudich<#>Василь Иерудич
+<!>ID<#>254
+<!>NAME<#>Sheamus Gobshite
 Sheamus Gobshite<#>Шеймус Гобшайт
+<!>ID<#>255
+<!>NAME<#>Xerosik Courtly
 Xerosik Courtly<#>Херосик Кортли
+<!>ID<#>256
+<!>NAME<#>Aloysius Herschel
 Aloysius Herschel<#>Алоизий Хершель
+<!>ID<#>257
+<!>NAME<#>Great Olathian Condor
 Great Olathian Condor<#>Великий олейтский кондор
+<!>ID<#>258
+<!>NAME<#>Great Olathian Condor
+Great Olathian Condor<#>Великий олейтский кондор
+<!>ID<#>259
+<!>NAME<#>Dex Muldoon
+Dex Muldoon<#>Декс Малдун
+<!>ID<#>260
+<!>NAME<#>Tibby Dobs
+Tibby Dobs<#>Тибби Добс
+<!>ID<#>261
+<!>NAME<#>Bepe Stormer
 Bepe Stormer<#>Бепе Штормер
+<!>ID<#>262
+<!>NAME<#>Bepe Stormer
+Bepe Stormer<#>Бепе Штормер
+<!>ID<#>263
+<!>NAME<#>Jessie Mack
+Jessie Mack<#>Джесси Отче
+<!>ID<#>264
+<!>NAME<#>Arnold Shpitz
+Arnold Shpitz<#>Арнольд Шпиц
+<!>ID<#>265
+<!>NAME<#>No One in Particular
+No One in Particular<#>Никто особенный
+<!>ID<#>266
+<!>NAME<#>Jessie Mack
+Jessie Mack<#>Джесси Отче
+<!>ID<#>267
+<!>NAME<#>Alejandro Babbage
+Alejandro Babbage<#>Алехандро Бэббэдж
+<!>ID<#>268
+<!>NAME<#>Alejandro Babbage
+Alejandro Babbage<#>Алехандро Бэббэдж
+<!>ID<#>269
+<!>NAME<#>Borislav Ragnarok
 Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>270
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>271
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>272
+<!>NAME<#>Borislav Ragnarok
+Borislav Ragnarok<#>Борислав Рагнарок
+<!>ID<#>273
+<!>NAME<#>Competitor
+Competitor<#>Соперник
+<!>ID<#>274
+<!>NAME<#>Scrawny Davy
+Scrawny Davy<#>Тощий Дэви
+<!>ID<#>284
+<!>NAME<#>Wilbur Sin
+Wilbur Sin<#>Уилбур Грех
+<!>ID<#>285
+<!>NAME<#>Hyperfold
 Hyperfold<#>Гиперскладка
+<!>ID<#>286
+<!>NAME<#>Hypercore
+Hypercore<#>Гиперядро
+<!>ID<#>287
+<!>NAME<#>Hypercore
 Hypercore<#>Гиперядро

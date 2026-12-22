@@ -1,0 +1,121 @@
+<!>ID<#>6
+<!>NAME<#>Grease
+If you sweep your hair back, it might pass as\#intentional. Small boost to evasion.<#>Если зализать им волосы, то выглядит даже вполне \#естественно. Даёт лёгкий бонус к уклонению.
+<!>ID<#>18
+<!>NAME<#>Salty Bathrobe
+A grim vestment, highly resistant to damage.\#Reduces attack, mobility and increases SP costs.<#>Мрачное облачение, крайне устойчивое к повреждениям.\#Снижает атаку и мобильность, повышает стоимость навыков.
+<!>ID<#>35
+<!>NAME<#>Bad Beater
+The signature undershirt of the Bad Angels.\#Lowers defense and HP, but boosts attack.<#>Отличительная безрукавка Плохих ангелов.\#Понижает защиту и ОЗ, но повышает атаку.
+<!>ID<#>37
+<!>NAME<#>Spare Tie
+A professional never leaves home without one.\#Reduces cost of skills by 15% and increases SP.<#>Профессионал никогда не выходит из дома без запасного.\#Понижает стоимость навыков на 15% и повышает ОН.
+<!>ID<#>40
+<!>NAME<#>Doctor's Coat
+The abandoned coat of a medical practioner.\#Increases maximum health and provides slight regen.<#>Забытый халат медика-практиканта.\#Повышает максимальное здоровье и даёт небольшую регенерацию.
+<!>ID<#>41
+<!>NAME<#>Gizmo's Glasses
+A precious heirloom of the Gizmo family.\#Provides exceptional accuracy and increases SP.<#>Драгоценная реликвия семьи Гизмо.\#Обеспечивают исключительную точность и повышают ОН.
+<!>ID<#>54
+<!>NAME<#>Mask of the Demon
+Mask depicting a black demon. Increases offense\#and speed substantially, but cuts defense and HP.<#>Маска, изображающая чёрного демона. Существенно\#повышает атаку и скорость, но снижает защиту и ОЗ.
+<!>ID<#>72
+<!>NAME<#>Crowned Tooth
+Crowned Tooth<#>Коронка зуба
+Relic of a painful and unfortunate \#trip to the dentist.<#>Реликт болезненного и неудачного\#похода к зубному.
+<!>ID<#>73
+<!>NAME<#>Stylish Coat
+Stylish Coat<#>Стильное пальто
+A dark, fashionable coat that's sure to give its\#wearer a feeling of superiority.<#>Тёмное, модное пальто, которое наверняка даст\#владельцу чувство превосходства.
+<!>ID<#>74
+<!>NAME<#>Businessy Fedora
+Businessy Fedora<#>Деловая федора
+You can practically feel the stock market pulsing\#within this hat. Increases maximum SP.<#>Вы практически чувствуете пульсацию биржевого рынка в\#этой шляпе. Повышает максимальное число ОН.
+<!>ID<#>75
+<!>NAME<#>Cellophane Bag
+Cellophane Bag<#>Целлофановый пакет
+A bag of cellophane that lost its purpose.\#Provides a minor boost to defense and agility.<#>Целлофановый пакет, ставший бесполезным.\#Даёт небольшой бонус к защите и ловкости.
+<!>ID<#>76
+<!>NAME<#>Infinity Jersey XL
+Infinity Jersey XL<#>Майка Бесконечности XL
+Knockoff sportswear stretched to its theoretical\#limit. Fuels your undying fury, but gets in the way.<#>Поддельная спортивная форма, растянутая до возможного предела.\#Подпитывает вашу бессмертную ярость, но мешает.
+<!>ID<#>77
+<!>NAME<#>Infinity Jersey
+Infinity Jersey<#>Майка бесконечности
+It speaks to you. Warmly.\#SP increases minorly over time.<#>Она говорит с вами. С теплотой.\#Слегка восстанавливает ОН с течением времени.
+<!>ID<#>78
+<!>NAME<#>Party Hat
+Party Hat<#>Праздничный колпак
+A colorful, flamboyant hat that gets you into \#that funky party spirit.<#>Красочная, яркая шляпа, которая вдыхает в вас\#этот весёлый праздничных дух.
+<!>ID<#>79
+<!>NAME<#>All-Star Baseball Helmet
+All-Star Baseball Helmet<#>Шлем звезды бейсбола
+Durable and impenetrable. Marked by Infinity.\#Prevents concussions and makes you feel tough.<#>Прочный и непробиваемый. Помечен Бесконечностью.\#Предотвращает сотрясения и придаёт вам чувство крепкости.
+<!>ID<#>80
+<!>NAME<#>Eyepatch
+Eyepatch<#>Повязка на глаз
+For those unfortunate enough to lose an eye.\#Why would you wear it? Boosts attack, but blinds.<#>Для тех неудачливых, кто умудрился потерять глаз.\#Вам-то зачем её носить? Повышает атаку, но ослепляет.
+<!>ID<#>81
+<!>NAME<#>Football Helmet
+Football Helmet<#>Футбольный шлем
+If you aren't wearing one of these then what are you \#even doing? Increases DEF, resists hits to the head.<#>Куда вышел на поле без шлема?\#Повышают защиту, дают сопротивление к ударам по голове.
+<!>ID<#>82
+<!>NAME<#>Woolen Rags
+Woolen Rags<#>Шерстяное тряпьё
+Extremely comfy and warm. You can never go wrong \#with these. For the indigent beggar.<#>Чрезвычайно мягкое и тёплое. Выбрав такое, не\#ошибёшься. Для нищих попрошаек.
+<!>ID<#>83
+<!>NAME<#>Davy's Sunglasses
+Davy's Sunglasses<#>Солнцезащитные очки Дэви
+A reinforced piece of eyewear that's just too cool.\#Provides fire resistance and increases SP.<#>Укреплённые очки, которые очень крутые.\#Дают сопротивление огню и повышают ОН.
+<!>ID<#>84
+<!>NAME<#>Yoga Pants
+Yoga Pants<#>Штаны для йоги
+Worn by every yoga student. Not very enduring.\#These pants help you stretch to the fullest.<#>Их носят все практиканты йоги. Не очень прочные.\#Эти штаны помогут растянуться на полную.
+<!>ID<#>85
+<!>NAME<#>Nobleman's Cowl
+Nobleman's Cowl<#>Капюшон дворянина
+The value of this garment is meaningless nowadays. \#Increases SP regen but makes your body brittle.<#>Теперь, значение этого элемента одежды нулевое.\#Повышают восстановление ОН, но делают ваше тело хрупким.
+<!>ID<#>86
+<!>NAME<#>Empowering Telly
+Empowering Telly<#>Силовой телевизор
+Kindchild's weighty TV. Now nonfunctional.\#A small amount of power resides within.<#>Тяжёлый телевизор Добряка. Теперь не работает.\#Небольшая сила исходит изнутри.
+<!>ID<#>87
+<!>NAME<#>Raincoat
+Raincoat<#>Дождевик
+Protects againsts liquids, water just slides right off! \#Makes you extremely slippery to the touch.<#>Защищает от промокания, вода просто отскакивает!\#Делает вас безумно скользким.
+<!>ID<#>88
+<!>NAME<#>Goth Painter's Gear
+Goth Painter's Gear<#>Готические инструменты художника
+Be careful not to cut yourself on that edge. \#Lets you move twice but shatters your stats.<#>Осторожнее, не порежьтесь об острые концы.\#Позволяют двигаться дважды, но уничтожают характеристики.
+<!>ID<#>89
+<!>NAME<#>Topper
+Topper<#>Цилиндр
+Only the most skilled magicians are able to withstand \#the majesty of this cylindrical headwear. Boosts EVA.<#>Лишь опытнейшие маги способны выдержать величество\#этого цилиндрического головного убора. Повышает ловкость.
+<!>ID<#>90
+<!>NAME<#>Classic Cotton Cravat
+Classic Cotton Cravat<#>Классический шёлковый шарф
+A stylish cravat made of fine cotton. Fitting for a true  \#gunman! Increases ATK and DEF, but lowers agility. <#>Стильный шарф, сделанный из изящного хлопка. Самое то для\#настоящего стрелка! Повышает АТК и ЗЩТ, но снижает ловкость.
+<!>ID<#>91
+<!>NAME<#>Impeccable Golden Brolex
+Impeccable Golden Brolex<#>Безупречные золотые бролексы
+Worth a small African country. It's yours now. \#Are you willing to put it on your wrist? Increases TGR.<#>За них можно купить небольшую африканскую страну. Теперь они\#ваши. Вы точно хотите их носить? Повышают шанс стать целью.
+<!>ID<#>92
+<!>NAME<#>Zein Ka Rags
+Zein Ka Rags<#>Тряпьё Зейн Ка
+Part of the official uniform among Devil's Knot Men.\#Imbued with certain magical properties.<#>Часть официальной формы членов Дьявольского узла.\#Пронизана определёнными магическими силами.
+<!>ID<#>93
+<!>NAME<#>Flashy Medal
+Flashy Medal<#>Яркая медаль
+Guess he really wasn't lying. It's real, not that it\#matters now. Reduces stats but makes you cool.<#>Похоже, он не врал. Она реальна, но не то что бы это\#теперь важно. Понижает хар-ки, но делает вас крутым.
+<!>ID<#>94
+<!>NAME<#>#1 Coffee Mug
+#1 Coffee Mug<#>Кофейная кружка "#1"
+An office worker's basic necessity. Juices you up and\#restores SP but reduces all stats.<#>Базовая принадлежность офисного клерка. Выжимает из вас\#все соки и восстанавливает ОН, но снижает все хар-ки.
+<!>ID<#>95
+<!>NAME<#>Obsessed Bag
+Obsessed Bag<#>Одержимый пакет
+It brings back memories. Resists weird, flustered, \#and nasty. Defense down, agility down, luck down.<#>Навевает воспоминания. Даёт сопротивление к странности,\#возбуждению и омерзению. Понижает защиту, ловкость, удачу.
+<!>ID<#>96
+<!>NAME<#>Lucky Coin
+Lucky Coin<#>Счастливая монета
+Worthless piece of metal coated with "golden" paint.\#Clinging onto it may bring fortune... but likely not.<#>Бесполезный кусок металла, покрытый "золотой" краской.\#Его ношение может привлечь удачу... но вряд ли это случится.

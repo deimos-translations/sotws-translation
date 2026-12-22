@@ -1,38 +1,76 @@
+<!>ID<#>1
+<!>NAME<#>The Bolt Action Pistol
 The Bolt Action Pistol<#>Пистолет со скользящим затвором
 The most powerful handgun in Olathe.<#>Самый мощный пистолет в Олейте.
+<!>ID<#>2
+<!>NAME<#>Rusty Trowel
 Rusty Trowel<#>Ржавая лопатка
 The apocalypse just got lame.<#>Апокалипсис только что стал отстойным.
+<!>ID<#>3
+<!>NAME<#>Iron Ring
 Iron Ring<#>Железное кольцо
-A knuckle duster worn down to a single ring.<#>Кастет, изношенный до одного единственного кольца.
+A knuckle duster worn down to a single ring.\#<#>Кастет, изношенный до одного единственного кольца.
+<!>ID<#>4
+<!>NAME<#>Brass Knuckle
 Brass Knuckle<#>Латунный кастет
 Brutal jewelry.<#>Брутальное ювелирное изделие.
+<!>ID<#>5
+<!>NAME<#>Combat Knife
 Combat Knife<#>Боевой нож
 Standard-issue Rando Army combat dagger.\#Doubles TP rate for normal attacks.<#>Боевой кинжал армии Рандо стандартной модели.\#Удваивает получаемые ОТ за обычные атаки.
+<!>ID<#>6
+<!>NAME<#>Diamond Ring
 Diamond Ring<#>Алмазное кольцо
 An old ring from a long-standing relationship.\#Enhances attack, max SP.<#>Старое кольцо из долгосрочных отношений.\#Увеличивает атаку и макс. ОН.
+<!>ID<#>7
+<!>NAME<#>Bloodstained Dagger
 Bloodstained Dagger<#>Кровавый кинжал
 Geen's trusty dagger. Has served him well for years.\#A bit of fresh blood resides on the tip.<#>Верный кинжал Гина. Он служил ему годами.\#На кончике осталось немного свежей крови.
+<!>ID<#>8
+<!>NAME<#>Sharpened Glass Fragment
 Sharpened Glass Fragment<#>Острый кусок стекла
 A particularly deadly shard of glass. Potent as a\#weapon, but hurts to wield.<#>Чрезвычайно смертельный кусок стекла.\#Отличное оружие, которое больно держать.
+<!>ID<#>9
+<!>NAME<#>Knuckle Duster
 Knuckle Duster<#>Кастет
 A full set of stylish spiked knuckles.\#Perfect for weddings and shakedowns.<#>Кастет в отличном состоянии с шипами на наконечниках.\#Идеален для свадеб и потасовок.
+<!>ID<#>11
+<!>NAME<#>Calloused Knuckles
 Calloused Knuckles<#>Мозольные кисти
 A pair of hands plagued by callouses and arthritis.\#They make for a decent weapon, however.<#>Пара кистей, изморенных мозолями и артритом.\#Так или иначе, они сойдут за неплохое оружие.
+<!>ID<#>12
+<!>NAME<#>Charred Ring
 Charred Ring<#>Обугленное кольцо
 Scorched metal. Helps protect against fire.<#>Обожжённый метал. Защищает от огня.
+<!>ID<#>13
+<!>NAME<#>Wretched Leather Glove
 Wretched Leather Glove<#>Скверная кожаная перчатка
 Accursed piece of handwear. Majorly boosts attack,\#but reduces HP and defenses to nothing.<#>Проклятая перчатка. Сильно повышает атаку,\#но низводит ОЗ и защиту в ноль.
+<!>ID<#>14
+<!>NAME<#>Exotic Shiv
 Exotic Shiv<#>Экзотическая заточка
-A finely crafted piece of cutlery. Gives knife\#attacks a chance to inflict bleeding.<#>Тонко обработанное лезвие. Даёт ножевым\#атакам шанс вызвать кровотечение.
+A finely crafted piece of cutlery. Gives knife \#attacks a chance to inflict bleeding.<#>Тонко обработанное лезвие. Даёт ножевым\#атакам шанс вызвать кровотечение.
+<!>ID<#>15
+<!>NAME<#>Doctor's Gloves
 Doctor's Gloves<#>Перчатки врача
 A pair of pink latex gloves, primed for surgery.\#Increases maximum health.<#>Пара розовых пластиковых перчаток, предназначенных\#для операций. Повышают максимальное ОЗ.
+<!>ID<#>16
+<!>NAME<#>Ancient Ring
 Ancient Ring<#>Древнее кольцо
 Bejeweled ring that has been lost for ages.\#A faint power resonates from within.<#>Украшенное драгоценными камнями кольцо, считавшееся\#потерянным веками. Изнутри исходит слабая сила.
+<!>ID<#>17
+<!>NAME<#>Perpetual Ring
 Perpetual Ring<#>Вечное кольцо
 Dazzling emerald ring restored to its full glory.\#Provides great power when worn.<#>Ослепительное изумрудное кольцо, отреставрированное\#до былой красоты. Дарует владельцу великую силу.
+<!>ID<#>18
+<!>NAME<#>Rando Gloves
 Rando Gloves<#>Перчатки Рандо
 Tough gloves that go gentle on your hands.<#>Прочные перчатки, комфортно облегающие руки.
+<!>ID<#>19
+<!>NAME<#>Splintered Bat
 Splintered Bat<#>Расколотая бита
-The primordial weapon of man.\#You can never go wrong with a club.<#>Первобытное оружие человека.\#С дубинкой никогда не ошибешься.
+The primordial weapon of man. \#You can never go wrong with a club.<#>Первобытное оружие человека.\#С дубинкой никогда не ошибешься.
+<!>ID<#>20
+<!>NAME<#>Butler's Gloves
 Butler's Gloves<#>Перчатки дворецкого
 A pair of pristine white gloves. They're itchy.<#>Пара белых перчаток в идеальном состоянии. Колются.

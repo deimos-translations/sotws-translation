@@ -1,0 +1,1464 @@
+<!>ID<#>8
+<!>NAME<#>Unnerving Laugh (Slim)
+laughs at your face.<#>смеётся вам в лицо.
+<!>ID<#>9
+<!>NAME<#>Painted Red (Slim)
+paints you red!<#>окрашивает вас в красный!
+<!>ID<#>10
+<!>NAME<#>Slice 'n' Dice (Slim)
+cuts you up!<#>режет вас!
+<!>ID<#>11
+<!>NAME<#>Slice 'n' Dice (Slim2)
+cuts you up!<#>режет вас!
+<!>ID<#>12
+<!>NAME<#>Joy (Slim)
+takes some joy!<#>принимает Джой!
+<!>ID<#>13
+<!>NAME<#>Brandish (Slim)
+brandishes his blade!<#>размахивает своим клинком!
+<!>ID<#>14
+<!>NAME<#>Power Fist (Slim)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>15
+<!>NAME<#>Pick Whirl (Richie)
+whirls like a tornado!<#>кружится, словно торнадо!
+<!>ID<#>17
+<!>NAME<#>Rage build! (Richie)
+vibrates with rage!<#>наполняется яростью!
+<!>ID<#>18
+<!>NAME<#>Club Swing (Homer)
+swings and scores!<#>бьёт и забивает!
+<!>ID<#>19
+<!>NAME<#>Pick Swings (Richie)
+goes wild with his pickaxe!<#>безумствует с киркой!
+<!>ID<#>35
+<!>NAME<#>Pick weapon up (Earheart)
+gets his mojo back!<#>снова обретает пыл!
+<!>ID<#>36
+<!>NAME<#>Heat Fever
+heats you up!<#>разогревает вас!
+<!>ID<#>37
+<!>NAME<#>Firebomb Prepare
+prepares something explosive.<#>готовит что-то взрывное.
+<!>ID<#>38
+<!>NAME<#>Power Fist
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>45
+<!>NAME<#>Knife Hand (Slim)
+cuts like a knife!<#>режет, словно нож!
+<!>ID<#>46
+<!>NAME<#>Blade Retrieval (Beezy)
+punches, and retrieves his blade!<#>атакует и возвращает своё оружие!
+<!>ID<#>47
+<!>NAME<#>Knife Intimidate (Beezy)
+threatens you with his blade!<#>угрожает вам клинком!
+<!>ID<#>48
+<!>NAME<#>Pick Throw 2
+hurled his pickaxe!<#>швыряет свою кирку!
+<!>ID<#>54
+<!>NAME<#>Brandish (Beezy)
+brandishes his blade!<#>размахивает своим клинком!
+<!>ID<#>87
+<!>NAME<#>Power Fist (Earheart)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>88
+<!>NAME<#>Drop Kick (Kein)
+performs a drop kick!<#>ударяет в полёте!
+<!>ID<#>89
+<!>NAME<#>Power Fist (NOIP)
+is handling true power!<#>обретает истинную силу!
+<!>ID<#>90
+<!>NAME<#>Tenderize (You know who)
+tenderizes your body!<#>размягчает ваше тело!
+<!>ID<#>149
+<!>NAME<#>Double Finger Beam (Howard)
+fires a pair of beams!<#>стреляет парой лучей!
+<!>ID<#>254
+<!>NAME<#>Pick Swing (Richie)
+swings his pickaxe!<#>размахивает киркой!
+<!>ID<#>261
+<!>NAME<#>Gainer (Kein)
+does a gainer!<#>делает гейнер!
+<!>ID<#>262
+<!>NAME<#>Eat
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>263
+<!>NAME<#>Rage build! 2
+vibrates with fury!<#>наполняется яростью!
+<!>ID<#>264
+<!>NAME<#>Helicopter Kick (Zill)
+kicks you over and over again!<#>пинает вас снова и снова!
+<!>ID<#>268
+<!>NAME<#>Wizard Poke
+A poke at your vitals.<#>Тычок в жизненно важные органы.
+<!>ID<#>280
+<!>NAME<#>Jeremy Gun Slam
+causes a concussion!<#>вызывает сотрясение!
+<!>ID<#>294
+<!>NAME<#>Deer Horn
+A poke at your vitals.<#>Тычок в жизненно важные органы.
+<!>ID<#>296
+<!>NAME<#>Heaven's Fist (Birch)
+strikes a fist from above!<#>бьёт сверху!
+<!>ID<#>297
+<!>NAME<#>Head Twist
+twists your head around.<#>сворачивает вашу голову.
+<!>ID<#>298
+<!>NAME<#>Reignite (Kobra)
+reignites!<#>вновь воспламеняется!
+<!>ID<#>299
+<!>NAME<#>Catapult Christening (Birch)
+launches your useless form!<#>запускает ваше беспомощное тело!
+<!>ID<#>300
+<!>NAME<#>Rage build! (Scorp)
+is getting really pissed!<#>очень злиться!
+<!>ID<#>301
+<!>NAME<#>Boxer's Stance (NOIP)
+adopts a flaming boxing stance!<#>встаёт в пламенную боксёрскую стойку!
+<!>ID<#>302
+<!>NAME<#>Club Strike (Homer)
+clubs at you!<#>ударяет вас битой!
+<!>ID<#>303
+<!>NAME<#>Power Fist (Howard)
+is handling real magic!<#>обретает истинную магию!
+<!>ID<#>304
+<!>NAME<#>Reignite (Arnold)
+reignites!<#>вновь воспламеняется!
+<!>ID<#>305
+<!>NAME<#>Spit (Rag)
+spat in your face!<#>плюёт вам в лицо!
+<!>ID<#>306
+<!>NAME<#>Talon Rush (Conrad)
+tore you to shreds!<#>разрывает вас в клочья!
+<!>ID<#>307
+<!>NAME<#>Club Strike (but epic)
+jumps and clubs at you!<#>прыгает и ударяет вас!
+<!>ID<#>308
+<!>NAME<#>See no future
+sees your reality.<#>видит вашу реальность.
+<!>ID<#>309
+<!>NAME<#>Boxer's Stance (Birch)
+adopts a boxing stance!<#>встаёт в стойку боксёра!
+<!>ID<#>310
+<!>NAME<#>Electric Claw (Borislav)
+flays you like a chicken!<#>снимает с вас кожицу, как с помидора!
+<!>ID<#>311
+<!>NAME<#>Dirty Bottle Throw
+threw a bottle of dirty water!<#>кидает бутылку грязной воды!
+<!>ID<#>312
+<!>NAME<#>Scorpion Pinch (Alt)
+pinches your skin!<#>щипает вашу кожу!
+<!>ID<#>313
+<!>NAME<#>Petroleum Firebomb (Certain)
+threw a petroleum firebomb!<#>кидает бензиновую бомбу!
+<!>ID<#>314
+<!>NAME<#>Triple Bottle (Earheart)
+throws bottles everywhere!<#>бросает повсюду бутылки!
+<!>ID<#>315
+<!>NAME<#>Power Clothsline (Homer)
+reels back and swings out!<#>откидывается и машет!
+<!>ID<#>316
+<!>NAME<#>Violin Bow
+slices you with his violin bow!<#>режет вас струной скрипки!
+<!>ID<#>318
+<!>NAME<#>Knife Hand (Borislav)
+cuts like a knife!<#>режет, словно нож!
+<!>ID<#>319
+<!>NAME<#>Rupturing Stab (Pope)
+punctures you.<#>пронзает вас.
+<!>ID<#>320
+<!>NAME<#>Eat (Arnold)
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>321
+<!>NAME<#>Eat 2(Arnold)
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>328
+<!>NAME<#>Glassing Attack (Darry)
+beats you over the head!<#>бьёт вас по голове!
+<!>ID<#>346
+<!>NAME<#>Block
+is defending himself...<#>защищается...
+<!>ID<#>353
+<!>NAME<#>Dwight Prepare
+gets ready to twist you around.<#>готовится свернуть вас.
+<!>ID<#>354
+<!>NAME<#>Softener Hook (Petey)
+softens you up!<#>смягчает вас!
+<!>ID<#>355
+<!>NAME<#>Finger Beam
+fires a powerful beam!<#>выстреливает мощным лучом!
+<!>ID<#>356
+<!>NAME<#>X Slice (Slim)
+swings!<#>замахивается!
+<!>ID<#>357
+<!>NAME<#>X Slice (Scorpion)
+claws you with his pincers!<#>вцепляется в вас своими клешнями!
+<!>ID<#>358
+<!>NAME<#>Pete Prepare
+gets ready to end you.<#>готовится прикончить вас.
+<!>ID<#>359
+<!>NAME<#>Gainer (Petey)
+does a gainer!<#>делает гейнер!
+<!>ID<#>361
+<!>NAME<#>Pipe Joust (Clark)
+rams you with his golf stick!<#>бьёт вас своей палкой для гольфа!
+<!>ID<#>362
+<!>NAME<#>Double Eye Beam (Borislav)
+fires beams from his eyes!<#>стреляет лучами из глаз!
+<!>ID<#>363
+<!>NAME<#>Scorpion Grab (Alt)
+grabs you with his pincers.<#>хватает вас своими клешнями.
+<!>ID<#>364
+<!>NAME<#>Club Joust (Homer)
+rams you with his bat!<#>бьёт вас своей битой!
+<!>ID<#>365
+<!>NAME<#>Scorpion Sting 2
+stabs with a venomous stinger!<#>пронзает ядовитым жалом!
+<!>ID<#>366
+<!>NAME<#>Plead
+is pleading for mercy...<#>умоляет о пощаде...
+<!>ID<#>367
+<!>NAME<#>Big slice (Scorpion)
+slashes with his claw!<#>режет клешнёй!
+<!>ID<#>368
+<!>NAME<#>Struggle (Floyd)
+is struggling to lift his weapon...<#>с трудом держит оружие...
+<!>ID<#>369
+<!>NAME<#>flesh heal 2(torque)
+tastes blood.<#>пробует кровь.
+<!>ID<#>370
+<!>NAME<#>Double Bite (Torque)
+tears your flesh!<#>разрывает вашу плоть!
+<!>ID<#>371
+<!>NAME<#>flesh heal (torque)
+is tearing flesh.<#>разрывает плоть.
+<!>ID<#>374
+<!>NAME<#>Wait (Friends)
+tries to get up...<#>пытается встать...
+<!>ID<#>375
+<!>NAME<#>Smile (Rag)
+flashes a disingenuous smile!<#>сверкает неискренней улыбкой!
+<!>ID<#>376
+<!>NAME<#>Super Finger Beam
+fires a powerful beam!<#>выстреливает мощным лучом!
+<!>ID<#>377
+<!>NAME<#>Tackle (Pete)
+charges you!<#>делает в вас рывок!
+<!>ID<#>378
+<!>NAME<#>Choke To Death (Pete)
+strangles you!<#>душит вас!
+<!>ID<#>379
+<!>NAME<#>Choke To Death (Pete)
+chokes you to death.<#>душит вас до смерти.
+<!>ID<#>380
+<!>NAME<#>Neck Bite (Rag)
+bites down on your neck!<#>кусает вас за шею!
+<!>ID<#>381
+<!>NAME<#>Steel Chair (Wily)
+smacks you with a metal chair!<#>ударяет вас железным стулом!
+<!>ID<#>382
+<!>NAME<#>Pray (Rag)
+is looking on the bright side...<#>смотрит на это с оптимизмом...
+<!>ID<#>398
+<!>NAME<#>Power Fist (Petey)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>399
+<!>NAME<#>Taste Blood (Homer)
+takes a sip of your blood...<#>делает глоток вашей крови...
+<!>ID<#>400
+<!>NAME<#>Double Bite (Kobra)
+tears your flesh!<#>разрывает вашу плоть!
+<!>ID<#>401
+<!>NAME<#>Charge Up 2 (Borislav)
+is gathering power...<#>собирается с силами...
+<!>ID<#>402
+<!>NAME<#>Triple Bottle (Kobra)
+throws bottles everywhere!<#>бросает повсюду бутылки!
+<!>ID<#>403
+<!>NAME<#>Tackle (Rag)
+charges you!<#>делает в вас рывок!
+<!>ID<#>404
+<!>NAME<#>Finger Beam (Georgy 1)
+fires a golden beam!<#>стреляет золотым лучом!
+<!>ID<#>405
+<!>NAME<#>Stomp (Pete)
+stomps you out!<#>пинает вас!
+<!>ID<#>406
+<!>NAME<#>Violin Strike (Ygor)
+smacks you with his violin!<#>бьёт вас скрипкой!
+<!>ID<#>407
+<!>NAME<#>Finger Beam 2 (Georgy 1)
+fires a golden beam!<#>стреляет золотым лучом!
+<!>ID<#>408
+<!>NAME<#>Drop Kick (Raymund)
+performs a drop kick!<#>ударяет в полёте!
+<!>ID<#>409
+<!>NAME<#>Power Fist (Kirk)
+is ready to heat things up.<#>готов разогреть обстановку.
+<!>ID<#>410
+<!>NAME<#>Pray 2(Rag)
+is watchful!<#>наблюдает!
+<!>ID<#>411
+<!>NAME<#>Kick (Georgy)
+kicks!<#>пинается!
+<!>ID<#>412
+<!>NAME<#>Spit
+spat in your face!<#>плюёт вам в лицо!
+<!>ID<#>413
+<!>NAME<#>Power Fist (Howard)
+is handling real magic!<#>обретает истинную магию!
+<!>ID<#>414
+<!>NAME<#>The Major Iris (Enemy)
+(ASAS) The second supreme technique. Shreds\#enemy defenses; shreds your body in return.<#>(ASAS) Вторая высшая техника. Разрывает вражескую\#защиту - и в свою очередь разрывает ваше тело.
+gets ready.<#>готовится.
+<!>ID<#>415
+<!>NAME<#>The Major Iris (Enemy)
+(ASAS) The second supreme technique. Shreds\#enemy defenses; shreds your body in return.<#>(ASAS) Вторая высшая техника. Разрывает вражескую\#защиту - и в свою очередь разрывает ваше тело.
+tears you apart.<#>разрывает вас на куски.
+<!>ID<#>416
+<!>NAME<#>The Major Iris
+The Major Iris<#>Большой ирис
+(ASAS) The second supreme technique. Shreds\#enemy defenses; shreds your body in return.<#>(ASAS) Вторая высшая техника. Разрывает вражескую\#защиту - и в свою очередь разрывает ваше тело.
+tears them apart!<#>разрывает на куски!
+<!>ID<#>417
+<!>NAME<#>Fire Beam (Laser Eye)
+lets loose a fire beam!<#>выпускает луч огня!
+<!>ID<#>418
+<!>NAME<#>Dirty Bottle Throw (Kind)
+is aiming with a bottle...<#>целится бутылкой...
+<!>ID<#>419
+<!>NAME<#>Smart Tackle
+charges you!<#>делает в вас рывок!
+<!>ID<#>420
+<!>NAME<#>Fire Beam (Clown)
+lets loose a fire beam!<#>выпускает луч огня!
+<!>ID<#>421
+<!>NAME<#>Deadly Prepare (Pope)
+prepares to perforate you.<#>готовится пронзить вас.
+<!>ID<#>422
+<!>NAME<#>Softener Hook (Hugo)
+softens you up!<#>смягчает вас!
+<!>ID<#>423
+<!>NAME<#>Party Stance (Rag)
+parties like it's 2000.<#>веселится, будто это нулевые.
+<!>ID<#>424
+<!>NAME<#>Deadly Prepare (Hugo)
+prepares to cut you open.<#>готовится вскрыть вас.
+<!>ID<#>425
+<!>NAME<#>Super Brain Chop
+performs a brain chop!<#>ударяет по мозгам!
+<!>ID<#>426
+<!>NAME<#>Full Thrust (Petey)
+(DDD) A no-nonsense, double back kick.\#May launch enemy into the air. Costs 70 HP.<#>(DDD) Серьёзный удар обеими ногами.\#Может подбросить врага в воздух. Стоит 70 ОЗ.
+thrusts forward!<#>совершает рывок вперёд!
+<!>ID<#>427
+<!>NAME<#>Brain Chop
+performs a brain chop!<#>ударяет по мозгам!
+<!>ID<#>428
+<!>NAME<#>Deadly Combo (Hugo)
+prepares to perforate you!<#>готовится пронзить вас!
+<!>ID<#>429
+<!>NAME<#>Fire Spit (Borislav)
+spat out a volley of flames!<#>выплёвывает залп пламени!
+<!>ID<#>430
+<!>NAME<#>Iced Coffee (Enemy)
+is drinking his morning coffee...<#>пьёт утренний кофе...
+<!>ID<#>431
+<!>NAME<#>Tiger Suplex (Gin)
+performs a Tiger Suplex!<#>выполняет тигровый суплес!
+<!>ID<#>432
+<!>NAME<#>Launching Uppercut (Ruth)
+launches you skyward!<#>запускает вас в небо!
+<!>ID<#>433
+<!>NAME<#>Solid Punch (Carlton)
+unleashes a direct hit!<#>наносит прямой удар!
+<!>ID<#>434
+<!>NAME<#>Fire Beam
+lets loose a fire beam!<#>выпускает луч огня!
+<!>ID<#>435
+<!>NAME<#>Trowel Ravage (Enemy)
+smacks you with his trowel!<#>бьёт вас своей лопаткой!
+<!>ID<#>436
+<!>NAME<#>Shock Strike (Borislav)
+blasts you with electricity!<#>посылает порыв электричества!
+<!>ID<#>437
+<!>NAME<#>Fire Beam (Clown)
+lets loose a fire beam!<#>выпускает луч огня!
+<!>ID<#>438
+<!>NAME<#>TV Beam (Green)
+fires a green beam!<#>выстреливает зелёным лучом!
+<!>ID<#>439
+<!>NAME<#>TV Beam (Red)
+fires a red beam!<#>выстреливает красным лучом!
+<!>ID<#>440
+<!>NAME<#>TV Flash
+flashes brightly!<#>ярко светится!
+<!>ID<#>441
+<!>NAME<#>BASH (Cunningham)
+knocks you unconscious!<#>вырубает вас!
+<!>ID<#>442
+<!>NAME<#>Eat (Francis)
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>443
+<!>NAME<#>Lash (Cunningham)
+swings his golf stick!<#>размахивает палкой для гольфа!
+<!>ID<#>444
+<!>NAME<#>Full Charge 2
+is gathering energy...<#>набирает энергию...
+<!>ID<#>445
+<!>NAME<#>Charge
+is gathering energy...<#>набирает энергию...
+<!>ID<#>446
+<!>NAME<#>Stefan Throw
+catapults Stefan off!<#>катапультирует Стефана!
+<!>ID<#>447
+<!>NAME<#>Double Joust (Cunningham)
+does a one-two strike!<#>делает двоечку!
+<!>ID<#>448
+<!>NAME<#>Silken Wrist (Axe Kick)
+smacks with his wrist!<#>ударяет запястьем!
+<!>ID<#>449
+<!>NAME<#>Side Kick (Goat Kick)
+performs a side kick!<#>делает сайд-кик!
+<!>ID<#>450
+<!>NAME<#>Ascending Claw (Headbutt)
+thrusts up!<#>ударяет ввысь!
+<!>ID<#>451
+<!>NAME<#>Silken Wrist (Thrust)
+smacks with his wrist!<#>ударяет запястьем!
+<!>ID<#>452
+<!>NAME<#>Twisted Stance
+Twisted Stance<#>Закрученная стойка
+Can your joints handle it? Recovers 70 SP. \#Costs 150 HP, or 50 HP if already twisted.<#>Выдержат ли ваши суставы? Восстанавливает 70 ОН.\#Стоит 150 ОЗ, или 50 ОЗ, если вы уже закручены.
+coils up!<#>скручивается!
+<!>ID<#>453
+<!>NAME<#>Silken Wrist
+Silken Wrist<#>Шёлковое запястье
+smacks with his wrist!<#>ударяет запястьем!
+<!>ID<#>454
+<!>NAME<#>Ascending Claw
+Ascending Claw<#>Восходящий коготь
+thrusts up!<#>ударяет ввысь!
+<!>ID<#>455
+<!>NAME<#>Descending Claw
+Descending Claw<#>Нисходящий коготь
+thrusts down!<#>ударяет вниз!
+<!>ID<#>456
+<!>NAME<#>Side Kick
+Side Kick<#>Удар ногой
+performs a side kick!<#>делает сайд-кик!
+<!>ID<#>457
+<!>NAME<#>Flying Axe Kick
+Flying Axe Kick<#>Удар летящего топора
+(WWD) Works your leg like a guillotine.\#Has a low chance of bleeding the enemy.<#>(WWD) Работайте ногой, как гильотиной.\#Имеет низкий шанс вызвать у врага кровотечение.
+hacks through air!<#>прорубает сквозь воздух!
+<!>ID<#>458
+<!>NAME<#>Goat Kick
+Goat Kick<#>Козлиный удар
+(DDD) A no-nonsense, double back kick.\#May launch enemy into the air. Costs 70 HP.<#>(DDD) Серьёзный удар обеими ногами.\#Может подбросить врага в воздух. Стоит 70 ОЗ.
+delivers a goat-like buck!<#>лягает, словно козёл!
+<!>ID<#>459
+<!>NAME<#>Receding Stance
+Receding Stance<#>Стойка отклонения
+A disengaging stance, that helps regain focus.\#Recovers some SP.<#>Стойка выхода из боя, способствующая\#концентрации. Также восстанавливает немного ОН.
+gives some space!<#>отходит в сторону!
+<!>ID<#>460
+<!>NAME<#>Full Thrust
+Full Thrust<#>Мощный тычок
+(DDD) A no-nonsense, double back kick.\#May launch enemy into the air. Costs 70 HP.<#>(DDD) Серьёзный удар обеими ногами.\#Может подбросить врага в воздух. Стоит 70 ОЗ.
+thrusts forward!<#>совершает рывок вперёд!
+<!>ID<#>461
+<!>NAME<#>Iron Hoof
+Iron Hoof<#>Стальное копыто
+crashes down bad!<#>обрушивается с безумной силой!
+<!>ID<#>462
+<!>NAME<#>Goat Headbutt
+Goat Headbutt<#>Удар козьей головы
+(ADS) Devastating cranial collision.\#May stun, but low damage against good def.<#>(ADS) Разрушительный удар головой.\#Может оглушить, но наносит низкий урон против хорошей защиты.
+rams his head!<#>таранит головой!
+<!>ID<#>463
+<!>NAME<#>Psycho Chop (Laser
+unleashes a psychic chop!<#>обрушивает психический удар!
+<!>ID<#>464
+<!>NAME<#>Full Thrust (Enemy)
+(WWA) Get your fingers up in their business.\#Will probably set the opponent Off Balance.<#>(WWA) Ткните в оппонента пальцем.\#Вероятно, выведет противника из равновесия.
+thrusts forward!<#>совершает рывок вперёд!
+<!>ID<#>465
+<!>NAME<#>Beast Claw
+claws across your face!<#>царапает ваше лицо!
+<!>ID<#>466
+<!>NAME<#>Psycho Kick (Laser)
+attacks with a psychic kick!<#>атакует психическим пинком!
+<!>ID<#>467
+<!>NAME<#>Chopper Slash (S. Floyd)
+swings his blade!<#>размахивает клинком!
+<!>ID<#>468
+<!>NAME<#>Chopper Crush (S. Floyd)
+brings down the chopper!<#>сбивает вертолет!
+<!>ID<#>469
+<!>NAME<#>Club Strike (Clark)
+clubs you with his stick!<#>бьёт вас палкой!
+<!>ID<#>470
+<!>NAME<#>Spark Spit (Weaker)
+discharges sparks!<#>разряжает искры!
+<!>ID<#>471
+<!>NAME<#>Floyd Prepare (S. Floyd)
+steels himself.<#>укрепляется.
+<!>ID<#>472
+<!>NAME<#>Hydraulic Foot (Weaker)
+stomps with devastating force!<#>пинает с сокрушительной силой!
+<!>ID<#>473
+<!>NAME<#>Pulverizer Fist (Weaker)
+punched with an iron fist!<#>ударяет железным кулаком!
+<!>ID<#>474
+<!>NAME<#>Thunderstorm (Weaker
+lets loose a storm of bolts!<#>выпускает ураган молний!
+<!>ID<#>475
+<!>NAME<#>Calamity Claw (Weaker)
+swings like a wrecking ball!<#>размахивает, как таран!
+<!>ID<#>476
+<!>NAME<#>TV Noise
+emits an ear-piercing soundwave!<#>испускает пронзающую волну!
+<!>ID<#>477
+<!>NAME<#>Super Charge
+is gathering energy...<#>набирает энергию...
+<!>ID<#>478
+<!>NAME<#>Charge (Weaker)
+is gathering some energy...<#>собирается с силой...
+<!>ID<#>479
+<!>NAME<#>Double Sweep
+sweeps at your legs!<#>бьёт по вашим ногам!
+<!>ID<#>480
+<!>NAME<#>Scalpel Iris
+tears you piece by piece!<#>разрывает вас на кусочки!
+<!>ID<#>495
+<!>NAME<#>Poison Bite (Borislav)
+gives you tetanus!<#>заражает вас столбняком!
+<!>ID<#>496
+<!>NAME<#>G. Petunia
+(ASAS) The second supreme technique. Shreds\#enemy defenses; shreds your body in return.<#>(ASAS) Вторая высшая техника. Разрывает вражескую\#защиту - и в свою очередь разрывает ваше тело.
+tears you apart.<#>разрывает вас на куски.
+<!>ID<#>530
+<!>NAME<#>Rage build! (Kent)
+vibrates with ferocity!<#>наполняется яростью!
+<!>ID<#>546
+<!>NAME<#>Double Eye Beam (Shurik)
+fires beams from his eyes!<#>стреляет лучами из глаз!
+<!>ID<#>547
+<!>NAME<#>Takedown (Clark)
+takes you down!<#>бросает вас!
+<!>ID<#>548
+<!>NAME<#>Flying Axe Kick
+Flying Axe Kick<#>Удар летящего топора
+(WWD) Works your leg like a guillotine.\#Has a low chance of bleeding the enemy.<#>(WWD) Работайте ногой, как гильотиной.\#Имеет низкий шанс вызвать у врага кровотечение.
+hacks through air!<#>прорубает сквозь воздух!
+<!>ID<#>549
+<!>NAME<#>Deer Horn Ex.
+Deer Horn Ex.<#>Олений рог+
+A poke at your vitals.<#>Тычок в жизненно важные органы.
+disrupts your nerves!<#>нарушает работу нервов!
+<!>ID<#>550
+<!>NAME<#>Frown
+is frowning...<#>хмурится...
+<!>ID<#>551
+<!>NAME<#>Infinite Deathmaker
+reels back and heats everything!<#>отпрыгивает и разогревает ситуацию!
+<!>ID<#>552
+<!>NAME<#>Boxer's Rushdown (NOIP)
+knocks the life out of you!<#>выбивает из вас здоровье!
+<!>ID<#>553
+<!>NAME<#>Launching Uppercut
+launches you skyward!<#>запускает вас в небо!
+<!>ID<#>554
+<!>NAME<#>Launching Uppercut (NOIP)
+blasts you skyward!<#>запускает вас в небо!
+<!>ID<#>555
+<!>NAME<#>Double Sweep (Hugo)
+sweeps at your legs!<#>бьёт по вашим ногам!
+<!>ID<#>556
+<!>NAME<#>Francis Combo 1
+cuts you up!<#>режет вас!
+<!>ID<#>557
+<!>NAME<#>Francis Combo 2
+brandishes his blade!<#>размахивает своим клинком!
+<!>ID<#>558
+<!>NAME<#>Goat Kick (Enemy)
+(DDD) A no-nonsense, double back kick.\#May launch enemy into the air. Costs 70 HP.<#>(DDD) Серьёзный удар обеими ногами.\#Может подбросить врага в воздух. Стоит 70 ОЗ.
+delivers a goat-like buck!<#>лягает, словно козёл!
+<!>ID<#>560
+<!>NAME<#>Political Bore
+is being boring as fuck.<#>пиздец какой скучный.
+<!>ID<#>561
+<!>NAME<#>Tackle (Georgy)
+charges you!<#>делает в вас рывок!
+<!>ID<#>563
+<!>NAME<#>Davy Meteor Shower
+flings fire everywhere!<#>распространяет огонь повсюду!
+<!>ID<#>564
+<!>NAME<#>Davy Fireball 2
+roasts you like a chicken!<#>жарит вас, как курицу!
+<!>ID<#>565
+<!>NAME<#>Solid Punch (Alex)
+delivers a wrist-shattering blow!<#>наносит сокрушительный удар!
+<!>ID<#>566
+<!>NAME<#>Crowd Lash
+swings the flail across the room!<#>размахивает хлыстом по всей комнате!
+<!>ID<#>567
+<!>NAME<#>Richie Grab
+is retrieving his weapon!<#>возвращает своё оружие!
+<!>ID<#>568
+<!>NAME<#>Advancing Stance (Enemy)
+A disengaging stance, that helps regain focus.\#Recovers some SP.<#>Стойка выхода из боя, способствующая\#концентрации. Также восстанавливает немного ОН.
+gets uncomfortably close!<#>подходит некомфортно близко!
+<!>ID<#>570
+<!>NAME<#>Softener Hook (Hugo 3)
+backhands you!<#>бьёт слева!
+<!>ID<#>571
+<!>NAME<#>Fire Everywhere (Wallaby)
+sets everything ablaze!<#>поджигает всё!
+<!>ID<#>572
+<!>NAME<#>Energy Beams
+channels energy into your eyeballs!<#>направляет энергию в ваши глаза!
+<!>ID<#>573
+<!>NAME<#>Double Jump Kick
+wrecks your balance!<#>расшатывает вас баланс!
+<!>ID<#>574
+<!>NAME<#>Car Slam
+slams the car onto you!<#>въезжает в вас!
+<!>ID<#>575
+<!>NAME<#>Grab 2(Hugo)
+thrashes you!<#>лупит вас!
+<!>ID<#>576
+<!>NAME<#>Davy Intimidate
+is being intimidating!<#>запугивает!
+<!>ID<#>578
+<!>NAME<#>Wallaby Fireball
+launches a fireball!<#>запускает огненный шар!
+<!>ID<#>579
+<!>NAME<#>Goat Headbutt (Ruth)
+(ADS) Devastating cranial collision.\#May stun, but low damage against good def.<#>(ADS) Разрушительный удар головой.\#Может оглушить, но наносит низкий урон против хорошей защиты.
+does a cranial collision!<#>ударяет головой!
+<!>ID<#>580
+<!>NAME<#>Elephant Gun
+calls forth a fume cloud!<#>создаёт облако дыма!
+<!>ID<#>581
+<!>NAME<#>Pummel (Richie)
+pummels you!<#>ударяет вас!
+<!>ID<#>583
+<!>NAME<#>Aim For the Eyes
+aims for the eyes!<#>целит в глаза!
+<!>ID<#>584
+<!>NAME<#>KABOOM
+turns everything into ash.<#>превращает всё в пепел.
+<!>ID<#>585
+<!>NAME<#>KABOOM (Start)
+thinks...<#>думает...
+<!>ID<#>586
+<!>NAME<#>Grope (Raymund)
+strokes you...<#>обнимает вас...
+<!>ID<#>587
+<!>NAME<#>Bully (Gin)
+chose a victim.<#>нашёл жертву.
+<!>ID<#>588
+<!>NAME<#>Stomp (Petey)
+crushes your useless form!<#>ломает ваше беспомощное тело!
+<!>ID<#>589
+<!>NAME<#>Slice 'n' Dice (Unspoken)
+cuts you up!<#>режет вас!
+<!>ID<#>590
+<!>NAME<#>Arnold Regen
+channels his fire!<#>направляет огонь!
+<!>ID<#>592
+<!>NAME<#>Poison Dart (Daemon)
+Dip your blade in lead paint and fling at a bastard.\#High chance to poison.<#>Окуните свой клинок в свинцовую краску и метните в\#ублюдка. Высокий шанс отравить.
+flings a poisoned dagger!<#>метает ядовитый клинок!
+<!>ID<#>593
+<!>NAME<#>Deep Stab (Daemon)
+Dip your blade in lead paint and fling at a bastard.\#High chance to poison.<#>Окуните свой клинок в свинцовую краску и метните в\#ублюдка. Высокий шанс отравить.
+pierces your gut!<#>пронзает вас насквозь!
+<!>ID<#>606
+<!>NAME<#>Car Slam start
+grabs the car!<#>хватает тачку!
+<!>ID<#>615
+<!>NAME<#>Dirty Bottle Throw
+threw a bottle of dirty water!<#>кидает бутылку грязной воды!
+<!>ID<#>616
+<!>NAME<#>Dirty Bottle Throw (Clown)
+threw a bottle of dirty water!<#>кидает бутылку грязной воды!
+<!>ID<#>617
+<!>NAME<#>The Punch (NOIP)
+will send you to hell!<#>пошлёт вас в ад!
+<!>ID<#>618
+<!>NAME<#>Stomp (Carlton)
+stomps you out!<#>пинает вас!
+<!>ID<#>619
+<!>NAME<#>Solid Punch (No crit)
+unleashes a direct hit!<#>наносит прямой удар!
+<!>ID<#>620
+<!>NAME<#>Loose Sparks (Borislav)
+lets loose some sparks!<#>искрит!
+<!>ID<#>621
+<!>NAME<#>Twin Fireballs (NOIP Boss)
+throws noxious fireballs!<#>бросает ядовитые огненные шары!
+<!>ID<#>622
+<!>NAME<#>Twin Fireballs (NOIP Boss)
+throws bloody fireballs!<#>бросает кровавые огненные шары!
+<!>ID<#>623
+<!>NAME<#>Choke To Death (Hugo)
+chokes you to death.<#>душит вас до смерти.
+<!>ID<#>624
+<!>NAME<#>Firecracker
+lobs the firecrackers!<#>запускает петарды!
+<!>ID<#>625
+<!>NAME<#>Party Pack (Enemy)
+opens a party pack!<#>открывает праздничный набор!
+<!>ID<#>626
+<!>NAME<#>Carnage Whirl (Cool)
+unleashes a whirlwind of pain!<#>обрушивает водоворот боли!
+<!>ID<#>627
+<!>NAME<#>Total Mutilation 2
+gets ready...<#>готовится...
+<!>ID<#>628
+<!>NAME<#>Eat (Wily)
+scarfs down some jerky!<#>съедает немного мяса!
+<!>ID<#>629
+<!>NAME<#>Blood Whirpool (Hugo 2)
+paints the room red!<#>окрашивает стены в красный!
+<!>ID<#>630
+<!>NAME<#>Choke (Pete)
+twists your head around.<#>сворачивает вашу голову.
+<!>ID<#>631
+<!>NAME<#>Demon Eye (Shurik)
+stares into your soul!<#>глядит в вашу душу!
+<!>ID<#>632
+<!>NAME<#>Hugo Taunt
+can do this all day.<#>может делать это целыми днями.
+<!>ID<#>633
+<!>NAME<#>Wake-Up Call (Salt)
+slaps some sense into you!<#>вбивает в вас разум!
+<!>ID<#>634
+<!>NAME<#>Swat (Enemy)
+A quick smack to the cheek.<#>Быстрый шлепок по щеке.
+gives you a slap!<#>даёт вам пощёчину!
+<!>ID<#>635
+<!>NAME<#>Reason
+is trying to reason with you...<#>пытается убедить вас...
+<!>ID<#>636
+<!>NAME<#>Perfume
+uses some fancy perfume!<#>использует изысканные духи!
+<!>ID<#>637
+<!>NAME<#>Shove (Joel)
+is pushy.<#>толкается.
+<!>ID<#>638
+<!>NAME<#>Bottle Throw (Joel)
+threw a bottle!<#>кидает бутылку!
+<!>ID<#>639
+<!>NAME<#>Pistol Ready (Joel)
+is reestablished as a threat!<#>вновь представляет угрозу!
+<!>ID<#>640
+<!>NAME<#>Shove (Geen Start)
+knocks some sense into you!<#>вбивает в вас разум!
+<!>ID<#>641
+<!>NAME<#>Single Out (Joel)
+pierces your soul!<#>стреляет вам в душу!
+<!>ID<#>642
+<!>NAME<#>Salt in the eyes
+threw salt in your eyes!<#>кидает соль вам в глаза!
+<!>ID<#>643
+<!>NAME<#>Takedown (Salt)
+takes you down!<#>бросает вас!
+<!>ID<#>644
+<!>NAME<#>Spew (Salt)
+spat some weird stuff in your face!<#>плюёт странной хренью вам в лицо!
+<!>ID<#>645
+<!>NAME<#>Ingest (Salt)
+scarfs down some salt.<#>глотает немного соли.
+<!>ID<#>646
+<!>NAME<#>Demon Eye (Laser)
+stares into your soul!<#>глядит в вашу душу!
+<!>ID<#>647
+<!>NAME<#>Steady Aim (Joel)
+has you in his sights!<#>замечает вас!
+<!>ID<#>648
+<!>NAME<#>Salt Shield
+makes a stand for Joel!<#>защищает Джоэла!
+<!>ID<#>649
+<!>NAME<#>Eat (Joel)
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>650
+<!>NAME<#>Loose Sparks
+lets loose some sparks!<#>искрит!
+<!>ID<#>651
+<!>NAME<#>Pick weapon up (Joel)
+gets his mojo back!<#>снова обретает пыл!
+<!>ID<#>652
+<!>NAME<#>Ram (Salt Cart)
+rams full speed ahead!<#>таранит на полной скорости!
+<!>ID<#>653
+<!>NAME<#>Steady Aim (Joel Cutscene)
+aims the gun at your vitals!<#>направляет оружие на вас!
+<!>ID<#>654
+<!>NAME<#>Joel Strangle
+strangles him.<#>душит его.
+<!>ID<#>655
+<!>NAME<#>Joel Throw Off
+throws him off the cliff.<#>кидает его со скалы.
+<!>ID<#>656
+<!>NAME<#>Flail
+flails!<#>замахивается!
+<!>ID<#>657
+<!>NAME<#>Cart Eject (Joel)
+ejects Joel.<#>выбрасывает Джоэла.
+<!>ID<#>658
+<!>NAME<#>Cart Eject (Salt)
+ejects Salt Crab.<#>выбрасывает солевого краба.
+<!>ID<#>659
+<!>NAME<#>Perfume (Grammar)
+uses some fancy perfume!<#>использует изысканные духи!
+<!>ID<#>660
+<!>NAME<#>Paint Streak
+paints your face!<#>окрашивает ваше лицо!
+<!>ID<#>661
+<!>NAME<#>White Splash
+White Splash<#>Белый всплеск
+Dispense the whole bucket's worth onto their face.\#Gets them wet. Small chance to piss them off.<#>Выплесните всё ведро краски на лицо оппонента. Мочит врагов.\#Имеет маленький шанс взбесить.
+chucks a bucketload of paint!<#>выливает ведро краски!
+<!>ID<#>662
+<!>NAME<#>Finisher
+finishes you off.<#>кончает вас.
+<!>ID<#>663
+<!>NAME<#>Sweep
+breaks your ankles!<#>ломает ваши колени!
+<!>ID<#>664
+<!>NAME<#>Throat Slit
+Throat Slit<#>Разрезание горла
+slits your throat!<#>вспарывает вашу глотку!
+<!>ID<#>665
+<!>NAME<#>Rage build! 2
+is furious!<#>в ярости!
+<!>ID<#>666
+<!>NAME<#>Painted Red
+Painted Red<#>Красный всплеск
+mutilates you!<#>уродует вас!
+<!>ID<#>667
+<!>NAME<#>Shank
+Shank<#>Пырок
+shanks you!<#>пыряет вас!
+<!>ID<#>668
+<!>NAME<#>Blade Retrieval (Geen)
+punches, and retrieves his blade!<#>атакует и возвращает своё оружие!
+<!>ID<#>669
+<!>NAME<#>Poison Shank
+'s knife was imbued with poison!<#>наносит яд на оружие!
+<!>ID<#>670
+<!>NAME<#>Steady Aim (Joel Shadow)
+has you in his sights!<#>замечает вас!
+<!>ID<#>671
+<!>NAME<#>Heal
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>672
+<!>NAME<#>Scheme
+Scheme<#>Планирование
+Hatch a master plot. \#Lowers skill costs for your entire party.<#>Сообразить мастерский план.\#Понижает стоимость навыков для всей вашей группы.
+thinks of a plan!<#>придумывает план!
+<!>ID<#>673
+<!>NAME<#>War Paint
+War Paint<#>Боевая раскраска
+Let your foes know that you will bathe in their blood!\#Empowers your team, boosting attack and speed.<#>Дайте своим врагам знать, что вы будете купаться в их\#крови! Усиливает вашу команду, повышая атаку и скорость.
+bellows a warcry!<#>издаёт боевой клич!
+<!>ID<#>674
+<!>NAME<#>Dirty Bottle Throw (Joel)
+threw a bottle of dirty water!<#>кидает бутылку грязной воды!
+<!>ID<#>675
+<!>NAME<#>Sweep (Geen Shadow)
+breaks your ankles!<#>ломает ваши колени!
+<!>ID<#>676
+<!>NAME<#>Painted Red (Geen Shadow)
+mutilates you!<#>уродует вас!
+<!>ID<#>677
+<!>NAME<#>Gun Slam
+slams you with his gun!<#>бьёт вас своим оружием!
+<!>ID<#>678
+<!>NAME<#>Total Mutilation
+gets ready...<#>готовится...
+<!>ID<#>679
+<!>NAME<#>Talon Rush (Krishna)
+tears you apart!<#>разрывает вас!
+<!>ID<#>680
+<!>NAME<#>Softener Hook (Hugo 2)
+backhands you!<#>бьёт слева!
+<!>ID<#>681
+<!>NAME<#>Power Fist (Zill)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>682
+<!>NAME<#>Power Fist (Tenderizer)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>683
+<!>NAME<#>Power Fist (Kein)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>684
+<!>NAME<#>Power Fist (Beezy)
+is handling real power!<#>обуздывает настоящую силу!
+<!>ID<#>685
+<!>NAME<#>Patch Up (Jason Gear)
+patches everyone up!<#>залатывает всех!
+<!>ID<#>686
+<!>NAME<#>Jerky (Enemy)
+chews on some jerky!<#>жуёт мясо!
+<!>ID<#>687
+<!>NAME<#>Water Splash (Enemy)
+splashes himself with some water!<#>льёт на себя воду!
+<!>ID<#>688
+<!>NAME<#>Nightmare Bile (Conrad)
+chugs some nightmare bile...<#>глотает кошмарную желчь...
+<!>ID<#>689
+<!>NAME<#>Condition Killer (Zill)
+applies a condition killer!<#>использует убийцу недугов!
+<!>ID<#>690
+<!>NAME<#>Patch Up (Jason)
+patches him up!<#>латает его!
+<!>ID<#>691
+<!>NAME<#>Command
+is barking orders!<#>выкрикивает приказы!
+<!>ID<#>692
+<!>NAME<#>Grab (pete)
+is about to end you...<#>сейчас прикончит вас...
+<!>ID<#>693
+<!>NAME<#>D. Jerky (Enemy)
+chews on some domestic jerky!<#>жуёт домашнее мясо!
+<!>ID<#>694
+<!>NAME<#>Horse Jerky (Enemy)
+scarfs down an entire horse jerky!<#>целиком проглатывает лошадиное мясо!
+<!>ID<#>695
+<!>NAME<#>Heal Shurik
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>696
+<!>NAME<#>Yell (Alt)
+screams.<#>кричит.
+<!>ID<#>697
+<!>NAME<#>Jump Bite
+jumps at you and bites!<#>прыгает на вас и кусает!
+<!>ID<#>698
+<!>NAME<#>Sniff
+sniffs you...<#>обнюхивает вас...
+<!>ID<#>699
+<!>NAME<#>Heal Laser
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>700
+<!>NAME<#>Single Out (Rag)
+singles you out!<#>направляет на вас пистолетик!
+<!>ID<#>701
+<!>NAME<#>Green Splash
+Dispense the whole bucket's worth onto their face.\#Gets them wet. Small chance to piss them off.<#>Выплесните всё ведро краски на лицо оппонента. Мочит врагов.\#Имеет маленький шанс взбесить.
+barfs all over you!<#>обблёвывает вас!
+<!>ID<#>702
+<!>NAME<#>Heal Tok
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>703
+<!>NAME<#>Heal Loyd
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>704
+<!>NAME<#>Heal Rusty
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>705
+<!>NAME<#>Heal Gin
+gets the bandages!<#>достаёт бинты!
+<!>ID<#>706
+<!>NAME<#>Charge
+charges it up...<#>бросается...
+<!>ID<#>707
+<!>NAME<#>Accept
+charges it up...<#>бросается...
+<!>ID<#>708
+<!>NAME<#>Fire Spit (Kirk)
+spat out a volley of flames!<#>выплёвывает залп пламени!
+<!>ID<#>709
+<!>NAME<#>Grab (Hugo)
+grabs you and lifts you up!<#>хватает и поднимает вас!
+<!>ID<#>710
+<!>NAME<#>Unnerving Laugh (Kein)
+laughs at your hopelessness.<#>смеётся над вашей беспомощностью.
+<!>ID<#>711
+<!>NAME<#>Adjust Glasses(Kein)
+adjusts his glasses.<#>поправляет очки.
+<!>ID<#>712
+<!>NAME<#>Windpipe Crusher (Jeremy)
+crushes you with his hand!<#>бьёт вас рукой!
+<!>ID<#>713
+<!>NAME<#>Block
+is defending himself...<#>защищается...
+<!>ID<#>714
+<!>NAME<#>Power Clothesline (Max)
+reels back and swings out!<#>откидывается и машет!
+<!>ID<#>715
+<!>NAME<#>Grab (Warning)
+is about to beat your ass!<#>сейчас надерёт вам зад!
+<!>ID<#>716
+<!>NAME<#>Magic Stab (Prizmik)
+zaps through your chest!<#>пронзает вашу грудь!
+<!>ID<#>717
+<!>NAME<#>Weaken (Prizmik)
+weakens your body!<#>ослабляет ваше тело!
+<!>ID<#>718
+<!>NAME<#>Guillotine Choke (Gin)
+does the guillotine choke!<#>берёт в удушающий!
+<!>ID<#>719
+<!>NAME<#>Lash Arms(Cunningham)
+breaks your wrists!<#>ломает ваши запястья!
+<!>ID<#>720
+<!>NAME<#>Lash Legs(Cunningham)
+breaks your kneecaps!<#>ломает ваши колени!
+<!>ID<#>721
+<!>NAME<#>Phone Slam (Start)
+is buzzing...<#>жужжит...
+<!>ID<#>722
+<!>NAME<#>Phone Swing (Start)
+is buzzing...<#>жужжит...
+<!>ID<#>723
+<!>NAME<#>Double Bite (Max)
+tears your flesh!<#>разрывает вашу плоть!
+<!>ID<#>724
+<!>NAME<#>Executioner Slam (Carlton)
+beats you into the dirt!<#>втаптывает вас в грязь!
+<!>ID<#>725
+<!>NAME<#>Trash (Swing 2)
+breaks your footing!<#>нарушает вашу стойку!
+<!>ID<#>726
+<!>NAME<#>Guillotine Choke
+does the guillotine choke!<#>берёт в удушающий!
+<!>ID<#>727
+<!>NAME<#>Trash (Swing)
+swings like a wrecking ball!<#>размахивает, как таран!
+<!>ID<#>728
+<!>NAME<#>Trash (Slam)
+slams you with the trashcan!<#>бьёт вас мусорным баком!
+<!>ID<#>729
+<!>NAME<#>Grab (Hugo)
+is about to end you...<#>сейчас прикончит вас...
+<!>ID<#>730
+<!>NAME<#>Double Bite (Krishna)
+tears your flesh!<#>разрывает вашу плоть!
+<!>ID<#>731
+<!>NAME<#>Plank Slash (Krishna)
+goes all out!<#>идёт ва-банк!
+<!>ID<#>732
+<!>NAME<#>Perforate (Hugo 2)
+perforates you!<#>пронзает вас!
+<!>ID<#>733
+<!>NAME<#>Quad Fireball
+throws fireball after fireball!<#>бросает огненные шары один за другим!
+<!>ID<#>734
+<!>NAME<#>Choke To Death (Hugo)
+grabs you by the throat!<#>хватает вас за горло!
+<!>ID<#>735
+<!>NAME<#>Power Fist (Prizmik)
+is handling real magic!<#>обретает истинную магию!
+<!>ID<#>736
+<!>NAME<#>Trash Throw
+threw a trashbag at you!<#>кидает в вас мешок с мусором!
+<!>ID<#>737
+<!>NAME<#>Phone Slam
+is being controlled!<#>подвергается контролю!
+<!>ID<#>738
+<!>NAME<#>Flame Burst (Prizmik)
+unleashes a blast of magic!<#>обрушивает поток магии!
+<!>ID<#>739
+<!>NAME<#>Phone Swing
+is being controlled!<#>подвергается контролю!
+<!>ID<#>740
+<!>NAME<#>Slice (No crit)
+swings!<#>замахивается!
+<!>ID<#>741
+<!>NAME<#>Kick (No crit)
+kicks!<#>пинается!
+<!>ID<#>742
+<!>NAME<#>Bottle Throw (No crit)
+threw a bottle!<#>кидает бутылку!
+<!>ID<#>743
+<!>NAME<#>Flail (No crit)
+flails!<#>замахивается!
+<!>ID<#>744
+<!>NAME<#>Eat (Fecal)
+stuffs something in his mouth.<#>засовывает что-то в рот.
+<!>ID<#>745
+<!>NAME<#>Lobotomy After (Hugo)
+makes your brain go numb!<#>поражает ваш мозг!
+<!>ID<#>746
+<!>NAME<#>Prizmik Combo 1
+lifts you up!<#>поднимает вас!
+<!>ID<#>747
+<!>NAME<#>Prizmik Combo 2
+blasts you with a magic wave!<#>взрывает вас магической волной!
+<!>ID<#>748
+<!>NAME<#>Lobotomy (Hugo)
+lobotomizes you!<#>делает вам лоботомию!
+<!>ID<#>749
+<!>NAME<#>Calamity Claw (Borislav)
+ruins your face!<#>ломает вам лицо!
+<!>ID<#>750
+<!>NAME<#>Infinite Deathmaker (Borislav)
+reels back and heats everything!<#>отпрыгивает и разогревает ситуацию!
+<!>ID<#>751
+<!>NAME<#>The Punch (Borislav)
+sets you ablaze!<#>поджигает вас!
+<!>ID<#>752
+<!>NAME<#>Super Eye Beam
+fires a giant red beam!<#>выстреливает огромным красным лучом!
+<!>ID<#>753
+<!>NAME<#>Slice (Apeshit 2)
+wounds everyone!<#>всех калечит!
+<!>ID<#>754
+<!>NAME<#>Slice (Apeshit)
+goes apeshit!<#>обезьянничает!
+<!>ID<#>755
+<!>NAME<#>Slice (Swing)
+swings his machete!<#>размахивает мачете!
+<!>ID<#>756
+<!>NAME<#>Slice (Chop)
+chops you up!<#>рубит вас!
+<!>ID<#>757
+<!>NAME<#>Slice (Krishna)
+prepares the meat!<#>готовит мясо!
+<!>ID<#>759
+<!>NAME<#>Deep Stab (Hugo)
+pierces your vitals!<#>пронзает ваши органы!
+<!>ID<#>760
+<!>NAME<#>Scalpel Draw (Hugo)
+slits your wrists!<#>вскрывает ваши вены!
+<!>ID<#>761
+<!>NAME<#>Blood Whirpool (Hugo)
+paints the room red!<#>окрашивает стены в красный!
+<!>ID<#>762
+<!>NAME<#>Inf Heal
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>763
+<!>NAME<#>Inf Heal 2
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>764
+<!>NAME<#>Inf Heal 3
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>765
+<!>NAME<#>Receding Stance
+Receding Stance<#>Стойка отклонения
+A disengaging stance that helps regain focus.\#Recovers some SP.<#>Стойка выхода из боя, способствующая концентрации.\#Также восстанавливает немного ОН.
+gives some space!<#>отходит в сторону!
+<!>ID<#>766
+<!>NAME<#>Purple Flair (Prizmik)
+throws magical fireballs!<#>бросает магические огненные шары!
+<!>ID<#>767
+<!>NAME<#>Velvet-fu
+Velvet-fu<#>Вельвет-фу
+Urban legends say, this style, of Zhang Xianzhong,\#was lost after being banned off the infomercial scene.<#>Городские легенды гласят, что этот стиль - стиль Чжан Сяньчжуна - \#был утерян после запрета в рекламных роликах.
+does Velvet Style Kung Fu!<#>использует вельветовый стиль Кунг-фу!
+<!>ID<#>768
+<!>NAME<#>Hugo Block
+becomes immovable!<#>становится недвижимым!
+<!>ID<#>769
+<!>NAME<#>Silken Wrist
+Silken Wrist<#>Шёлковое запястье
+smacks with his wrist!<#>ударяет запястьем!
+<!>ID<#>770
+<!>NAME<#>Ascending Claw
+Ascending Claw<#>Восходящий коготь
+thrusts up!<#>ударяет ввысь!
+<!>ID<#>771
+<!>NAME<#>Descending Claw
+Descending Claw<#>Нисходящий коготь
+thrusts down!<#>ударяет вниз!
+<!>ID<#>772
+<!>NAME<#>Side Kick
+Side Kick<#>Удар ногой
+performs a side kick!<#>делает сайд-кик!
+<!>ID<#>773
+<!>NAME<#>Full Thrust
+Full Thrust<#>Мощный тычок
+(WWA) Get your fingers up in their business.\#Will probably set the opponent Off Balance.<#>(WWA) Ткните в оппонента пальцем.\#Вероятно, выведет противника из равновесия.
+thrusts forward!<#>совершает рывок вперёд!
+<!>ID<#>774
+<!>NAME<#>Goat Kick
+Goat Kick<#>Козлиный удар
+(DDD) A no-nonsense, double back kick.\#May launch enemy into the air. Costs 120 HP.<#>(DDD) Совершенно серьёзный двойной удар ногами.\#Может запустить врага в воздух. Стоит 120 ОЗ.
+delivers a goat-like buck!<#>лягает, словно козёл!
+<!>ID<#>775
+<!>NAME<#>Flying Axe Kick
+Flying Axe Kick<#>Удар летящего топора
+(WWD) Works your leg like a guillotine.\#Has a chance of bleeding the enemy.<#>(WWD) Работайте ногой, как гильотиной.\#Шанс вызвать кровотечение у противника.
+hacks through air!<#>прорубает сквозь воздух!
+<!>ID<#>776
+<!>NAME<#>Goat Headbutt
+Goat Headbutt<#>Удар козьей головы
+(ADS) Devastating cranial collision.\#May stun, but low damage against good def.<#>(ADS) Разрушительный удар головой.\#Может оглушить, но наносит низкий урон против хорошей защиты.
+rams his head!<#>таранит головой!
+<!>ID<#>777
+<!>NAME<#>Receding Stance
+Receding Stance<#>Стойка отклонения
+A disengaging stance that helps regain focus.\#Recovers some SP.<#>Стойка выхода из боя, способствующая концентрации.\#Также восстанавливает немного ОН.
+gives some space!<#>отходит в сторону!
+<!>ID<#>778
+<!>NAME<#>The Minor Iris
+The Minor Iris<#>Малый Ирис
+(WAS) The first supreme technique of the Velvet\#Style. Pierces defenses at the cost of 200 HP.<#>(WAS) Первая высшая техника вельветового стиля.\#Пробивает защиту ценой 200 ОЗ.
+thrashes about like mad!<#>мечется как сумасшедший!
+<!>ID<#>779
+<!>NAME<#>The Major Iris
+The Major Iris<#>Большой ирис
+(ASAS) The second supreme technique. Shreds\#enemy defenses; shreds your body in return.<#>(ASAS) Вторая высшая техника. Разрывает вражескую\#защиту - и в свою очередь разрывает ваше тело.
+tears them apart!<#>разрывает на куски!
+<!>ID<#>780
+<!>NAME<#>Twisted Stance
+Twisted Stance<#>Закрученная стойка
+Can your joints handle it? Recovers 70 SP. \#Costs 150 HP, or 50 HP if already twisted.<#>Выдержат ли ваши суставы? Восстанавливает 70 ОН.\#Стоит 150 ОЗ, или 50 ОЗ, если вы уже закручены.
+coils up!<#>скручивается!
+<!>ID<#>781
+<!>NAME<#>Disarming Chop
+Disarming Chop<#>Обезоруживающий удар
+Takes the "edge" off a wily assailant.\#Disarms an armed opponent. <#>
+chops at the wrist!<#>ударяет по запястью!
+<!>ID<#>782
+<!>NAME<#>Iron Hoof
+Iron Hoof<#>Стальное копыто
+A stampede's worth of stompin' power.\#Crushing damage against fallen enemies.<#>Сокрушительная сила топчущих копыт.\#Наносит смертельный урон упавшим врагам.
+crashes down bad!<#>обрушивается с безумной силой!
+<!>ID<#>783
+<!>NAME<#>Dive
+Dive<#>Нырок
+A classic evasive maneuver. Can still use items.\#Prevents most forms of damage, but staggers.<#>Классический манёвр уклонения. Позволяет использовать предметы.\#Защищает от большинства видов урона, но вы теряете равновесие.
+got outta there!<#>убирается подальше!
+<!>ID<#>784
+<!>NAME<#>Steadfast Stance
+Steadfast Stance<#>Твёрдая стойка
+Stand your ground. Defense up, HP regen, immunity\#to stuns. Other stances cancel the effect.<#>Стойте на своём. Повышает защиту, даёт регенерацию ОЗ и\#иммунитет к оглушению. Другие стойки отменяют эффект.
+assumes an unbreakable stance!<#>встаёт в несокрушимую стойку!
+<!>ID<#>785
+<!>NAME<#>Thunder Palm
+Thunder Palm<#>Громовая ладонь
+(WWSA) Feel the power of lightning in your hand.\#Critical damage to wet foes. Chance to paralyze.<#>(WWSA) Почувствуйте силу молнии в своей руке.\#Критический урон по мокрым врагам. Шанс парализовать.
+sends out a burst of watts!<#>посылает разряд электричества!
+<!>ID<#>786
+<!>NAME<#>Spout
+Spout<#>Плевок
+Use the Baby Fishman to cool yourself off. Heals\#burning, washes off gunk, and makes you wet.<#>Используйте малыша-рыболюда, чтобы охладиться. Убирает\#горение, смывает всякую дрянь и мочит вас.
+deploys the Baby Fishman!<#>выпускает малыша-рыболюда!
+<!>ID<#>787
+<!>NAME<#>Perforate (Hugo)
+perforates you!<#>пронзает вас!
+<!>ID<#>788
+<!>NAME<#>Conrad Claw
+nails you to the ground!<#>прибивает вас к земле!
+<!>ID<#>789
+<!>NAME<#>Bear Claw (Nofold)
+ruins your face!<#>ломает вам лицо!
+<!>ID<#>790
+<!>NAME<#>Bear Claw (Homer)
+ruins your face!<#>ломает вам лицо!
+<!>ID<#>791
+<!>NAME<#>Red Lick (Hugo)
+licks the blood off his scalpel...<#>слизывает кровь со скальпеля...
+<!>ID<#>792
+<!>NAME<#>Chopper Crush
+brings down the chopper!<#>сбивает вертолет!
+<!>ID<#>793
+<!>NAME<#>richie shield
+makes a stand for Roland!<#>защищает Роланда!
+<!>ID<#>794
+<!>NAME<#>Salt Shield
+makes a stand for Joel!<#>защищает Джоэла!
+<!>ID<#>795
+<!>NAME<#>Chop (Krishna)
+chops you with a huge-ass plank!<#>бьёт вас огромной доской!
+<!>ID<#>796
+<!>NAME<#>Decapitate (Krishna)
+puts you on the guillotine!<#>кладёт вас под гильотину!
+<!>ID<#>797
+<!>NAME<#>Limb Twist
+twists your limbs.<#>скручивает ваши руки.
+<!>ID<#>798
+<!>NAME<#>Star Stab (Hugo)
+hacks swiftly across your face!<#>быстро ударяет вас в лицо!
+<!>ID<#>802
+<!>NAME<#>Hand Slam (Benedictus)
+brings you down with him!<#>бросает вас на прогиб!
+<!>ID<#>804
+<!>NAME<#>Rando Buster
+does his Buster Punches!<#>использует разрушительные удары!
+<!>ID<#>813
+<!>NAME<#>Velvet-fu
+does Velvet Style Kung Fu!<#>использует вельветовый стиль Кунг-фу!
+<!>ID<#>831
+<!>NAME<#>Velvet-fu
+Velvet-fu<#>Вельвет-фу
+Urban legends say, this style, of Zhang Xianzhong,\#was lost after being banned off the infomercial scene.<#>Городские легенды гласят, что этот стиль - стиль Чжан Сяньчжуна - \#был утерян после запрета в рекламных роликах.
+does Velvet Style Kung Fu!<#>использует вельветовый стиль Кунг-фу!
+<!>ID<#>832
+<!>NAME<#>Carnage Whirl (Max)
+unleashes a whirlwind of pain!<#>обрушивает водоворот боли!
+<!>ID<#>849
+<!>NAME<#>Hugo Stab Series
+is about to end you...<#>сейчас прикончит вас...
+<!>ID<#>861
+<!>NAME<#>Skin (Hugo)
+slices across your chest!<#>рассекает грудь!
+<!>ID<#>862
+<!>NAME<#>Fruit Throw (Darry)
+threw a rotten fruit at you!<#>кидает в вас тухлый фрукт!
+<!>ID<#>874
+<!>NAME<#>Aim (Jamie)
+is aiming...<#>целится...
+<!>ID<#>875
+<!>NAME<#>Rock Swing
+swings the huge boulder!<#>размахивает огромным валуном!
+<!>ID<#>876
+<!>NAME<#>Artery Pop (Hugo)
+ruptures an artery!<#>вспарывает артерию!
+<!>ID<#>878
+<!>NAME<#>Rupturing Stab (Combo)
+will kill.<#>будет убивать.
+<!>ID<#>885
+<!>NAME<#>Parry Failed (Hugo)
+spills your blood!<#>проливает вашу кровь!
+<!>ID<#>897
+<!>NAME<#>Car Noise
+sounds the horn!<#>сигналит!
+<!>ID<#>911
+<!>NAME<#>Solid Punch (Ruth)
+bashes you in the face!<#>бьёт вас в лицо!
+<!>ID<#>912
+<!>NAME<#>Shank (Hugo)
+shanks you!<#>пыряет вас!
+<!>ID<#>914
+<!>NAME<#>Goat Headbutt Ex.
+Goat Headbutt Ex.<#>Удар козьей головы+
+(ADDS) Destructive cranial collision.\#May stun, but mediocre damage against good def.<#>(ADDS) Уничтожительный удар головой.\#Может оглушить, но наносит средний урон против хорошей защиты.
+crashes his head!<#>обрушивает свою голову!
+<!>ID<#>915
+<!>NAME<#>Single Out Ex.
+Single Out Ex.<#>Пистолетик+
+Harass a particular foe.\#Stresses them out and might make them blind.<#>Запугайте врага. Взволновывает противника и может\#ослепить его.
+is being frightening!<#>запугивает!
+<!>ID<#>916
+<!>NAME<#>Team Play
+isn't going down!<#>не собирается умирать!
+<!>ID<#>917
+<!>NAME<#>Inf Heal
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>918
+<!>NAME<#>Inf Heal 2
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>919
+<!>NAME<#>Inf Heal 3
+'s body is feeling strange...<#>чувствует себя странно...
+<!>ID<#>920
+<!>NAME<#>Special Hide 2
+hides among the crowd.<#>прячется в толпе!
+<!>ID<#>921
+<!>NAME<#>Left Slash (Hugo)
+swipes left!<#>махает влево!
+<!>ID<#>922
+<!>NAME<#>Finger Gun
+Finger Gun<#>Пальцелет
+When you can't shoot with your gun,\#you can always use your fingers.<#>Когда вы неспособны стрелять своим оружием,\#всегда можно использовать пальцы.
+blasts them off!<#>взрывает!
+<!>ID<#>923
+<!>NAME<#>Jab Combo (NOIP)
+delivers flaming jabs!<#>бьёт огненными джебами!
+<!>ID<#>924
+<!>NAME<#>Right Slash (Hugo)
+slashes recklessly!<#>безумно размахивает!
+<!>ID<#>925
+<!>NAME<#>Bear Claw (NOIP)
+mutilates your face!<#>уродует ваше лицо!
+<!>ID<#>926
+<!>NAME<#>Gun Whirl
+Gun Whirl<#>Ураганный пистолет
+The final ancient gun technique. Use the pistol as a \#blunt weapon, give them a good smack! Shreds DEF. <#>Высшая древняя пистолетная техника. Используйте пистолет\#в качестве тупого оружия и задайте врагам взбучку! Понижает защиту.
+pistol-whips his way through!<#>пистолирует себе дорогу!
+<!>ID<#>927
+<!>NAME<#>Jab Combo (Birch)
+boxes!<#>боксирует!
+<!>ID<#>928
+<!>NAME<#>Swat Ex.
+Swat Ex.<#>Шлепок+
+Two devastating smacks to the cheek.<#>Два разрушительных шлепка по щеке.
+gives 'em a double slap!<#>даёт двойную оплеуху!
+<!>ID<#>929
+<!>NAME<#>Leg Stretches Ex.
+Leg Stretches Ex.<#>Растяжка ног+
+Stretch those calves good. Recovers TP and relieves\#tension. If tension is removed, TP is fully restored.<#>Хорошенько растяните свои икры. Восстанавливает ОТ и убирает напряжение.\#Если убирает напряжение, полностью восстанавливает ОТ.
+gets in a perfect stretch!<#>идеально растягивается!
+<!>ID<#>937
+<!>NAME<#>Taste of Flesh
+(AAD) Use your mishapen teeth to tear them apart.\#Takes Fluid Enemies off guard. Heals 88 HP.<#>(AAD) Используйте свои кривые зубы, чтобы разорвать врага.\#Застаёт жидкостных врагов врасплох. Восстанавливает 88 ОЗ.
+<!>ID<#>939
+<!>NAME<#>Gouged Petunia
+(AWAW) Supreme fist technique. Annihilate their\#face so much they cannot see. Costs 250 HP.<#>(AWAW) Высшая кулачная техника. Аннигилируйте лицо врага,\#чтобы ему нечем было смотреть. Стоит 250 ОЗ.
+<!>ID<#>941
+<!>NAME<#>Cut (Hugo)
+cuts deep!<#>глубоко режет!
+<!>ID<#>942
+<!>NAME<#>Knuckle Cracker
+Knuckle Cracker<#>Костолом
+(AWW) A solid slug to the enemy's head. Can stun.\#Costs 70 HP and begins bleeding.<#>(AWW) Сильный рывок в сторону вражеской головы.\#Может оглушить. Стоит 70 ОЗ и накладывает кровотечение.
+delivers a wrist-shattering blow!<#>наносит сокрушительный удар!
+<!>ID<#>943
+<!>NAME<#>Alex Escape
+frees himself!<#>освобождается!
+<!>ID<#>944
+<!>NAME<#>Elbow Hit (Nofold)
+gives you an elbow!<#>ударяет локтем!
+<!>ID<#>945
+<!>NAME<#>Bear Claw (Nofold)
+claws your face!<#>царапает ваше лицо!
+<!>ID<#>946
+<!>NAME<#>Solid Punch (Nofold)
+bashes your skull!<#>пробивает ваш череп!
+<!>ID<#>947
+<!>NAME<#>Solid Punch (Arnold)
+bashes you in the face!<#>бьёт вас в лицо!
+<!>ID<#>948
+<!>NAME<#>Solid Punch (Hugo)
+sends you across the room!<#>бросает вас через всю комнату!
+<!>ID<#>949
+<!>NAME<#>Jab Combo (Carlton)
+boxes with the trash.<#>боксирует мусором!
+<!>ID<#>960
+<!>NAME<#>Wizard Poke
+A poke at your vitals.<#>Тычок в жизненно важные органы.
+<!>ID<#>967
+<!>NAME<#>Finger Beam (Prizmik)
+fires a powerful beam!<#>выстреливает мощным лучом!
+<!>ID<#>968
+<!>NAME<#>Magic Geyser
+shatters the ground!<#>сотрясает землю!
+<!>ID<#>969
+<!>NAME<#>Spanks Laugh
+laughs like a maniac!<#>маниакально смеётся!
+<!>ID<#>970
+<!>NAME<#>Rock Slam
+slams you into the dirt!<#>втаптывает вас в грязь!
+<!>ID<#>977
+<!>NAME<#>Jamie Restock
+prepares his arrows!<#>готовит стрелу!
+<!>ID<#>978
+<!>NAME<#>250
+overexerts himself.<#>перенапрягается.
+<!>ID<#>979
+<!>NAME<#>triple bottle
+needs more bottles...<#>нуждается в бутылках...
+<!>ID<#>980
+<!>NAME<#>Bite (creep)
+bites down hard!<#>больно кусает!
+<!>ID<#>981
+<!>NAME<#>Jaw Grinder (Creep)
+grinds your flesh into pulp!<#>рубит вашу плоть в фарш!
+<!>ID<#>982
+<!>NAME<#>Double Bite (Creep)
+chomps away!<#>грызётся!
+<!>ID<#>983
+<!>NAME<#>Claw Attack (Creep)
+slashes wildly!<#>дико размахивает!
+<!>ID<#>984
+<!>NAME<#>Yell (Creep)
+screams.<#>кричит.
+<!>ID<#>985
+<!>NAME<#>Triple Arrow
+looses arrow after arrow!<#>выпускает стрелу за стрелой!

@@ -1,0 +1,741 @@
+<!>ID<#>6
+<!>NAME<#>Rag Maggot2
+{Rag Maggot}Don't make me flip out!<#>{Тряпичный опарыш}Не беси меня!
+{Rag Maggot}This sucked.<#>{Тряпичный опарыш}Отстой.
+<!>ID<#>18
+<!>NAME<#>Arnold Shpitz
+{Arnold Shpitz}I'm no one in particular.<#>
+{Arnold Shpitz}...<#>
+{Arnold Shpitz}I...<#>
+{Arnold Shpitz}...really am...<#>
+{Arnold Shpitz}No one in particular.<#>
+<!>ID<#>19
+<!>NAME<#>Arnold Shpitz
+{Arnold Shpitz}I'm no one in particular.<#>
+{Arnold Shpitz}...<#>
+{Arnold Shpitz}I...<#>
+{Arnold Shpitz}...really am...<#>
+{Arnold Shpitz}No one in particular.<#>
+<!>ID<#>20
+<!>NAME<#>Arnold Shpitz (Half-a-Fold)
+{Arnold Shpitz}I'm no one in particular.<#>
+<!>ID<#>21
+<!>NAME<#>Doyle Muscare
+{Doyle Muscare}Hop into the meat mill!<#>{Дойль Мускейр}Запрыгивай в мясорубку!
+<!>ID<#>54
+<!>NAME<#>Will Killjoy
+{Will Killjoy}You don't know who you're fucking with!<#>{Уилл Безрадостный}Вы блядь не знаете, с кем связались!
+{Will Killjoy}Let me show you a trick \#I learned from the big R himself.<#>{Уилл Безрадостный}Давай покажу вам трюк, которому\#научился у самого большого Р.
+<!>ID<#>63
+<!>NAME<#>Super Roland
+{Richie Cheasedust}Roland!<#>{Ричи Чейздаст}Роланд!
+{Richie Cheasedust}I'm here, Roland!<#>{Ричи Чейздаст}Я здесь, Роланд!
+{Roland Von Buckingham}Richie...?<#>{Роланд фон Бакингем}Ричи...?
+{Roland Von Buckingham}Watch out!<#>{Роланд фон Бакингем}Берегись!
+{Richie Cheasedust}Roland...<#>{Ричи Чейздаст}Роланд...
+{Richie Cheasedust}Roland...!\.\#I'm here, Roland!<#>{Ричи Чейздаст}Роланд...!\.\#Я здесь, Роланд!
+{Roland Von Buckingham}Richie...<#>{Роланд фон Бакингем}Ричи...
+{Roland Von Buckingham}You should've never come here...<#>{Роланд фон Бакингем}Тебе не стоило сюда приходить...
+{Richie Cheasedust}Wait, is that my pickaxe?\|\#Asshole! \|Give it back!<#>{Ричи Чейздаст}Стоп, это моя кирка?\|\#Ублюдок!\| Возвращай её!
+The Dull Pickaxe was forcibly taken...<#>Тупую кирку насильно забрали...
+{Richie Cheasedust}So it was YOU who took\#my pickaxe! \|Motherfuckers!<#>{Ричи Чейздаст}Так это ВЫ забрали\#мою кирку!\| Хуесосы!
+{Richie Cheasedust}Get a load of this!<#>{Ричи Чейздаст}Получи сполна!
+{Richie Cheasedust}Again with that shit?<#>{Ричи Чейздаст}Снова это говно?
+{Richie Cheasedust}You're a motherfuckin' idiot!<#>{Ричи Чейздаст}Ты ебучий идиот!
+{Augustus Estrada}Why,\| Richie?<#>{Август Эстрада}Почему,\| Ричи?
+{Richie Cheasedust}You'll be the one\#eating lead!<#>{Ричи Чейздаст}Вы будете жрать свинец!
+{Richie Cheasedust}Fuck it! Catch me, Roland!<#>{Ричи Чейздаст}Блять! Лови меня, Роланд!
+{Richie Cheasedust}F-F-fuck it...!<#>{Ричи Чейздаст}Б-блять...!
+<!>ID<#>64
+<!>NAME<#>Super Roland (Darry)
+{Richie Cheasedust}Roland!<#>
+{Richie Cheasedust}I'm here, Roland!<#>
+{Roland Von Buckingham}Richie...?<#>
+{Roland Von Buckingham}Watch out!<#>
+{Richie Cheasedust}Roland...<#>
+{Richie Cheasedust}Roland...!\.\#I'm here, Roland!<#>
+{Roland Von Buckingham}Richie...<#>
+{Roland Von Buckingham}You should've never come here...<#>
+{Richie Cheasedust}Wait, is that my pickaxe?\|\#Asshole! \|Give it back!<#>
+The Dull Pickaxe was forcibly taken...<#>
+{Richie Cheasedust}So it was YOU who took\#my pickaxe! \|Motherfuckers!<#>
+{Augustus Estrada}Why,\| Richie?<#>
+{Richie Cheasedust}Get a load of this!<#>
+{Richie Cheasedust}Again with that shit?<#>
+{Richie Cheasedust}You're a motherfuckin' idiot!<#>
+{Richie Cheasedust}You'll be the one\#eating lead!<#>
+{Richie Cheasedust}Fuck it! Catch me, Roland!<#>
+{Richie Cheasedust}F-F-fuck it...!<#>
+<!>ID<#>65
+<!>NAME<#>Roland II (Super Dead)
+{Roland Von Buckingham}Richie...<#>
+{Roland Von Buckingham}I told you to go away!<#>{Роланд фон Бакингем}Я говорил тебе уйти!
+{Augustus Estrada}Roland...\|\#Why didn't you listen?<#>{Август Эстрада}Роланд...\|\#Почему ты не послушал?
+{Richie Cheasedust}C-catch...\.\.\. me...<#>{Ричи Чейздаст}Л-лови...\.\.\. меня...
+<!>ID<#>66
+<!>NAME<#>Roland II (Super Dead + Darry)
+{Roland Von Buckingham}Richie...<#>
+{Roland Von Buckingham}I told you to go away!<#>
+{Augustus Estrada}Roland...\|\#Why didn't you listen?<#>
+{Richie Cheasedust}C-catch...\.\.\. me...<#>
+<!>ID<#>67
+<!>NAME<#>Gunther Scourge
+{Gunther Scourge}I ain't gonna keel for you, sackhead!<#>{Гюнтер Бич}Я тебе не уступлю, болван!
+<!>ID<#>82
+<!>NAME<#>Pope Slaughter
+{Pope Slaughter}Time to give this outfit\#a new shade of red!<#>{Поуп Убойный}Время подарить этому наряду\#новый оттенок красного!
+<!>ID<#>104
+<!>NAME<#>Dwight Boyak
+{Dwight Boyak}Smooth moves!<#>{Дуайт Бояк}Плавно двигаешься!
+{Dwight Boyak}But lemme show you\#what I can do!<#>{Дуайт Бояк}Но давай покажу тебе,\#на что я способен!
+<!>ID<#>115
+<!>NAME<#>Lost Marauder
+{Serjio Oman}Have at you!<#>
+{Serjio Oman}In the name of the Elder, I shall cut you down!<#>
+{Serjio Oman}I won't be felled by the likes of you!<#>
+{Serjio Oman}Where did we go so wrong...?<#>
+<!>ID<#>119
+<!>NAME<#>Cave Squad
+{June the Goon}Boss!<#>{Юн Придурок}Босс!
+{Cecil Flairs}Oh\..\..\..<#>{Сэсил Находчивый}Ох\..\..\..
+{Ygor Melody}Non...<#>{Игор Мелодичный}Нет...
+{Scooter Screwloose}Heheheh...<#>{Скутер Беспредельщик}Хе-хе-хе...
+{Ygor Melody}Stay away!<#>{Игор Мелодичный}Не подходи!
+<!>ID<#>125
+<!>NAME<#>Cherry Village Danger
+{Jessie Mack}It's all just the same ol' meat.<#>{Джесси Отче}Это всё лишь мясо.
+<!>ID<#>131
+<!>NAME<#>Lost Marauder
+{Serjio Oman}Have at you!<#>
+{Serjio Oman}In the name of the Elder, I shall cut you down!<#>
+{Serjio Oman}I won't be felled by the likes of you!<#>
+{Serjio Oman}Where did we go so wrong...?<#>
+<!>ID<#>132
+<!>NAME<#>The Kent and Everyone
+{Tibby Dobs}It's not working! Stronger, Kent!<#>
+{Tibby Dobs}You MISSED!\| How the hell did you miss?!<#>
+{The Kent}Shut it, Tibby! We've got company!<#>
+{Bepe Stormer}It's you!<#>{Бепе Штормер}Это ты!
+{Bepe Stormer}We're gonna paint your face across \#the pavement, asshole!<#>{Бепе Штормер}Мы тебя по земле размажем,\#мудак!
+{The Kent}Let's see if the bat is stronger than the jaw!<#>
+{The Kent}Hey...\| that's my mustache trimmer!<#>
+{The Kent}You bastard!\. Give it back!<#>
+"Trim" added to Techniques.<#>
+{Bepe Stormer}Uhhh...<#>
+{The Kent}You...\| You...!<#>
+{The Kent}YOU CUT OFF MY FUCKING MUSTACHE!<#>
+{Bepe Stormer}Come on, Kent,\. it's just a mustache.\| \#It'll grow bac-\^<#>
+{Tibby Dobs}K-Kent...\|\#Let's just calm down and-\^<#>{Тибби Добс}К-кент...\|\#Давай просто успокоимся и-\^
+{The Kent}YOU'VE JUST MADE THE\#BIGGEST MISTAKE OF YOUR LIVES!<#>
+{Derb Wesley Jr.}Uh...<#>
+{Derb Wesley Jr.}Maybe I'd better go...<#>
+{Derb Wesley Jr.}Yoo hoo! So that's where ya guys went.<#>
+{The Kent}I HAVEN'T EVEN GOTTEN STARTED!<#>
+{The Kent}Oh, come on!<#>
+{Bepe Stormer}This storm's just started!<#>
+{Tibby Dobs}You can't stop the Dobs!<#>
+{The Kent}FIND ME IN HELL SO I CAN\#KICK YOUR ASS AGAIN!<#>
+{The Kent}Death isn't even a setback.<#>
+{Derb Wesley Jr.}Yoo hoo! Don't tell me I'm too late!<#>
+{Derb Wesley Jr.}All I ever wanted was to belong.<#>
+{Bepe Stormer}This is all Tibby's fault.<#>
+{Tibby Dobs}Fuck you!<#>{Тибби Добс}Пошёл ты!
+{Tibby Dobs}I was supposed to be invincible...<#>
+<!>ID<#>134
+<!>NAME<#>Alex Churchland?
+{???}I knew you had it in you.<#>{???}Я знал, что в тебе это было.
+{???}You failed.<#>{???}Ты провалился.
+{???}This is it.<#>{???}Вот и всё.
+{???}This is the end.<#>{???}Это конец.
+{???}You cannot run away.<#>{???}Тебе не убежать.
+{???}You've been running\#your entire life.<#>{???}Ты бежал всю свою жизнь.
+{???}You will not achieve anything.<#>{???}Ты ничего не добьёшься.
+{???}You cannot change anything.<#>{???}Тебе уже не измениться.
+{???}This is your future now.<#>{???}Теперь это твоё будущее.
+{???}Every failure...\|\#Every hardship endured...\|\|\#Every life taken...<#>{???}Каждая ошибка...\|\#Каждая преодолённая трудность...\|\|\#Каждая забранная жизнь...
+{???}They all lead to this.\|\#Shaped your current self.<#>{???}Ведут к этому.\|\#Они сделали из тебя это.
+{???}This is you.\|\|\#The\| REAL you.<#>{???}Это ты.\|\|\#ИСТИННЫЙ\| ты.
+{???}It has to end.<#>{???}Это должно закончиться.
+{???}Your new life begins.<#>{???}Начнётся твоя новая жизнь.
+{???}You alright, Lucky?<#>{???}Ты в порядке, счастливчик?
+{???}Is there anything wrong?<#>{???}Что-то не так?
+{???}Yeah, what's up with you?<#>{???}Да, что с тобой?
+{???}He has lost his senses!\| \#HA HA!<#>{???}Он дезориентирован!\|\#ХА-ХА!
+<!>ID<#>136
+<!>NAME<#>Friends? (Joel Solo)
+{Joel Miller}Alex...? <#>{Джоэл Миллер}Алекс...?
+{Joel Miller}What are you doing? <#>{Джоэл Миллер}Что ты творишь?
+{Joel Miller}You're creeping me out... <#>{Джоэл Миллер}Ты меня пугаешь...
+{Joel Miller}Lucky,\. STOP IT! <#>{Джоэл Миллер}Счастливчик,\. ПРЕКРАТИ!
+{Joel Miller}What do you even think\#you're doing? <#>{Джоэл Миллер}Что ты вообще творишь?
+{Joel Miller}Come on... <#>{Джоэл Миллер}Ну же...
+{Joel Miller}Lucky...? <#>{Джоэл Миллер}Счастливчик...?
+{Joel Miller}Don't you remember me? <#>{Джоэл Миллер}Ты меня не узнаёшь?
+{Joel Miller}... <#>{Джоэл Миллер}...
+{Joel Miller}Lucky, come on! <#>{Джоэл Миллер}Счастливчик, ну же!
+{Joel Miller}I know you're there! <#>{Джоэл Миллер}Я знаю, ты там!
+{Joel Miller}Please,\. stop this! <#>{Джоэл Миллер}Пожалуйста,\. прекрати это!
+{Joel Miller}Don't make me do this... <#>{Джоэл Миллер}Не заставляй меня это делать...
+{Joel Miller}I don't want to hurt you... <#>{Джоэл Миллер}Я не хочу тебе вредить...
+{Joel Miller}.\..\..\.\.\.!<#>{Джоэл Миллер}.\..\..\.\.\.!
+{Joel Miller}But it seems like\#I have no choice...<#>{Джоэл Миллер}Похоже, у меня нет\#выбора...
+{Joel Miller}Lucky... <#>{Джоэл Миллер}Счастливчик...
+{Joel Miller}All I want to ask is...<#>{Джоэл Миллер}Я лишь хочу спросить...
+{Joel Miller}Why?<#>{Джоэл Миллер}Почему?
+{Joel Miller}I'm sorry for this.<#>{Джоэл Миллер}Прости за это.
+{Joel Miller}It didn't have to end like t-\^<#>{Джоэл Миллер}Всё не должно кончаться та-\^
+{Joel Miller}A-Alex... <#>{Джоэл Миллер}А-Алекс...
+{Joel Miller}G-get your hands off m-\^<#>{Джоэл Миллер}Убери от меня свои руки-\^
+<!>ID<#>137
+<!>NAME<#>Friends? (Joel and Geen)
+{Joel Miller}Alex...? <#>
+{Joel Miller}What are you doing? <#>
+{Geen Jean}He doesn't look\#very good... <#>{Гин Джин}Он не в\#порядке...
+{Geen Jean}We need to snap\#him out of it! <#>{Гин Джин}Нам надо выбить из\#него это!
+{Joel Miller}... <#>
+{Joel Miller}Lucky,\. STOP IT! <#>
+{Geen Jean}Alex,\. what's gotten into \#you all of a sudden? <#>{Гин Джин}Алекс,\. что в тебя вдруг\#вселилось?
+{Joel Miller}Ugh... <#>{Джоэл Миллер}Уф...
+{Geen Jean}Alex, what the hell?!\. \#We are your friends!\. Quit it! <#>{Гин Джин}Алекс, что за чёрт?!\.\#Мы твои друзья!\. Прекращай!
+{Geen Jean}Alex, stop that! <#>{Гин Джин}Алекс, прекрати!
+{Joel Miller}Stay back, Lucky! <#>{Джоэл Миллер}Не подходи, счастливчик!
+{Joel Miller}Lucky, come on! <#>
+{Joel Miller}I know you're there! <#>
+{Joel Miller}Please,\. stop this! <#>
+{Geen Jean}The hell happened to him? <#>{Гин Джин}Какого чёрта с ним случилось?
+{Geen Jean}His eyes look so empty... <#>{Гин Джин}Его глаза пусты...
+{Geen Jean}Wait...\.\.\#I have an idea! <#>{Гин Джин}Подожди...\.\.\#У меня есть идея!
+{Geen Jean}Joel, stay behind me! <#>{Гин Джин}Джоэл, держись за мной!
+{Joel Miller}L-Lucky! <#>{Джоэл Миллер}С-счастливчик!
+{Joel Miller}How could you\#do that?! <#>{Джоэл Миллер}Как ты мог?!
+{Joel Miller}Last warning! <#>{Джоэл Миллер}Последнее предупреждение!
+{Joel Miller}Don't come any cl-\^<#>{Джоэл Миллер}Не подходи бли-\^
+{Joel Miller}A-Alex... <#>
+{Joel Miller}G-get your hands off m-\^<#>
+<!>ID<#>138
+<!>NAME<#>Friends? (Joel and Salt)
+{Joel Miller}Alex...? <#>
+{Joel Miller}What are you doing? <#>
+{Salt Crab}Don't worry! <#>{Солевой краб}Не волнуйся!
+{Salt Crab}All he needs is a\#good slap!\. HA HA! <#>{Солевой краб}Ему лишь нужна хорошая\#оплеуха!\. ХА-ХА!
+{Joel Miller}... <#>
+{Joel Miller}Lucky,\. STOP IT! <#>
+{Salt Crab}Seems like we gotta smack\#some sense into him! <#>{Солевой краб}Похоже, нам придётся вбить\#в него разум!
+{Joel Miller}Ugh... <#>
+{Salt Crab}I'll hold him off! <#>{Солевой краб}Я его задержу!
+{Salt Crab}My shell... <#>{Солевой краб}Мой панцирь...
+{Joel Miller}Stay back! <#>{Джоэл Миллер}Назад!
+{Joel Miller}Lucky, come on! <#>
+{Joel Miller}I know you're there! <#>
+{Joel Miller}Please,\. stop this! <#>
+{Salt Crab}It's a good thing that I always\#bring my salt cart with me for\#situations like these!\.\.\.\. HA HA HA! <#>{Солевой краб}Хорошо, что я всегда ношу\#с собой мою солевую тележку\#для таких случаев!\.\.\.\. ХА-ХА-ХА!
+{Salt Crab}Come on!\.\#Hop in! <#>{Солевой краб}Давай!\.\#Запрыгивай!
+{Joel Miller}L-Lucky! <#>
+{Joel Miller}How could you\#do that?! <#>
+{Joel Miller}Last warning! <#>
+{Joel Miller}Don't come any cl-\^<#>
+{Joel Miller}A-Alex... <#>
+{Joel Miller}G-get your hands off m-\^<#>
+<!>ID<#>142
+<!>NAME<#>Benedictus Freeman
+{Benedictus Freeman}Now we're equal.<#>{Бенедикт Фриман}Теперь мы равны.
+<!>ID<#>143
+<!>NAME<#>Frisko Benson
+{Frisko Benson}Don't you have anything\#better to do?<#>{Фриско Бенсон}Тебе больше заняться\#нечем?
+<!>ID<#>147
+<!>NAME<#>Checkmate
+{Aron Richter}Checkmate!<#>{Арон Рихтер}Шах и мат!
+{Aron Richter}Again.<#>{Арон Рихтер}Снова.
+{Aron Richter}Who pulls a knife\#on a dying man?<#>{Арон Рихтер}Кто направляет нож\#на умирающего?
+{Aron Richter}The hell you think \#you're doing, man?<#>{Арон Рихтер}Какого чёрта ты делаешь,\#мужик?
+{Aron Richter}You pulled my leg!<#>{Арон Рихтер}Ты дёрнул меня за ногу!
+{Aron Richter}What you doin' with that pistol, big-hat?\|\#Don't you dare weaponize that technology!<#>{Арон Рихтер}Что ты делаешь с этим пистолетом, шляпник?\|\#Не смей превращать эту технологию в оружие!
+{Aron Richter}I'm dead, I guess.<#>{Арон Рихтер}Похоже, мне конец.
+<!>ID<#>150
+<!>NAME<#>Mud Cave Massacre
+{Pete Harper}Stay behind me!<#>{Пит Харпер}За мной!
+{Mathew Harper}Please!<#>{Мэтью Харпер}Пожалуйста!
+{Mathew Harper}We haven't done anything!<#>{Мэтью Харпер}Мы ничего не сделали!
+{Pete Harper}Don't touch him!<#>{Пит Харпер}Не трогай его!
+{Risky Richmond}Stop that!<#>{Риски Ричмонд}Прекращай!
+{Risky Richmond}We aren't looking for trouble!<#>{Риски Ричмонд}Нам не нужны неприятности!
+{Pete Harper}It's no use, Risky.<#>{Пит Харпер}Бесполезно, Риски.
+{Boy Trent}Way to kick a man\#while he's down...<#>{Бой Трент}Пинаешь человека, который уже на земле...
+{Pete Harper}Trent!\.\#Stay back!<#>{Пит Харпер}Трент!\.\#Назад!
+{Pete Harper}Bastard!<#>{Пит Харпер}Ублюдок!
+{Pete Harper}You're gonna eat shit!<#>{Пит Харпер}Ты будешь жрать говно!
+{Pete Harper}I'm\..\..\.. \#I'm sorry guys...<#>{Пит Харпер}Мне\..\..\..\#Мне жаль, парни...
+{Pete Harper}Save yourselves...<#>{Пит Харпер}Спаситесь...
+{Boy Trent}No way...<#>{Бой Трент}Невозможно...
+{Boy Trent}I was so useless...<#>{Бой Трент}Я оказался бесполезным...
+{Mathew Harper}Pete...?<#>{Мэтью Харпер}Пит...?
+{Mathew Harper}It can't be...<#>{Мэтью Харпер}Не может быть...
+{Mathew Harper}He really is...<#>{Мэтью Харпер}Он правда...
+{Mathew Harper}...<#>{Мэтью Харпер}...
+{Risky Richmond}Oh...\|\#Oh god...<#>{Риски Ричмонд}Ох...\|\#О боже...
+{Risky Richmond}No...<#>{Риски Ричмонд}Нет...
+{Risky Richmond}Not him...<#>{Риски Ричмонд}Только не он...
+{Risky Richmond}What are we gonna\#do now without him?<#>{Риски Ричмонд}Что мы будем делать\#без него?
+{Boy Trent}Ah...\|\#Can't say I didn't\#expect this...<#>{Бой Трент}Ах...\|\#Я предполагал\#такой исход...
+{Pete Harper}Motherfucker!<#>{Пит Харпер}Хуесос!
+{Pete Harper}Now you're gonna get it!<#>{Пит Харпер}Теперь тебе конец!
+{Mathew Harper}P-\|Pete?\| \#I...<#>{Мэтью Харпер}П-\|Пит?\|\#Я...
+{Risky Richmond}That was risky.<#>{Риски Ричмонд}Я был рисковым.
+<!>ID<#>151
+<!>NAME<#>Liberation
+{Sholo Liberty}.\.\..\.\..<#>{Шоло Либерти}.\.\..\.\..
+{Sholo Liberty}\..\..\..\.\.Why?<#>{Шоло Либерти}\..\..\..\.\.Почему?
+<!>ID<#>152
+<!>NAME<#>Joy Boys 2
+{Fecal Rusher}You don't know when to quit!<#>{Фекальный бегун}Ты не знаешь, когда нужно уйти!
+{Bronson Irons}What the FUCK, man?!<#>{Бронсон Айронс}Что за ПИЗДЕЦ, мужик?!
+{Bronson Irons}We haven't done anything\#to you!<#>{Бронсон Айронс}Мы тебе даже ничего\#не сделали!
+{Fecal Rusher}Stand your ground, Bronson!<#>{Фекальный бегун}Отбивайся, Бронсон!
+{Bronson Irons}Some liquor to numb the pain...<#>{Бронсон Айронс}Немного алкоголя, чтобы притупить боль...
+{Fecal Rusher}S-stay back!<#>{Фекальный бегун}Н-не подходи!
+{Fecal Rusher}I've had a goon run.<#>{Фекальный бегун}Это был тупой забег.
+{Bronson Irons}I'll miss you man...<#>{Бронсон Айронс}Я буду скучать, мужик...
+{Bronson Irons}This one is for you!<#>{Бронсон Айронс}Это ради тебя!
+{Bronson Irons}No regrets.<#>{Бронсон Айронс}Ни о чём не жалею.
+{Fecal Rusher}No!\.\.\#Bronson!\.\.\#Not you too...<#>{Фекальный бегун}Нет!\.\.\#Бронсон!\.\.\#И ты тоже...
+{Fecal Rusher}You'll pay for that!<#>{Фекальный бегун}Ты за это заплатишь!
+<!>ID<#>153
+<!>NAME<#>Slim Hartmann
+{Slim Hartmann}Come on now!\.\.\#One at a time!<#>{Слим Хартманн}Давайте!\.\.\#По одному!
+{Slim Hartmann}Nothing personal.\.\.\#This is just business.<#>{Слим Хартманн}Ничего личного.\.\.\#Это просто бизнес.
+{Slim Hartmann}THANK GOD FOR\#THE JOY!!<#>{Слим Хартманн}СЛАВА БОГУ ЗА ДЖОЙ!!
+{Slim Hartmann}It makes me feel like\#a kid again!<#>{Слим Хартманн}Он снова возвращает\#меня в детство!
+{Slim Hartmann}You resist the joy.<#>{Слим Хартманн}Ты сопротивляешься джою.
+{Slim Hartmann}But taking even a single pill\#will be the\. BEST moment of your life.<#>{Слим Хартманн}Но всего одна таблетка подарит\#тебе\. ЛУЧШЕЕ время в твоей жизни.
+{Slim Hartmann}Allow me to make\#a demonstration, gentlemen...<#>{Слим Хартманн}Позвольте мне продемонстрировать,\#джентльмены...
+{Slim Hartmann}Can't escape outta\#this one!<#>{Слим Хартманн}Вы никуда не сбежите!
+{Slim Hartmann}Ouch.<#>{Слим Хартманн}Ау.
+{Slim Hartmann}This is\..\..\..\#rather unfortunate.<#>{Слим Хартманн}Это\..\..\..\#довольно досадно.
+{Slim Hartmann}I'll see myself out.<#>{Слим Хартманн}Наслажусь последними моментами.
+<!>ID<#>154
+<!>NAME<#>Slim Hartmann (Pissed)
+{Slim Hartmann}NO MERCY!<#>{Слим Хартманн}НИКАКОЙ ПОЩАДЫ!
+{Slim Hartmann}You are the worst.<#>{Слим Хартманн}Вы ужасны.
+{Slim Hartmann}...<#>{Слим Хартманн}...
+{Slim Hartmann}Rusher...<#>{Слим Хартманн}Бегун...
+{Slim Hartmann}Irons...<#>{Слим Хартманн}Айронс...
+{Slim Hartmann}This is for you.<#>{Слим Хартманн}Это за вас.
+<!>ID<#>155
+<!>NAME<#>Bookworm
+{Donovan Whitehouse}I feel motivated.<#>{Донован Уайтхаус}Я чувствую мотивацию.
+{Donovan Whitehouse}What was I supposed\#to do again?<#>{Донован Уайтхаус}Что я должен был\#сделать?
+{Donovan Whitehouse}Oh yeah.<#>{Донован Уайтхаус}А, да.
+{Donovan Whitehouse}Nice.\|\#115 more to go.<#>{Донован Уайтхаус}Круто.\|\#Ещё 115.
+{Donovan Whitehouse}Now where was I?<#>{Донован Уайтхаус}Итак, где я остановился?
+{Donovan Whitehouse}This got boring real fast.<#>{Донован Уайтхаус}Мне это наскучило.
+{Donovan Whitehouse}Let me find something\#else to bash our heads with.<#>{Донован Уайтхаус}Давай найдём что-нибудь ещё,\#обо что можно испытать голову.
+{Donovan Whitehouse}Hmm...<#>{Донован Уайтхаус}Хмм...
+{Donovan Whitehouse}How about this one?<#>{Донован Уайтхаус}Как насчёт этой?
+{Donovan Whitehouse}Cold War Documentary, Volume 1.<#>{Донован Уайтхаус}Документальная книга о холодной войне,\#первый том.
+{Donovan Whitehouse}Introduction:\|\#The Cold War refers to a period of geopoliti-\^<#>{Донован Уайтхаус}Введение:\|\#Холодная война относится к периоду геополити-\^
+{Donovan Whitehouse}Hey!\|\#Don't doze off!<#>{Донован Уайтхаус}Эй!\|\#Не спать!
+{Donovan Whitehouse}It was about to get interesting!<#>{Донован Уайтхаус}Мы приближаемся к самому интересному!
+{Donovan Whitehouse}So much for nourishing my brain.<#>{Донован Уайтхаус}Столько пищи для мозга.
+{Donovan Whitehouse}It's no longer functional.<#>{Донован Уайтхаус}Он больше не функционирует.
+<!>ID<#>156
+<!>NAME<#>No Coffee?
+{Francis Peteywheat}I'm so sick of shit!<#>{Фрэнсис Питиуит}Я устал от этого дерьма!
+{Francis Peteywheat}Nothing better than a\#cup of coffee before the\#killing marathon.<#>{Фрэнсис Питиуит}Нет ничего лучше чашечки\#кофе перед убийственным марафоном.
+{Francis Peteywheat}Stop with that shit!<#>{Фрэнсис Питиуит}Кончай с этим говном!
+{Francis Peteywheat}No way you just\#did that!<#>{Фрэнсис Питиуит}Немыслимо, что ты это сделал!
+{Francis Peteywheat}No one stands between\#me and my rights!<#>{Фрэнсис Питиуит}Никто не смеет стоять между\#мной и моими правами!
+{Francis Peteywheat}Okay.<#>{Фрэнсис Питиуит}Ладно.
+{Francis Peteywheat}I think that\#calmed me down. <#>{Фрэнсис Питиуит}Я думаю, ты меня успокоил.
+<!>ID<#>157
+<!>NAME<#>Hottest Snake
+{El Kobra}Morirás esta noche.<#>{Эль Кобра}Morirás esta noche.
+{El Kobra}Quémalo todo!<#>{Эль Кобра}Quémalo todo!
+{El Kobra}Have you seen a\#flaming snake?<#>{Эль Кобра}Видел ли ты огненную змею?
+{El Kobra}I was skinned!<#>{Эль Кобра}С меня сняли кожу!
+<!>ID<#>158
+<!>NAME<#>Highscore
+{Clark Cunningham}Let me show you how\#we did 'em back in Kansas, son.<#>{Кларк Каннингем}Давай я покажу тебе, как мы\#задавали людям в Канзасе, сынок.
+{Clark Cunningham}Say goodbye to\#your limbs.<#>{Кларк Каннингем}Попрощайся со своими конечностями.
+{Clark Cunningham}Alright.\|\#You asked for it.<#>{Кларк Каннингем}Ладно.\|\#Ты сам напросился.
+{Clark Cunningham}You takin' me\#for a fool?<#>{Кларк Каннингем}Ты меня за дурака считаешь?
+{Clark Cunningham}If this Infinity shit's got a\#highscore then I'll be the one to beat it!<#>{Кларк Каннингем}Если это бесконечное говно собирается\#поставить рекорд, то именно я побью его!
+{Clark Cunningham}I'll be damned.<#>{Кларк Каннингем}Чёрт меня подери.
+<!>ID<#>160
+<!>NAME<#>S. Scrawny Davy
+{Scrawny Davy}HAH!\.\. As if I would\#ever fall for that!<#>{Тощий Дэви}ХА!\.\. Никогда на это не поведусь!
+{Scrawny Davy}Okay,\. joke's over!<#>
+{Scrawny Davy}It's serious time!<#>
+{Scrawny Davy}Is this some kind of prank?<#>
+{Scrawny Davy}There's nothing over there!<#>
+{Scrawny Davy}Oh well, back to business!<#>
+{Scrawny Davy}Ohhhh, no you don't!<#>
+{Scrawny Davy}We're not doing this song and dance again!<#>
+{Scrawny Davy}We're cookin' with gas now!<#>
+{Scrawny Davy}C'mon,\. chums,\. let's get SPICY!<#>
+{Scrawny Davy}BURN, BABY, BURN!<#>
+{Scrawny Davy}Whew...<#>
+{Scrawny Davy}Is it hot in here,\. or is it just me?<#>
+{Scrawny Davy}Heh...\| heh...<#>
+<!>ID<#>161
+<!>NAME<#>S. Mikhail
+{Mikhail "Milo" Zhnebrowski}Alex.<#>{Михаил "Мило" Жнебровский}Алекс.
+{Mikhail "Milo" Zhnebrowski}I can see it in your eyes.<#>{Михаил "Мило" Жнебровский}Я вижу это в твоих глазах.
+{Mikhail "Milo" Zhnebrowski}I didn't believe your lies.\.\..\.\..\#You are a killing machine.<#>{Михаил "Мило" Жнебровский}Я не верю твоей лжи.\.\..\.\..\#Ты - машина для убийств.
+{Mikhail "Milo" Zhnebrowski}Our conversation was...<#>{Михаил "Мило" Жнебровский}Наша беседа была...
+{Mikhail "Milo" Zhnebrowski}...an experience most enlightening.<#>{Михаил "Мило" Жнебровский}...очень открывающей.
+{Mikhail "Milo" Zhnebrowski}You cannot change things now.<#>{Михаил "Мило" Жнебровский}Ты уже не можешь ничего изменить.
+{Mikhail "Milo" Zhnebrowski}Peace and hope do not exist\#in a world of violence!<#>{Михаил "Мило" Жнебровский}Надежда не существует в мире жестокости!
+{Mikhail "Milo" Zhnebrowski}Brothers.\..\..<#>{Михаил "Мило" Жнебровский}Братья.\..\..
+{Mikhail "Milo" Zhnebrowski}Augh...<#>{Михаил "Мило" Жнебровский}Ох...
+{Mikhail "Milo" Zhnebrowski}It...\| it was never meant to be...<#>{Михаил "Мило" Жнебровский}Это...\| это не должно было...
+<!>ID<#>162
+<!>NAME<#>S. Floyd Burnside
+{Floyd Burnside}Bring it on.<#>{Флойд Бёрнсайд}Нападай.
+{Floyd Burnside}The spirit of Infinity burns\#in my very soul!<#>{Флойд Бёрнсайд}Дух Бесконечности жжёт саму мою душу!
+{Floyd Burnside}You cannot prevent\#your fate.<#>{Флойд Бёрнсайд}Тебе не отвертеться от судьбы.
+{Floyd Burnside}Look into my eyes\#and face it.<#>{Флойд Бёрнсайд}Взгляни в мои глаза и прими её.
+{Floyd Burnside}S-still\..\..\.. \#going?<#>{Флойд Бёрнсайд}Е-ещё\..\..\..\#на ногах?
+{Floyd Burnside}L-look into.\..\..\#Into...<#>{Флойд Бёрнсайд}В-взгляни в.\..\..\#В...
+{Floyd Burnside}I...<#>{Флойд Бёрнсайд}Я...
+{Floyd Burnside}...<#>
+{Floyd Burnside}...deserve this.<#>{Флойд Бёрнсайд}...заслуживаю этого.
+{Floyd Burnside}I'm coming,\| Will...<#>{Флойд Бёрнсайд}Я иду,\| Уилл...
+<!>ID<#>163
+<!>NAME<#>S. Jeremy Denkins
+{Jeremy Denkins}You know how we do things now.<#>{Джереми Денкинс}Ты знаешь, как у нас теперь\#всё устроено.
+{Jeremy Denkins}Let's just get straight to the point.<#>{Джереми Денкинс}Давай сразу к делу.
+{Jeremy Denkins}Damn\.\. KIDS!<#>
+{Jeremy Denkins}They teach you early.\.\#How to take a man's life.<#>
+{Jeremy Denkins}They make you love it. Need it.<#>
+{Jeremy Denkins}We're all just tools of war in the end.<#>
+{Jeremy Denkins}Only difference is who's pullin' the strings.<#>
+{Jeremy Denkins}And boy...<#>{Джереми Денкинс}И, парень...
+{Jeremy Denkins}That someone's got us all\#under control...<#>{Джереми Денкинс}Кто-то захватил всех нас\#под контроль...
+<!>ID<#>164
+<!>NAME<#>S. Francis and Co.
+{Francis Gizmo Jr.}Let me demonstrate.<#>{Фрэнсис Гизмо мл.}Давайте продемонстрирую.
+{Francis Gizmo Jr.}All at once, now!\. Full power!<#>
+{Kroger Cleveland}You heard him! Full power!<#>
+{Wallaby Whitaker}Yeah, yeah...<#>{Уоллоби Уитекер}Да-да...
+{Wallaby Whitaker}They can't handle all of us! Full power!<#>
+{Wallaby Whitaker}I'm hurtin', I'm hurtin'!<#>
+{Francis Gizmo Jr.}Get back, dumbass!<#>
+{Francis Gizmo Jr.}Now calm down...<#>{Фрэнсис Гизмо мл.}Теперь, успокоимся...
+{Kroger Cleveland}Not looking good here...<#>
+{Francis Gizmo Jr.}Stay behind me!<#>
+{Francis Gizmo Jr.}Take a deep breath...<#>{Фрэнсис Гизмо мл.}Глубоко вдохнём...
+{Kroger Cleveland}F-Francis!<#>
+{Wallaby Whitaker}Stay with us, big guy!<#>
+{Francis Gizmo Jr.}Guess I wasn't much of a leader,\. huh?<#>
+{Francis Gizmo Jr.}I'm so sorry,\. boys.<#>{Фрэнсис Гизмо мл.}Мне так жаль,\. парни.
+{Francis Gizmo Jr.}You really were the very best...<#>{Фрэнсис Гизмо мл.}Вы правда лучшие.
+{Francis Gizmo Jr.}...and you meant the \#world to me.<#>{Фрэнсис Гизмо мл.}...и вы были для меня всем.
+{Kroger Cleveland}No, no, no!\| Francis...!<#>
+{Kroger Cleveland}Motherfucker!<#>{Крогер Кливленд}Ублюдок!
+{Kroger Cleveland}You'll fucking pay for this!<#>
+{Wallaby Whitaker}Oh, God!\. Oh, fuck!<#>
+{Wallaby Whitaker}What are we supposed to do now?!<#>
+{Wallaby Whitaker}I'm so lost!<#>
+{Wallaby Whitaker}Why?\| Why??\| \#Why did this happen!?<#>{Уоллоби Уитекер}Почему?\| Почему??\|\#Почему это произошло?!
+{Kroger Cleveland}I was supposed to be a champion.<#>
+{Kroger Cleveland}But in the end,\| I became a chumpian.<#>
+{Francis Gizmo Jr.}You're going to regret that!<#>
+{Wallaby Whitaker}Kroger,\. not you!<#>
+{Wallaby Whitaker}Guys...\| Where did you go?<#>
+{Wallaby Whitaker}It's getting cold...<#>
+{Francis Gizmo Jr.}Oh, you have fucked up now!<#>
+{Kroger Cleveland}Wait,\. Wallaby is...?\| Can't be!<#>
+{Francis Gizmo Jr.}Get your ass back in gear!<#>
+{Francis Gizmo Jr.}Earth to dumbfuck!\. Come in, dumbfuck!<#>
+<!>ID<#>167
+<!>NAME<#>S. Raymund Ripe
+{Raymund Ripe}You wait, you live.\| You fig-\^<#>{Рэймонд Райп}Ты ждёшь, ты живёшь.\| Ты сраж-\^
+{Raymund Ripe}\|.\|.\|.<#>{Рэймонд Райп}\|.\|.\|.
+{Raymund Ripe}Is that how it is?<#>{Рэймонд Райп}Вот как?
+{Raymund Ripe}...<#>{Рэймонд Райп}...
+{Raymund Ripe}Heh...<#>{Рэймонд Райп}Хе...
+{Raymund Ripe}Let's not stop the fun now, \#shall we?<#>{Рэймонд Райп}Давай не будем останавливать\#веселье сейчас, хорошо?
+{Raymund Ripe}This felt like heaven.<#>{Рэймонд Райп}Я будто был в раю.
+<!>ID<#>168
+<!>NAME<#>Borislav Ragnarok (3rd Folder)
+{Borislav Ragnarok}...\|Huh?<#>{Борислав Рагнарок}...\|А?
+{Borislav Ragnarok}...<#>
+{Borislav Ragnarok}You are a mighty foe indeed...<#>{Борислав Рагнарок}Ты могучий противник, действительно...
+{Borislav Ragnarok}But I will not capitulate!<#>{Борислав Рагнарок}Но я не сдамся!
+{Borislav Ragnarok}Need...\| much more power!<#>{Борислав Рагнарок}Нужно...\| намного больше силы!
+{Borislav Ragnarok}Guuaaahhh!<#>
+{Borislav Ragnarok}You won't take my head...<#>
+{Borislav Ragnarok}I will never surrender...\| \#...to someone like you!<#>{Борислав Рагнарок}Я никогда не сдамся...\|\#...кому-то вроде тебя!
+{Borislav Ragnarok}To even think of such a thing...\|\#it makes my heart burn with rage!<#>
+{Borislav Ragnarok}If it my destiny to die here...<#>
+{Borislav Ragnarok}...then at least...\| I can take you with me!<#>
+{Borislav Ragnarok}It can't be!<#>{Борислав Рагнарок}Невозможно!
+{Borislav Ragnarok}You are not human!<#>{Борислав Рагнарок}Ты не человек!
+{Borislav Ragnarok}My death...\| is irrelevant.<#>
+{Borislav Ragnarok}But...<#>{Борислав Рагнарок}Но...
+{Borislav Ragnarok}...can the Soviet Union really\#live forever?<#>{Борислав Рагнарок}...будет ли Советский Союз правда жить\#вечно?
+{Borislav Ragnarok}Commander...\| I am sorry.<#>
+{Borislav Ragnarok}Prashai.<#>{Борислав Рагнарок}Прощавай.
+<!>ID<#>170
+<!>NAME<#>Inf. Cormack and Muffin
+{Cormack Rex}You want my kit?\|\#Come and take it, you rascal!<#>{Кормак Рекс}Хочешь мой набор?\|\#Войди и возьми, мерзавец!
+{Cormack Rex}Savage, can't leave an old man alone.<#>{Кормак Рекс}Варвар, не можешь оставить старика в покое.
+{Cormack Rex}Muffin!<#>
+<!>ID<#>171
+<!>NAME<#>Homerun
+{Torque Homer}The taste is so dazing...<#>{Торк Гомер}Вкус такой ошеломляющий...
+{Torque Homer}You're asking for it!<#>{Торк Гомер}Ты напрашиваешься!
+{Torque Homer}It's a homerun!<#>{Торк Гомер}Хоумран!
+{Torque Homer}Now you've done it.<#>{Торк Гомер}Всё, ты вывел меня.
+{Torque Homer}Blood is fuel...\|\#and Hell is full.<#>{Торк Гомер}Кровь - это топливо...\|\#и ад её полон.
+<!>ID<#>172
+<!>NAME<#>Homerun (Escaped)
+{Torque Homer}You're asking for it!<#>
+{Torque Homer}It's a homerun!<#>
+{Torque Homer}Now you've done it.<#>
+{Torque Homer}Blood is fuel...\|\#and Hell is full.<#>
+<!>ID<#>175
+<!>NAME<#>Colossal Scorp
+{Joel Miller}...<#>
+{Joel Miller}Uhh...<#>{Джоэл Миллер}Эээ...
+{Joel Miller}Guys...\|\#The hell is that thing\#on the wall?<#>{Джоэл Миллер}Ребята...\| Что\#это за чертовщина\#на стене?
+<!>ID<#>176
+<!>NAME<#>Bloody Whirlwind
+{Barry Twister}You think I'm fucking around?<#>{Барри Твистер}Ты думаешь, я блять шучу?
+{Barry Twister}Chop! Chop!\| \#Here comes the gutter!<#>{Барри Твистер}Вот! Вот!\|\#Вот и моя сила!
+{Barry Twister}Need the good stuff...<#>{Барри Твистер}Нужен допинг...
+{Barry Twister}...<#>{Барри Твистер}...
+{Barry Twister}It's not the same anymore...<#>{Барри Твистер}Он теперь другой...
+{Barry Twister}Ugh...<#>{Барри Твистер}Уф...
+{Barry Twister}I'll...<#>{Барри Твистер}Я...
+{Barry Twister}I'll fuck you up!<#>{Барри Твистер}Я взъебу тебя!
+<!>ID<#>177
+<!>NAME<#>The Ragdo Army
+{Earnest}Do you like to...\| party?<#>{Искренний}Тебе нравится...\| веселиться?
+{Earnest}I like to party.<#>{Искренний}Мне нравится веселиться.
+<!>ID<#>178
+<!>NAME<#>The Chandelier
+{Chandler Sinclair}\..\..\..FUCK THIS!<#>{Ченлдер Синклер}\..\..\..НУ НАХУЙ!
+{Chandler Sinclair}I'm sick of carrying\#this fatass around\#for hours on end!<#>{Ченлдер Синклер}Я устал носить этого\#жиробаса часами без конца!
+{Chandler Sinclair}Y'all are gonna\#fuckin' pay!<#>{Ченлдер Синклер}Вы все блять\#заплатите!
+{Stefan Kindchild}In the desert\#I saw a creature, naked, bestial,<#>
+{Stefan Kindchild}Who, squatting upon the ground,\#Held his hear-\^<#>{Стефан Добряк}Которое, сидя на полу,\#держало своё серд-\^
+{Chandler Sinclair}SHUT\| THE\| FUCK\| UP!<#>{Ченлдер Синклер}ЗАТК\|НИСЬ\| БЛЯ\|ТЬ!
+{Chandler Sinclair}God...\|\#FUCKING DAMN IT!<#>{Ченлдер Синклер}Боже...\|\#ПИЗДЕЦ!
+<!>ID<#>179
+<!>NAME<#>Crunchdown Pt. 2
+{Rutherford Headstrong}No one can\#take me down!<#>{Рузерфорд Крепкоголовый}Никому не победить меня!
+{Rutherford Headstrong}I thought that\#you'd learn\#your lesson!<#>{Рузерфорд Крепкоголовый}Я думал, что\#ты усвоил урок!
+{Rutherford Headstrong}Again with this?\|\#How many times do I\#gotta kick your ass?<#>{Рузерфорд Крепкоголовый}Снова ты?\|\#Сколько ещё раз мне нужно\#выпороть тебя?
+{Rutherford Headstrong}Nope.\|\#Enough of this.<#>{Рузерфорд Крепкоголовый}Нет.\|\#Достаточно.
+{Rutherford Headstrong}I'll beat the shit outta\#you for real this time!<#>{Рузерфорд Крепкоголовый}Теперь я выбью из тебя всё дерьмо\#по-настоящему!
+{Rutherford Headstrong}This was just a warm-up!<#>{Рузерфорд Крепкоголовый}Это была просто разминка!
+{Rutherford Headstrong}Get ready for\#a knockout!<#>{Рузерфорд Крепкоголовый}Готовься к нокауту!
+{Rutherford Headstrong}But...<#>{Рузерфорд Крепкоголовый}Но...
+{Rutherford Headstrong}I thought I was\#the very best...<#>{Рузерфорд Крепкоголовый}Я думал, я был самым лучшим...
+{Rutherford Headstrong}Have I been living \#a lie all along? <#>{Рузерфорд Крепкоголовый}Я жил ложью всё это время?
+<!>ID<#>181
+<!>NAME<#>GIVE ME MY WATCH!
+{Georgy Hernandez}Someone's gotta teach\#you a lesson, shitheads! <#>{Джорджи Хернандез}Кому-то надо вас проучить,\#говноеды!
+{Georgy Hernandez}Ugh\..\..\..\#I need my meds...<#>{Джорджи Хернандез}Уф\..\..\..\#Мне нужны мои лекарства...
+{Georgy Hernandez}Alright, scumbags.<#>{Джорджи Хернандез}Ладно, ублюдки.
+{Georgy Hernandez}It's Hernandez time!<#>{Джорджи Хернандез}Время Хернандеза!
+{Georgy Hernandez}Ow!\|\#FINE!<#>{Джорджи Хернандез}Ау!\|\#ЛАДНО!
+{Georgy Hernandez}You fucking shitheads...<#>{Джорджи Хернандез}Вы, ебучие говноеды...
+{Georgy Hernandez}Hah!<#>{Джорджи Хернандез}Ха!
+{Georgy Hernandez}Shouldn't have\#messed with me!<#>{Джорджи Хернандез}Не надо было устраивать\#разборки со мной!
+<!>ID<#>182
+<!>NAME<#>Hugo (Test)
+{Hugo Leopardi}Enough of this.<#>
+{Hugo Leopardi}.\..\..<#>{Хьюго Леопарди}.\..\..
+{Hugo Leopardi}If this is how you want\#to do things,\| then I don't mind.<#>{Хьюго Леопарди}Если ты хочешь решить всё\#так,\| я не возражаю.
+{Hugo Leopardi}Worry not...\|\#for The Doctor has arrived.<#>{Хьюго Леопарди}Не волнуйся...\|\#ведь доктор пришёл.
+{Hugo Leopardi}Let's end this.<#>{Хьюго Леопарди}Закончим с этим.
+{Joel Miller}Hold it, Lucky!<#>{Джоэл Миллер}Погоди, счастливчик!
+{Joel Miller}You can't do this alone!<#>{Джоэл Миллер}Тебе не справиться одному!
+{Joel Miller}Let's get this freak!<#>{Джоэл Миллер}Покончим с этим фриком!
+{Alex Churchland}...<#>{Алекс Чёрчлэнд}...
+{Joel Miller}Come on, Lucky!<#>{Джоэл Миллер}Давай, счастливчик!
+{Hugo Leopardi}\|.\|.\|.<#>{Хьюго Леопарди}\|.\|.\|.
+{Hugo Leopardi}I...\|\#I can't...<#>{Хьюго Леопарди}Я...\|\#Я не могу...
+{Hugo Leopardi}J-Jason...<#>{Хьюго Леопарди}Дж-Джейсон...
+{Hugo Leopardi}...<#>{Хьюго Леопарди}...
+<!>ID<#>183
+<!>NAME<#>Rister
+{Rister Syrup}You are an idiot.<#>{Ристер Сироп}Ты идиот.
+<!>ID<#>184
+<!>NAME<#>Kirk's Bizarre Adventure
+{Kirk Fuseman}Flame...\|\#Grant me strength...<#>{Кирк Фьюзман}Пламя...\|\#Дарует мне силу...
+{Kirk Fuseman}Burn my mind.\|\#I wish to think no more.<#>{Кирк Фьюзман}Сжигает мой разум.\|\#Я больше не желаю думать.
+{Kirk Fuseman}In the end,\. it was all\#devoured by the flames of Hell.<#>{Кирк Фьюзман}В конце концов,\. всё поглотило\#адское пламя.
+{Kirk Fuseman}There's really no salvation\#from this damnation.<#>{Кирк Фьюзман}Нет спасения от этой трагедии.
+{Kirk Fuseman}It's about time I\#bite the dust.<#>{Кирк Фьюзман}Настало время глотать пыль.
+{Kirk Fuseman}The final hour strikes.<#>{Кирк Фьюзман}Пробил час конца.
+{Kirk Fuseman}Good night.<#>{Кирк Фьюзман}Спокойной ночи.
+{Kirk Fuseman}There's nothing here\#worth living for. <#>{Кирк Фьюзман}Не осталось ничего, ради чего\#стоило бы жить.
+{Kirk Fuseman}It ends here.<#>{Кирк Фьюзман}Всё кончается здесь.
+<!>ID<#>186
+<!>NAME<#>The Star Player
+{Eli Trackstar}Should've just left\#me alone!<#>{Эли Трэкстар}Надо было просто оставить меня!
+{Eli Trackstar}Now you're being\#really annoying!<#>{Эли Трэкстар}Теперь ты раздражаешь меня!
+{Eli Trackstar}Wait, am I bothering you?<#>{Эли Трэкстар}Стой, я тебе мешаю?
+{Eli Trackstar}Perhaps I was wrong...<#>{Эли Трэкстар}Похоже, я был неправ...
+{Eli Trackstar}Seems like I was the\#annoying one all along.<#>{Эли Трэкстар}Похоже, я в итоге оказался\#раздражающим.
+<!>ID<#>187
+<!>NAME<#>The Guillotine
+{Carlton Guiles}It's time to take things\#into my own hands!<#>{Карлтон Гилс}Время взять всё в свои руки!
+{Carlton Guiles}Literally.<#>{Карлтон Гилс}Буквально.
+{Carlton Guiles}Let's get it on.<#>{Карлтон Гилс}Начнём.
+{Carlton Guiles}I changed my mind.<#>{Карлтон Гилс}Я передумал.
+{Carlton Guiles}If you think I'll just lay \#down like a dog and die then \#you're DEAD WRONG! <#>{Карлтон Гилс}Если ты думаешь, что я\#возьму и умру как шавка, тогда\#ты СОВЕРШЕННО НЕПРАВ!
+{Carlton Guiles}I'm taking this\#shit off me!<#>{Карлтон Гилс}Я снимаю это говно!
+{Carlton Guiles}Much better.<#>{Карлтон Гилс}Куда лучше.
+{Carlton Guiles}I'll give you a\#real beating!<#>{Карлтон Гилс}Я задам тебе реальную\#взбучку!
+{Carlton Guiles}I was doing this unironically.<#>{Карлтон Гилс}Я делал это в шутку.
+{Carlton Guiles}Fuck you.<#>{Карлтон Гилс}Пошёл нахуй.
+<!>ID<#>188
+<!>NAME<#>It's Dinner Time!
+{Krishna Ishmael}Dinner time!<#>{Кришна Ишмаэль}Время обеда!
+{Maximus Bull}Ain't gonna miss this one!<#>{Максимус Булл}Его я не пропущу!
+{Krishna Ishmael}We can't eat it raw!<#>{Кришна Ишмаэль}Мы не сможем съесть их сырыми!
+{Krishna Ishmael}It's all sorts\#of wrong!<#>{Кришна Ишмаэль}Это совсем неправильно!
+{Maximus Bull}Kris!\|\#You fuckin' idiot!<#>{Максимус Булл}Крис!\|\#Ебучий идиот!
+{Maximus Bull}Help me out!<#>{Максимус Булл}Выручай меня!
+{Maximus Bull}We gotta take\#them down!<#>{Максимус Булл}Нам нужно положить их!
+{Krishna Ishmael}Ready whenever you are!<#>{Кришна Ишмаэль}По твоему сигналу!
+{Krishna Ishmael}Max?\|\#A little assistance?<#>{Кришна Ишмаэль}Макс?\|\#Немного помощи?
+{Krishna Ishmael}If you don't mind\#of course.<#>{Кришна Ишмаэль}Если ты не возражаешь.
+{Maximus Bull}Sure thing.<#>{Максимус Булл}Конечно.
+{Maximus Bull}Why did I agree to\#this again?<#>{Максимус Булл}Почему я снова на это\#согласился?
+{Krishna Ishmael}The taste of death isn't\#very appetizing...<#>{Кришна Ишмаэль}Вкус смерти не очень\#аппетитный...
+<!>ID<#>189
+<!>NAME<#>Highfold Clown Car
+{Geronimo Phantasmata}Now you're the\#punchline.<#>{Джеронимо Фантазмата}Теперь ты - шутка.
+{Geronimo Phantasmata}Time for you to\#chill out!<#>{Джеронимо Фантазмата}Время тебе расслабиться!
+{Geronimo Phantasmata}Tell my brother I said goodbye.<#>{Джеронимо Фантазмата}Передай моему брату прощание.
+{Tingles The Clown}I knew I should've been a lawyer.<#>
+{Onion Ploom}I don't get the joke...<#>
+{Spence Mack}Comin' home, Momma Mack...<#>
+{Spanks Star}This isn't as funny as it was in my head.<#>
+{The Unspoken One}Twenty-eight years in the slammer for this?<#>
+{Carrot Tail}Can't believe I left my balloons at home.<#>
+{Geronimo Phantasmata}If this is a joke,\| I'm not laughing.<#>
+<!>ID<#>190
+<!>NAME<#>Last Prism
+{Prizmik}I can't miss \#this call.<#>{Призмик}Я не могу пропустить этот звонок.
+{Prizmik}So just don't.<#>{Призмик}Так что не надо.
+{Prizmik}Listen, Friend.\| \#I'm very busy.<#>{Призмик}Послушай, друг.\|\#Я очень занят.
+{Prizmik}I don't want to \#fight you...<#>{Призмик}Я не хочу с тобой сражаться...
+{Prizmik}Really!<#>{Призмик}Правда!
+{Prizmik}...<#>{Призмик}...
+{Prizmik}All I wanted was some\#peace and quiet...<#>{Призмик}Я лишь хотел немного мира\#и тишины...
+{Prizmik}That's it.<#>{Призмик}Всё.
+{Prizmik}I'm sick of this.<#>{Призмик}Я устал.
+{Prizmik}Time to end this.<#>{Призмик}Время это закончить.
+{Prizmik}You little...!<#>{Призмик}Ты, маленький...!
+{Prizmik}It's not worth it.<#>{Призмик}Оно того не стоит.
+{Prizmik}In the end, infinity \#always comes on top. <#>{Призмик}В итоге, бесконечность оказывается\#на вершине.
+{Prizmik}But I have more important\#matters to attend.<#>{Призмик}Но у меня есть более важные дела.
+{Prizmik}Farewell.<#>{Призмик}Прощай.
+<!>ID<#>191
+<!>NAME<#>Industrial Genocide
+{Loyd Basilisk }Look!\|\#He's one of them!<#>{Лойд Василиск}Посмотрите!\|\#Он один из них!
+{Tok Bim }Can't be...<#>{Ток Бим}Не может быть...
+{Rusty Davidson }B-but...\|\#We already went through \#so much...<#>{Расти Дэвидсон}Н-но...\|\#Мы уже через столькое прошли...
+{Jason Pike }Everyone, stay calm!<#>{Джейсон Пайк}Все, успокойтесь!
+{Gin Hanks }I'm not gonna\#stay fuckin' calm!<#>{Джин Хэнкс}Я блядь не могу\#успокоится!
+{Gin Hanks }I'm gonna beat the\#shit outta this damn vermin!<#>{Джин Хэнкс}Я выбью всё дерьмо\#из этого паразита!
+{Laser Eye Guy }Let's do it Gin.\|\#Just like old times.<#>{Лазерноглазый парень}Сделаем это, Джин.\|\#Как в старь.
+{Jason Pike }...<#>{Джейсон Пайк}...
+{Gin Hanks }Your face is kissing\#the ground!<#>{Джин Хэнкс}Твоё лицо целует\#грязь!
+{Laser Eye Guy }Time to get back\#into gear.<#>{Лазерноглазый парень}Время встать\#наизготовку.
+{Tok Bim}All for nothing...<#>{Ток Бим}Всё зря...
+{Loyd Basilisk}This is the end of\#the road for me.<#>{Лойд Василиск}Это конец\#моего пути.
+{Rusty Davidson}I thought that this \#was my salvation...<#>{Расти Дэвидсон}Я думал, это моё спасение...
+{Shurik Caukaz}Okay...<#>{Шурик Кауказ}Ладно...
+{Shurik Caukaz}NOW Neu Crew is \#officially dead.<#>{Шурик Кауказ}ТЕПЕРЬ отряд Нью официально\#умер.
+{Gin Hanks}I... I can't anymore...\|\#S-sorry guys...<#>{Джин Хэнкс}Я... Я больше не могу...\|\#П-простите, парни...
+{Laser Eye Guy}Gin!<#>{Лазерноглазый парень}Джин!
+{Laser Eye Guy}Time for my eternal rest.<#>{Лазерноглазый парень}Время моего вечного сна.
+{Gin Hanks}Oh brother!<#>{Джин Хэнкс}О, брат!
+{Jason Pike}...<#>{Джейсон Пайк}...
+{Jason Pike}I lied.<#>{Джейсон Пайк}Я соврал.
+<!>ID<#>192
+<!>NAME<#>Tibby AND Bepe
+{Tibby Dobs}It's Tibby ti-\^<#>{Тибби Добс}Время Тиб-\^
+{Bepe Stormer}Watch out! The Storm's comin' through!<#>
+{Tibby Dobs}Oh, come on...<#>{Тибби Добс}Ох, ну же...
+{Tibby Dobs}I can be bad!<#>
+{Tibby Dobs}I'll show you just how bad I can be!<#>
+{Bepe Stormer}I'm 24-karats of pure power!<#>
+{Tibby Dobs}Ahh, no more!<#>
+{Bepe Stormer}I tap, I tap!<#>
+<!>ID<#>193
+<!>NAME<#>Hugo (3rd Fold)
+{Hugo Leopardi}Enough of this.<#>
+{Hugo Leopardi}.\..\..<#>
+{Hugo Leopardi}If this is how you want\#to do things,\| then I don't mind.<#>
+{Hugo Leopardi}You're persistent...<#>{Хьюго Леопарди}Ты настойчив...
+{Hugo Leopardi}And you killed so many\..\..\..<#>{Хьюго Леопарди}И ты стольких убил\..\..\..
+{Hugo Leopardi}It's not surprising.<#>{Хьюго Леопарди}Неудивительно.
+{Hugo Leopardi}But with those open wounds...\|\|\#How are you still standing?<#>{Хьюго Леопарди}Но с этими порезами...\|\|\#Как ты до сих пор стоишь?
+{Hugo Leopardi}You were right.\|\#None of this matters.<#>{Хьюго Леопарди}Ты прав.\|\#Это всё бессмысленно.
+{Hugo Leopardi}Worry not...\|\#for The Doctor has arrived.<#>
+{Hugo Leopardi}Let's end this.<#>
+{Hugo Leopardi}\|.\|.\|.<#>
+{Hugo Leopardi}I...\|\#I failed...<#>{Хьюго Леопарди}Я...\|\#Я провалился...
+{Hugo Leopardi}Goodbye,\| Jason.<#>{Хьюго Леопарди}Прощай,\| Джейсон.
+<!>ID<#>194
+<!>NAME<#>Hugo (2nd Fold)
+{Hugo Leopardi}Enough of this.<#>
+{Hugo Leopardi}.\..\..<#>
+{Hugo Leopardi}If this is how you want\#to do things,\| then I don't mind.<#>
+{Hugo Leopardi}Worry not...\|\#for The Doctor has arrived.<#>
+{Hugo Leopardi}Let's end this.<#>
+{Joel Miller}Hold it, Lucky!<#>
+{Joel Miller}You can't do this alone!<#>
+{Joel Miller}Let's get this freak!<#>
+{Alex Churchland}...<#>
+{Joel Miller}Come on, Lucky!<#>
+{Hugo Leopardi}\|.\|.\|.<#>
+{Hugo Leopardi}I...\|\#I can't...<#>
+{Hugo Leopardi}J-Jason...<#>
+{Hugo Leopardi}...<#>
+<!>ID<#>195
+<!>NAME<#>Hugo (1st Fold)
+{Hugo Leopardi}Enough of this.<#>
+{Hugo Leopardi}.\..\..<#>
+{Hugo Leopardi}If this is how you want\#to do things,\| then I don't mind.<#>
+{Hugo Leopardi}Let's end this.<#>
+{Joel Miller}Hold it, Lucky!<#>
+{Joel Miller}You can't do this alone!<#>
+{Joel Miller}Let's get this freak!<#>
+{Alex Churchland}...<#>
+{Joel Miller}Come on, Lucky!<#>
+{Hugo Leopardi}...<#>
+{Hugo Leopardi}\|.\|.\|.<#>
+{Hugo Leopardi}This isn't worth it.<#>{Хьюго Леопарди}Оно того не стоит.
+<!>ID<#>196
+<!>NAME<#>Hugo (Nofold)
+{Joel Miller}Hold it, Lucky!<#>
+{Joel Miller}You can't do this alone!<#>
+{Joel Miller}Let's get this freak!<#>
+{Alex Churchland}...<#>
+{Joel Miller}Come on, Lucky!<#>
+{Hugo Leopardi}Enough of this.<#>
+{Hugo Leopardi}.\..\..<#>
+{Hugo Leopardi}\|.\|.\|.<#>
+{Hugo Leopardi}...<#>
+<!>ID<#>198
+<!>NAME<#>Infinity Unfolds
+{Chao Bree}Another one into the grinder.<#>{Чао Бри}Ещё один в мясорубку.
+{Chao Bree}Get him, boys!<#>{Чао Бри}За ним, парни!
+{Chao Bree}Useless... USELESS!<#>{Чао Бри}Бесполезные... БЕСПОЛЕЗНЫЕ!
+{Chance Sassy}Took a chance with this...\|\#And it flew right back into my face!<#>{Ченс Сэсси}Испробовал свою возможность...\|\#И она аукнулась мне в лицо!
+{Rins Sagitarius}Bury me somewhere nice.<#>{Ринс Сагитариус}Похорони меня где-нибудь в хорошем\#месте.
+{Jamie Diggins}Those archery classes ain't shit.<#>{Джейми Диггинс}Занятия с луком нихера не помогли.
+{Karl Siege}Spinning a huge rock is the\#best kind of exercise.<#>{Карл Сидж}Вращать огромный валун - лучший\#вид тренировок.
+{Barny Kettle}I may be a psychopath, but\..\..\..\|\#Nevermind,\| that's it.<#>{Барни Чайник}Я, возможно, психопат, но\..\..\..\|\#Ну,\| да.
+<!>ID<#>199
+<!>NAME<#>Elephant Man
+{El Elephante Vintchenso}...<#>{Эль Элефанте Винченсо}...

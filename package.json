@@ -1,0 +1,17 @@
+{
+    "type": "module",
+    "scripts": {
+        "build": "node write.js",
+        "build:unfolds": "node write.js --unfolds",
+        "build:all": "npm run build && npm run build:unfolds",
+        "sync:unfolds": "node write.js --sync-unfolds"
+    },
+    "dependencies": {
+        "rpgmard-wasm": "https://github.com/RPG-Maker-Translation-Tools/rpgm-archive-decrypter/releases/download/v9.0.0/rpgmard-web-wasm32-unknown-unknown.tar.gz"
+    },
+    "devDependencies": {
+        "@types/node": "^26.5.1",
+        "@zip.js/zip.js": "2.14.0",
+        "psd.js": "3.9.2"
+    }
+}

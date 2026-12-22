@@ -1,11 +1,6 @@
-/.rpgmtranslate/**/
-/Graphics
+/Data
+/data*
 /output
-/img/original
 /img/translation/**/*.png
-/original
+/img/source
 /node_modules
-/package.json
-/bun.lock
-/data-sotws
-/data-unfolds

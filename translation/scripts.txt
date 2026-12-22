@@ -1,3 +1,5 @@
+<!>ID<#>3
+<!>NAME<#>Vocab
 Buy<#>Купить
 Sell<#>Продать
 Cancel<#>Отменить
@@ -41,6 +43,201 @@ Missed! %s took no damage!<#>Промах! %s не получает урона!
 %s's %s went down!<#>%s уменьшает %s!
 %s's %s returned to normal.<#>%s возвращает %s в нормальное состояние.
 There was no effect on %s!<#>%s игнорирует!
+<!>ID<#>12
+<!>NAME<#>Game_System
+%02d:%02d:%02d<#>
+<!>ID<#>31
+<!>NAME<#>Game_Troop
+Ａ<#>
+Ｂ<#>
+Ｃ<#>
+Ｄ<#>
+Ｅ<#>
+Ｆ<#>
+Ｇ<#>
+Ｈ<#>
+Ｉ<#>
+Ｊ<#>
+Ｋ<#>
+Ｌ<#>
+Ｍ<#>
+Ｎ<#>
+Ｏ<#>
+Ｐ<#>
+Ｑ<#>
+Ｒ<#>
+Ｓ<#>
+Ｔ<#>
+Ｕ<#>
+Ｖ<#>
+Ｗ<#>
+Ｘ<#>
+Ｙ<#>
+Ｚ<#>
+<!>ID<#>48
+<!>NAME<#>Sprite_Timer
+%02d:%02d<#>
+<!>ID<#>54
+<!>NAME<#>Window_Base
+\e<#>
+C<#>
+I<#>
+<!>ID<#>64
+<!>NAME<#>Window_ItemList
+:%2d<#>
+<!>ID<#>78
+<!>NAME<#>Window_ShopStatus
+%+d<#>
+<!>ID<#>79
+<!>NAME<#>Window_NameEdit
+あ<#>
+A<#>
+<!>ID<#>80
+<!>NAME<#>Window_NameInput
+A<#>
+C<#>
+d<#>
+F<#>
+I<#>
+L<#>
+P<#>
+R<#>
+T<#>
+X<#>
+Y<#>
+Z<#>
+А<#>
+Б<#>
+В<#>
+Г<#>
+Д<#>
+а<#>
+б<#>
+в<#>
+г<#>
+д<#>
+Е<#>
+Ё<#>
+Ж<#>
+З<#>
+И<#>
+е<#>
+ё<#>
+ж<#>
+з<#>
+и<#>
+Й<#>
+К<#>
+Л<#>
+М<#>
+Н<#>
+й<#>
+к<#>
+л<#>
+м<#>
+н<#>
+О<#>
+П<#>
+Р<#>
+С<#>
+Т<#>
+о<#>
+п<#>
+р<#>
+с<#>
+т<#>
+У<#>
+Ф<#>
+Х<#>
+Ц<#>
+Ч<#>
+у<#>
+ф<#>
+х<#>
+ц<#>
+ч<#>
+Ш<#>
+Щ<#>
+Ъ<#>
+Ы<#>
+Ь<#>
+ш<#>
+щ<#>
+ъ<#>
+ы<#>
+ь<#>
+Э<#>
+Ю<#>
+Я<#>
+э<#>
+ю<#>
+я<#>
+ОК<#>
+あ<#>
+Ａ<#>
+Ｂ<#>
+Ｃ<#>
+Ｄ<#>
+Ｅ<#>
+Ｆ<#>
+Ｇ<#>
+Ｈ<#>
+Ｉ<#>
+Ｊ<#>
+Ｋ<#>
+Ｌ<#>
+Ｍ<#>
+Ｎ<#>
+Ｏ<#>
+Ｐ<#>
+Ｑ<#>
+Ｒ<#>
+Ｓ<#>
+Ｔ<#>
+Ｕ<#>
+Ｖ<#>
+Ｗ<#>
+Ｘ<#>
+Ｙ<#>
+Ｚ<#>
+<!>ID<#>82
+<!>NAME<#>Window_NumberInput
+%0*d<#>
+<!>ID<#>87
+<!>NAME<#>Window_BattleLog
+ мокрое!<#>
+ мокрая!<#>
+ мокрые!<#>
+ отравлено!<#>
+ было вспорото!<#>
+ покрыто грязью!<#>
+ отравлена!<#>
+ была вспорота!<#>
+ покрыта грязью!<#>
+ отравлены!<#>
+ были отравлены!<#>
+ покрыты грязью!<#>
+<!>ID<#>98
+<!>NAME<#>Window_DebugRight
+%04d:<#>
+<!>ID<#>126
+<!>NAME<#>Lisa Core Movement
+none<#>
+<!>ID<#>129
+<!>NAME<#>Yanfly Core Engine
+YEA-CoreEngine<#>
+VCR OSD Mono<#>
+Impact<#>
+Arial<#>
+Courier<#>
+<!>ID<#>130
+<!>NAME<#>Yami Engine
+L<#>
+P<#>
+I<#>
+<!>ID<#>131
+<!>NAME<#>Yanfly
+YEA-BattleEngine<#>
 All Foes<#>Все враги
 One Random Foe<#>Один случайный враг
 %d Random Foes<#>%d случайных врагов
@@ -57,14 +254,52 @@ CRITICAL!<#>КРИТ!
 MISS<#>ПРОМАХ
 EVADE!<#>УКЛОНЕНИЕ!
 FAILED<#>НЕУДАЧА
+%s<#>
 WEAKPOINT<#>СЛАБОЕ МЕСТО
 RESIST<#>СОПРОТИВЛЕНИЕ
 IMMUNE<#>ИММУНИТЕТ
 ABSORB<#>ПОГЛОЩЕНИЕ
+Impact<#>
+Verdana<#>
+Arial<#>
+Courier<#>
 BUFF<#>БОНУС
 DEBUFF<#>СТАТУС
+YEA-CoreEngine<#>
+YEA-BattleSystem-FTB<#>
+YEA-BattleCommandList<#>
+YEA-CommandParty<#>
+<!>ID<#>132
+<!>NAME<#>Command List
+YEA-BattleCommandList<#>
 Execute<#>Исполнить
+YEA-BattleSystem-FTB<#>
+YEA-CommandAutobattle<#>
+YEA-PartySystem<#>
+YEA-CommandParty<#>
+YEA-BattleEngine<#>
+<!>ID<#>133
+<!>NAME<#>Combo skills
 Input Attacks<#>Ввод атак
+L<#>
+R<#>
+X<#>
+Y<#>
+Z<#>
+<!>ID<#>136
+<!>NAME<#>ATS: Message Options
+text<#>
+%s<#>
+A<#>
+X<#>
+L<#>
+P<#>
+F<#>
+T<#>
+\e<#>
+<!>ID<#>140
+<!>NAME<#>Yanfly Engine Ace - Party System
+YEA-PartySystem<#>
 Change<#>Изменить
 Remove<#>Убрать
 Revert<#>Вернуть
@@ -73,6 +308,10 @@ Finish<#>Завершить
 -Remove-<#>- Удалить -
 - No Data -<#>- Нет данных -
 Equipment<#>Снаряжение
+YEA-CoreEngine<#>
+<!>ID<#>143
+<!>NAME<#>Battle Results
+text<#>
 New Skills<#>Новые навыки
 Your gang<#>Ваша группа
 %s won the battle.<#>%s выигрывает битву.
@@ -93,7 +332,11 @@ MAX LEVEL<#>МАКС. УРОВЕНЬ
 "To the victor goes the spoils."<#>"Добыча достаётся победителю."
 "The enemies dropped something!"<#>"Враги что-то обронили!"
 "Hey, what\'s this?"<#>"О, что это?"
+YEA-CoreEngine<#>
+YEA-CommandAutobattle<#>
  NOW<#>->
+<!>ID<#>144
+<!>NAME<#>Options Menu
 Options/Quit<#>Настройки/Выход
 OFF<#>ВЫКЛ
 ON<#>ВКЛ
@@ -127,6 +370,28 @@ Return to Title Screen<#>Выйти в главное меню
 Go back to the title screen.<#>Вернуться в главное меню.
 Quit Game<#>Выйти из игры
 Quit the game.<#>Выйти из игры.
+%d%%<#>
+<!>ID<#>145
+<!>NAME<#>title trans
+VCR OSD Mono<#>
+Impact<#>
+Verdana<#>
+Arial<#>
+Courier<#>
+<!>ID<#>148
+<!>NAME<#>Add States
+YEA-BattleEngine<#>
+<!>ID<#>150
+<!>NAME<#>HP BARS
+YEA-EnemyHPBars<#>
+YEA-BattleEngine<#>
+<!>ID<#>151
+<!>NAME<#>UPDATE
+YEA-BattleEngine<#>
+YEA-EnemyHPBars<#>
+YEA-CoreEngine<#>
+<!>ID<#>152
+<!>NAME<#>Galv Shop
 Welcome! Take a look around!<#>Добро пожаловать! Взгляните на товар!
 Thank you for your purchase!<#>Благодарю за покупку!
 I'll make good use of this.<#>Я найду этому применение.
@@ -143,5 +408,36 @@ In Inventory<#>В инвентаре
 How many?<#>Сколько?
 In Stock<#>в наличии
 Sold Out<#>Распродано
+%+d<#>
 Inflicts<#>Накладывает
 Resists<#>Сопротивление
+ Damage<#>
+ Restore<#>
+ Drain<#>
+ Increase<#>
+Learn<#>
+Applies<#>
+Removes<#>
+YEA-EquipDynamicStats<#>
+<!>ID<#>157
+<!>NAME<#>Extra Save Data by LIAM
+Liam-ExSaveData<#>
+<!>ID<#>158
+<!>NAME<#>Battler Sprite Transitions LIAM
+Liam-BattlerSpriteTransitions<#>
+BATTLER TRANSITION FADEOUT STARTED!!!!<#>
+battlerSpriteFadeoutSE<#>
+battlerSpriteFadeoutTime<#>
+battlerSpriteFadewaitTime<#>
+battlerSpriteFadeinTime<#>
+BATTLER TRANSITION FADEWAIT STARTED!!!!<#>
+battlerSpriteFadewaitSE<#>
+BATTLER TRANSITION FADEIN STARTED!!!!<#>
+battlerSpriteFadeinSE<#>
+BATTLER TRANSITION FADEIN ENDED!!!!<#>
+@doFadeForNextBattleSpriteChange currently active????????????? <#>
+<!>ID<#>159
+<!>NAME<#>State Skill Usability Refresh LIAM
+Liam-StateSkillUsabilityRefresh<#>
+new<#>
+none<#>

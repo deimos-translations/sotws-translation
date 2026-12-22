@@ -1,0 +1,914 @@
+<!>ID<#>2
+<!>NAME<#>Alex's Room
+<!>ORDER<#>3
+<!>Пролог, детство Алекса
+<!>ID<#>6
+<!>NAME<#>Scorched Cliffs
+<!>ORDER<#>19
+This game is difficult and requires a lot of exploration.<#>Эта игра сложна и требует глубокого исследования.
+Would you like to receive some aid?<#>Вы желаете упростить игру?
+A friendly crow has decided to join you!<#>Дружелюбный ворон решил присоединиться к вам!
+Would you like to be able to adjust\#your walking speed in-game?<#>Вы хотите настраивать\#скорость ходьбы?
+Got a Speed Changer!<#>Получен изменитель скорости!
+Added to key items.<#>Добавлено в ключевые предметы.
+\et[16]What's with\#the lukewarm\#reception?<#>
+<!>ID<#>7
+<!>NAME<#>Joel's Shed
+<!>ORDER<#>25
+\et[003]Oh.\. Wait.\.\#One last thing.<#>О.\. Погоди.\.\#Кое-что ещё.
+\et[003]I found this\#book on the way.<#>Я нашёл эту\#книгу на дороге.
+\et[003]Is it yours, Lucky?<#>Она твоя, счастливчик?
+\et[000]Yeah...<#>Да...
+\et[000]Thanks.<#>Спасибо.
+Got your Traveler's Logbook!<#>Вы вернули журнал путешественника!
+\et[003]You're welcome.<#>Не благодари.
+<!>ID<#>9
+<!>NAME<#>Crashed truck area
+<!>ORDER<#>8
+He's dead.<#>Он мёртв.
+<!>ID<#>10
+<!>NAME<#>Trash Pit
+<!>ORDER<#>9
+\et[003]You know what? \.\#Maybe I was a bit\#too harsh.<#>Знаешь, что?\.\#Возможно, я был\#слишком грубым.
+\et[003]One extra man\#couldn't hurt.<#>Ещё один человек\#не повредит.
+\et[003]And frankly,\.\#I really don't\#wanna deal with\#those rag maggots.<#>И, честно говоря,\.\#я не хочу разбираться\#с тряпичными опарышами.
+\et[004]Changed your mind?<#>Передумал?
+\et[003]Yeah.\..\..<#>Ага.\..\..
+\et[003]But he's\. NOT\. \#getting on that boat.\.\#Period.<#>Но он\. НЕ\.\#попадёт на лодку.\.\#Точка.
+\et[003]I don't like\#you already.<#>Ты мне уже не\#нравишься.
+\et[003]Let's just get going\#before I change my mind.<#>Пойдём, пока я не\#передумал.
+<!>ID<#>12
+<!>NAME<#>Broken Bridge
+<!>ORDER<#>21
+Twenty mags and some Mystery Jerky!<#>Двадцать журналов и немного неизвестного мяса!
+<!>ID<#>16
+<!>NAME<#>Georgy's Palace
+<!>ORDER<#>32
+\et[02]Alright.\.\.\#Fine.\. He can tag \#along,\. I guess.<#>Ладно.\.\.\#Хорошо.\. Думаю,\.\#ему можно присоединиться.
+\et[02]But he's\. NOT\#getting on the boat\.\#and that's final.<#>Но он\. НЕ попадёт\#на мою лодку,\. на\#этом всё.
+\et[02]Don't let your \#new friend \#keep us \#too long...<#>Не дайте\#вашему новому\#другу нас надолго\#задержать...
+\et[02]Or I WILL\#leave your\#asses in\#the dirt.<#>Или я ОСТАВЛЮ\#ваши жопы в\#этой грязи.
+\et[07]He's just\#off his me-\^<#>Он просто не\#принял табл-\^
+\et[02]Fuck you.<#>Пошёл нахуй.
+\et[02]Let's just get\#going before I\#change my mind.<#>Пойдём, пока\#я не передумал.
+\et[02]Let's get to \#my boat already...<#>Давай уже идти\#к моей лодке...
+<!>ID<#>17
+<!>NAME<#>The Long Wet
+<!>ORDER<#>63
+You look like the kind of idiot\#to speak to corpses.<#>Ты выглядишь как идиот,\#который говорит с трупами.
+The mountain stands tall.<#>Гора возвышается.
+<!>ID<#>18
+<!>NAME<#>Moist Arena
+<!>ORDER<#>65
+\et[003]I was wrong...\.\#This entire time...<#>Я был неправ...\.\#Всё это время...
+\et[004]About the stuff\#you said...<#>Насчёт того,\#что ты сказал...
+\et[004]Things won't be the same\#back here...<#>Здесь ситуация уже не\#будет прежней...
+\et[03]Richie...\|\#Where have\#you gone.\..\..\.?<#>Ричи...\|\#тебе не стоило\#приходить\#сюда.
+\et[000]This is enough.\. \#Stop it. <#>Достаточно.\.\#Остановись.
+\et[000]No one needs this. <#>Никому из нас\#это не нужно.
+\et[03]You don't understand\.... <#>Ты даже не понимаешь\....
+\et[03]Ever since I came here... <#>С того момента, как\#я попал сюда...
+\et[03]Ever since things became \#the way they are... <#>С того момента, всё\#стало таким, какое\#есть сейчас...
+\et[03]I had made a promise. <#>Я сделал обещание.
+\et[03]A promise to Garbage Island... <#>Обещание мусорному\#острову...
+\et[03]A promise to everyone for \#a better life. <#>Обещание лучшей\#жизни народу.
+\et[000]This is no place to achieve \#that dream of yours. <#>Это не то место, где\#ты достигнешь своей\#мечты.
+\et[000]People don't belong \#among garbage. <#>Людям не место среди\#мусора.
+\et[000]This place reeks of \#shattered dreams... <#>Это место разит разбитыми\#мечтами...
+\et[000]...and of people who have \#given up all hope completely. <#>...и здесь лишь люди, которые\#полностью потеряли надежду.
+\et[000]People who delude themselves into believing \#that this pile of debris is their place. <#>Люди, которые обманывают себя\#тем, что их дом - эта куча грязи.
+\et[000]The place where they belong... <#>Дом, в котором они живут...
+\et[03]This place holds dear memories \#for everyone here. <#>Это место полно дорогих\#воспоминаний для всех здесь.
+\et[03]It's impossible to leave \#them behind. <#>Их невозможно оставить\#позади.
+\et[03]Changing someone's \#way of life isn't easy... <#>Изменить жизнь\#нелегко...
+\et[03]Especially for a garbage man. <#>Особенно мусорщику.
+\et[000]Memories aren't trash. <#>Память - не мусор.
+\et[000]This place is certainly \#not what it used to be. <#>Это место определённо\#не то, каким оно было.
+\et[000]There's nothing left here. <#>Здесь больше ничего\#не осталось.
+\et[000]Things will keep getting worse...\.\.\. \#Until eventually,\. everything crumbles down... <#>Всё будет становиться хуже...\.\.\.\#Пока,\. в конце концов,\. не затонет...
+\et[000]Leaving nothing behind. <#>Не оставив за собой ничего.
+\et[03]You still don't get it... <#>Ты всё ещё не понимаешь...
+\et[03]There is no better place than \#what we have here. <#>Нет места лучше, чем\#это.
+\et[03]Any other place will just \#be worse. <#>Любое другое будет\#лишь хуже.
+\et[03]I'm doing this for \#your own good. <#>Я делаю это для твоего\#же блага.
+\et[000]Keeping people here \#doesn't help anyone... <#>Попытка кого-то удержать\#им не поможет...
+\et[000]How can you be so sure that \#things won't get any better? <#>Как ты можешь быть уверен,\#что всё не станет хуже?
+\et[000]Everyone here is just living \#in their own little bubble. <#>Люди здесь живут в своих\#собственных пузырях.
+\et[000]Doing nothing about your situation \#will lead you nowhere. <#>Бездействие никуда вас не\#приведёт.
+\et[000]It's important to take the first \#step and achieve something greater. <#>Важно сделать первый шаг\#и достичь чего-то.
+\et[000]After all,\. what do you \#have to lose? <#>В конце-то концов,\. чего\#вам терять?
+\et[03]Things here don't have to change. <#>Ничему здесь не надо меняться.
+\et[03]They are just as they were meant to be. <#>Здесь всё так, как и должно быть.
+\et[03]There is no future for us. \.\. \#We are destined to live and die \#amidst rubbish and waste. <#>Здесь нет будущего.\.\.\#Наша судьба - жить и умирать\#среди мусора и помоев.
+\et[03]Things here\. CANNOT get better. <#>Ситуации здесь...\. НЕ СТАТЬ лучше.
+\et[03]We just have to make out the \#most of what's left. <#>Мы просто извлекаем максимум\#из того, что осталось.
+\et[000]How would you know? <#>А откуда ты знаешь?
+\et[000]Holding people here against \#their will is destructive. <#>Удерживание людей против\#их воли - пагубно.
+\et[000]There are so many who \#want to leave... <#>Здесь столько людей, кто\#хочет уйти...
+\et[000]So many sick of the life \#on this cursed island. <#>Столько уставших от жизни\#на этом проклятом острове.
+\et[000]The decision is up to you. <#>Это решение за тобой.
+\et[015]Roland... <#>Роланд...
+\et[015]Listen man, I'm seriously getting \#a little sick of your shit at this point... <#>Слушай, мужик, я уже немного\#устаю от твоей чуши...
+\et[015]So step aside and let us pass,\. \#unless you want to be knocked \#on your ass a second time. <#>Так что отступи и дай пройти,\.\#только если ты не хочешь\#повторной взбучки.
+\et[015]I\. DON'T\. have all day. <#>Я\. тут НЕ\. на целый день.
+\et[015]Understood? <#>Понял?
+\et[14]Georgy, plea-\^<#>Джорджи, пожалуйста-\^
+\et[03]No,\. I understand.\. <#>Нет,\. я понимаю.\.
+\et[03]I know what has to be done... <#>Я знаю, что вам нужно идти...
+\et[03]You are free to go. <#>Вы свободны.
+\et[004]They scared Bob.<#>Они напугали Боба.
+\et[004]Crazy shit.<#>Безумное дерьмо.
+\et[083]I can't believe it...<#>Я не верю...
+\et[083]The things you said...<#>То, что ты сказал...
+\et[083]T-\.Thank you...<#>С-\.спасибо...
+<!>ID<#>26
+<!>NAME<#>The Degenerate Little Garden
+<!>ORDER<#>106
+\et[066]Here,\. have this.<#>Вот,\. возьми.
+\et[066]For your troubles.<#>За труды.
+You got a Crowned Tooth!<#>Вы получили коронку зуба!
+<!>ID<#>27
+<!>NAME<#>Dry Dock
+<!>ORDER<#>114
+The Propaganda Poster was discarded.<#>Агитационный плакат был выброшен.
+<!>ID<#>28
+<!>NAME<#>House Dust
+<!>ORDER<#>107
+\et[013]My trowel.<#>Моя лопатка.
+It doesn't belong to you.<#>Она тебе не принадлежит.
+We're sorry...<#>Прости...
+\et[000]It doesn't belong to you.<#>Она тебе не принадлежит.
+\et[013]The fuck do you mean\#it doesn't belong to me?<#>Какого хуя ты имеешь в виду,\#"не принадлежит"?
+\et[013]I got it myself,\#bitch.<#>Я нашёл её сам,\#сука.
+\et[000]With our help.<#>С нашей помощью.
+\et[013]Whatever.<#>Какая разница.
+\et[013]If you want it so badly,\#then I guess I'll have to\#take it off you!<#>Если ты так её хочешь,\#похоже мне придётся\#забрать её!
+\et[013]Fine, fuck you!<#>Ладно, иди нахуй!
+\et[013]A man helps you\#get off that trashpit...<#>Человек помогает тебе\#выбраться из мусора...
+\et[013]And this is how\#you repay him?<#>И так вы ему\#отплачиваете?
+\et[013]I hope you rot\#in the heat,\#dickheads.<#>Я надеюсь вы\#сгниёте на жаре,\#хуесосы.
+\et[007]Wow.<#>Вау.
+\et[007]What a douche.<#>Какой мудак.
+\et[013]You never stood\#a chance against the\#Hernandez.<#>У тебя не было\#и шанса против\#Хернандеза.
+\et[013]Now give it up.<#>Отдавай её.
+\et[011]Tough luck.<#>Плохая удача.
+\et[013]Yeah, yeah...<#>Да, да...
+<!>ID<#>31
+<!>NAME<#>Day of The World
+<!>ORDER<#>115
+Skip the Endless Wastes walk?\. \#(Damage will be taken in the process.)<#>Пропустить ходьбу по бесконечным пустошам?\.\#В процессе будет получен урон.
+Yeah, it's too hot today.<#>Да, жарко сегодня.
+I'm fine.<#>Я в порядке.
+You walked through the desert for hours.<#>Вы бродили по пустыне часами.
+Found 3 magazines and State Manual II on the way!<#>Вы нашли 3 журнала и руководство по состояниям II по пути!
+The heatstroke was a bit too much for you.<#>Вы не выдержали такой жары.
+A "member" of your party has passed away.<#>"Член" вашей группы погиб.
+Your loss.<#>Твоя потеря.
+You got a tissue!<#>Вы получили платок!
+<!>ID<#>36
+<!>NAME<#>House Crimson
+<!>ORDER<#>153
+\et[0126]You're hilarious.<#>Ты уморительный.
+\et[025]...Is that...?<#>...Это...?
+\et[025]It is! You have\#my golden tooth!<#>Это он! У тебя мой\#золотой зуб!
+\et[025]I thought I traded\#it away for this TV...<#>Я думал, что навсегда обменял\#его на этот телевизор.
+\et[025]To have gotten it\#back, you must've paid\#a motherload of mags!<#>Чтобы вернуть его,\#ты, наверное, заплатил\#сраный вагон журналов!
+\et[025]Well, it's yours now.<#>Ну, теперь он твой.
+\et[025]I don't need it, anyway.\.\#Still got plenty of\#other teeth left.<#>Он мне всё равно не нужен.\.\#У меня и других зубов много\#осталось.
+\et[025]Take good care\#of it, man...<#>Береги его, \#мужик...
+Return the tooth?<#>Вернуть зуб?
+\et[000]If it's yours, then\#you can have it back.<#>Если он твой, можешь\#забрать его.
+\et[025]Wha...?!\. Really?<#>Что...?!\. Серьёзно?
+\et[000]Yes.\. I don't really\#have a use for it otherwise.<#>Да.\. Я вряд ли смогу найти\#ему какое-то применение.
+\et[025]You're an angel.<#>Ты - ангел.
+You gave away the Gold Tooth.<#>Вы отдали золотой зуб.
+\et[025]Now I have my\#TV AND my tooth.<#>Теперь у меня есть и свой\#телевизор, *и* свой зуб.
+\et[025]Life is good.<#>Жизнь прекрасна.
+\et[025]Thanks a ton, sir.<#>Безумно благодарю, сэр.
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Stats increased!<#>Характеристики повышены!
+\et[025]Here,\. have this.<#>Вот,\. возьми.
+\et[025]For your troubles.<#>За труды.
+You got a Crowned Tooth!<#>Вы получили коронку зуба!
+<!>ID<#>40
+<!>NAME<#>Red Road
+<!>ORDER<#>175
+\et[000]Looks useful...<#>Выглядит полезно...
+You search his corpse.<#>Вы обыскиваете труп.
+Got a Football Helmet!<#>Получен футбольный шлем!
+\et[000]Perhaps you're gonna\#blow it yourself with\#that eyepatch.<#>Ты сам его раскроешь\#своей повязкой.
+\et[0183]Hmm...\|\#Perhaps you're right...<#>Хмм...\|\#Возможно ты прав.
+\et[0183]You know what?\|\#You can take it.<#>Знаешь что?\|\#Можешь забрать её.
+He gave you his eyepatch!<#>Он дал вам свою повязку!
+\et[0183]Now, if you will.<#>Теперь, если ты позволишь.
+\et[000]Yeah...\.\#Right.<#>Да...\.\#Конечно.
+He is obviously dead.<#>Он, очевидно, мёртв.
+<!>ID<#>46
+<!>NAME<#>Blood flat
+<!>ORDER<#>211
+Blocked.<#>Заблокировано.
+<!>ID<#>47
+<!>NAME<#>Maroon Cliff
+<!>ORDER<#>224
+\et[053]This guy was\#truly something else.<#>Этот парень - что-то\#совершенно другое.
+\et[053]This guy was\.\#REALLY\. something else.<#>Этот парень -\. что-то\#СОВЕРШЕННО\. другое.
+\et[016]Alex?<#>Алекс?
+\et[016]What are you doing?!<#>Что ты делаешь!?
+\et[016]Are you crazy?<#>Ты с ума сошёл?
+\et[053]Lucky...<#>Счастливчик...
+\et[053]I don't think that\#this is a good idea...<#>Я не думаю, что это\#хорошая идея...
+\et[016]I'll try to \#hold 'em off as \#long as I-\^<#>Я задержу их на столько,\#на сколько смо-\^
+Fight back?<#>Сражаться?
+Yes<#>Да
+No<#>Нет
+\et[016]I'll try to \#hold 'em off-\^<#>Я задержу их\#на столько-\^
+\et[000]What other choice\#do we have?<#>Что ещё нам\#остаётся?
+\et[053]I suppose\#you're right...<#>Наверное, ты\#прав...
+\et[053]Let's do this.<#>Давай это сделаем.
+\et[016]I've got a feeling that\#we're gonna regret this...<#>У меня чувство, будто\#мы пожалеем...
+<!>ID<#>66
+<!>NAME<#>Sports Hall Parking
+<!>ORDER<#>323
+\et[010]You know the drill.<#>Ты знаешь суть.
+<!>ID<#>71
+<!>NAME<#>Splatter Gorge
+<!>ORDER<#>332
+You took quite the beating.<#>Вас хорошо помотали.
+Defense down.<#>Защита снижена.
+Agility down.<#>Ловкость снижена.
+<!>ID<#>83
+<!>NAME<#>Waste Carusele
+<!>ORDER<#>31
+\et[049]Key or gummy\#for that dollar,\#take your pick.<#>Ключ или желейка\#за этот доллар,\#выбирай.
+\et[020]Damn.<#>Чёрт.
+\et[020]You taught him good.<#>Ты его неплохо\#проучил.
+<!>ID<#>85
+<!>NAME<#>Black Shed
+<!>ORDER<#>354
+\et[003]Leave my home 'fore\#I cut you up!<#>Вали из моего дома,\#пока я тебя не выпотрошил!
+<!>ID<#>87
+<!>NAME<#>Industrial Underground
+<!>ORDER<#>376
+Stand up?<#>Встать?
+Yes<#>Да
+No<#>Нет
+\et[000]Joel!<#>Джоэл!
+\et[091]Wide and awake.<#>В полном сознании.
+\et[102]Ugh\..\..\..<#>Уф\..\..\..
+\et[000]Everyone run!<#>Все, бегите!
+\et[102]This isn't over.<#>Это ещё не конец.
+\et[091]This guy was abnormal.<#>Этот парень был\#ненормальным.
+\et[052]Hugo...<#>Хьюго...
+\et[091]An acquaintance of yours?<#>Твой знакомый?
+\et[052]Y-\|Yeah.\..\..\#You could say that...<#>Д-\|Да.\..\..\#Можно и так\#сказать.
+\et[000]Let's talk about this\#on the way.<#>Поговорим об этом\#на ходу.
+\et[000]It's not safe here.<#>Здесь небезопасно.
+\et[000]We better get going.<#>Нам лучше уходить.
+\et[052]Alright...<#>Ладно...
+\et[102]You will not\#harm m-\^<#>Вы мне не\#навре-\^
+Joel has lost the Custom Bullet.<#>Джоэл потерял\#особую пулю.
+The Bolt Action Pistol can no longer be reloaded.<#>Пистолет со скользящим затвором больше\#нельзя перезарядить.
+You are bleeding.<#>У вас кровотечение.
+DEF decreased.<#>Защита понижена.
+AGI decreased.<#>Ловкость понижена.
+\et[052]Doesn't look very good.\#He needs to rest-<#>Он выглядит плохо.\#Ему нужно отдохнуть-
+\et[000]I'm fine.<#>Я в порядке.
+\et[091]Come on, Lucky.<#>Ну же, счастливчик.
+\et[000]Joel...\|\#Your bullet...<#>Джоэл...\|\#Твоя пуля...
+\et[091]Worthless piece of lead.<#>Бесполезный кусок свинца.
+\et[091]Bullets are replaceable.\|\#You are not.<#>Пули можно заменить.\|\#Тебя - нет.
+\et[000]I'm flattered.<#>Я смущён.
+\et[091]I'll always have your back.<#>Я всегда буду\#за тебя.
+\et[091]Now, let's go.<#>Теперь, пойдём.
+\et[091]Last chance to back off\#before I pull the trigger!<#>Последний шанс отступить,\#пока я не спустил крючок!
+\et[102]It's not you who I am after.<#>Я здесь не за вами.
+\et[102]This time you will not\#elude me, Jason.<#>В этот раз ты не уйдёшь\#от меня, Джейсон.
+\et[102]And you friends here\#will pay for it.<#>Ты, и твои друзья за\#это заплатят.
+He has been cured.<#>Он был вылечен.
+He is done for...<#>Он готов...
+Contains surgical equipment.<#>Медицинские инструменты.
+All of the instruments are worn out.\|\#Nothing of use.<#>Все они изношены.\|\#Ничем не воспользоваться.
+<!>ID<#>98
+<!>NAME<#>Television Room
+<!>ORDER<#>341
+\et[008]Gets lonely around\#here...<#>Здесь бывает\#одиноко...
+\et[008]I want some human contact. \#That's all...<#>Я хочу лишь немного\#человеческого контакта.\#Это всё...
+ Now I remember what it's called!<#>Теперь я вспомнил, как они называются!
+<!>ID<#>111
+<!>NAME<#>Pipe halls enterance
+<!>ORDER<#>377
+It's not safe.<#>Небезопасно.
+No point.<#>Бессмысленно.
+<!>ID<#>116
+<!>NAME<#>Silent Pinewood on Sweitzer Lake
+<!>ORDER<#>393
+Nothing left.<#>Ничего не осталось.
+You cannot go back.<#>Вам не вернуться.
+The door inside appears to be sealed shut.<#>Дверь внутрь крепко запечатана.
+\et[000]Everyone alright...?<#>Все в порядке...?
+\et[032]I think so...<#>Думаю...
+\et[000]Pike?<#>Пайк?
+\et[000]Where is he going?<#>Куда он?
+\et[032]No idea.<#>Не знаю.
+\et[032]Better catch up.<#>Лучше поспевать.
+\et[000]We aren't looking\#for trouble.<#>Мы не ищем\#неприятностей.
+<!>ID<#>130
+<!>NAME<#>Neu Crew Pass
+<!>ORDER<#>396
+Everything is better left behind.<#>Лучше оставить всё позади.
+Fossilized.<#>Разложился.
+<!>ID<#>132
+<!>NAME<#>Caves to Melting Town
+<!>ORDER<#>356
+\et[040].\..\..Guys?<#>.\..\..Ребята?
+\et[013]Oh god...<#>О боже...
+\et[013]It's one of those\#jersey guys...<#>Это один из тех\#маечников...
+\et[041]What are we gonna\#do now, Pete?<#>Что нам теперь\#делать, Пит?
+\et[015]Stand your ground!<#>Отстаивай свою землю!
+Delicious.<#>Вкуснятина.
+<!>ID<#>133
+<!>NAME<#>Melting Village
+<!>ORDER<#>357
+\et[060]...killing everyone. \#Don't do that.<#>...и убиваешь всех.\#Не нужно.
+\et[060]...killing.<#>...и убиваешь.
+<!>ID<#>136
+<!>NAME<#>Ruined Church
+<!>ORDER<#>360
+Diet Cocola Cola and a Rusty Wrench!<#>Диетическая Кокола-кола и ржавый ключ!
+<!>ID<#>139
+<!>NAME<#>Cafeteria
+<!>ORDER<#>209
+\et[03]You deserve it.<#>Вы этого заслуживаете.
+\et[03]You're too kind.<#>Ты слишком добр.
+<!>ID<#>140
+<!>NAME<#>The Bad Part of Garbage island
+<!>ORDER<#>35
+\et[022]I'll be waiting\#for you over there.<#>Я буду ждать тебя\#здесь.
+\et[024]About fuckin' time.<#>Вовремя, блядь.
+\et[024]Can we stop\#messing around and\#head to the boat now?<#>Мы можем перестать\#дурачиться и направиться\#к лодке?
+<!>ID<#>143
+<!>NAME<#>Roland's Shack
+<!>ORDER<#>36
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Your stats increased!<#>Характеристики повышены!
+<!>ID<#>150
+<!>NAME<#>Kindchild's Alley
+<!>ORDER<#>218
+Pick up the TV?<#>Подобрать телевизор?
+Got an Infini-TV!<#>Получен бесконечновизор!
+<!>ID<#>152
+<!>NAME<#>Gambling Hall Great Room
+<!>ORDER<#>220
+Skip Dinner Scene?<#>Пропустить сцену с ужином?
+Yes<#>Да
+No<#>Нет
+<!>ID<#>155
+<!>NAME<#>Gambling Hall Kitchen
+<!>ORDER<#>221
+You search the kitchen counter.<#>Вы обыскиваете кухонную стойку.
+You found something!<#>Вы что-то нашли!
+Baking Mittens!<#>Варежки для выпечки!
+<!>ID<#>156
+<!>NAME<#>Chop Shop
+<!>ORDER<#>174
+\et[02]Ugh... <#>Ух...
+\et[02]It's always one \#thing after another... <#>Одно за\#другим...
+\et[03]Aren't we the best?<#>Разве мы не лучшие?
+\et[03]Apparently fuckin' not.<#>Похоже, блядь, нет.
+\et[03]Nerd.<#>Ботан.
+\et[02]Highschool's back for ya!<#>Щас получишь, как в школе!
+\et[02]It... <#>Это...
+\et[02]It can't be...<#>Это невозможно...
+\et[03]How the hell did we lose?<#>Как мы нахрен проиграли?
+\et[03]Feeling's mutual.<#>Тот же вопрос.
+\et[03]I can't believe this.<#>Я не верю.
+\et[03]We need to change our ways...<#>Нам надо пересмотреть\#наше мировоззрение...
+\et[03]You got what was comin' to ya!<#>Ты получил то, на что напрашивался!
+\et[03]The storm took y'all out!<#>Шторм вынес вас всех!
+<!>ID<#>176
+<!>NAME<#>Strokers' Paradise
+<!>ORDER<#>17
+\et[059]Anotha one bites da dust.<#>Ещё один глотает пыль.
+\et[039]Well, hello again.<#>Ну, снова привет.
+\et[039]Think you could\#help a fella out?<#>Не выручишь\#товарища?
+\et[000]Help you how\#exactly?<#>Как именно?
+\et[039]Well...<#>Ну...
+\et[039]I've been trying to do\#the deed for hours now.<#>Я пытался сделать\#дело уже несколько часов.
+\et[039]Soooo...<#>Тааак что...
+\et[039]Here's what I'm\#trying to say.<#>Вот, что я\#хочу сказать.
+\et[039]What a shame.<#>Какой позор.
+\et[000]This isn't right.<#>Это неправильно.
+\et[000]You don't have\#to do this.<#>Тебе не нужно\#этого делать.
+\et[039]I didn't ask for\#your advice.<#>Я не спрашивал\#твоего совета.
+\et[039]I asked for\#a favor.<#>Я просил\#оказать услугу.
+\et[000]Surely there's still\#something worth\#living for.<#>Определённо\#есть что-то, ради\#чего стоит жить.
+\et[039]You don't\#know me.<#>Ты меня не\#знаешь.
+\et[039]I've already lost\#everything.<#>Я уже всё\#потерял.
+\et[039]Come back when you\#think you've got the guts\#to get the job done.<#>Возвращайся,\#когда кишка будет\#не тонка помочь.
+\et[039]You're back...<#>Ты вернулся...
+\et[039]Shame indeed.<#>Воистину позор.
+He's dead.<#>Он мёртв.
+\et[040]You're really messed up.\|\#For real.<#>Ты серьёзно болен.\|\#Правда.
+\et[011]A shame really.<#>Действительно позор.
+\et[011]At least he went \#down like a man.<#>По крайней мере, он\#умер как мужчина.
+<!>ID<#>187
+<!>NAME<#>Joy Boys' Hideout
+<!>ORDER<#>45
+He's dead.<#>Он мёртв.
+\et[003]If you came for\#T.P., then you're gonna\#have to go through me!<#>Если ты пришёл за\#Т. П., то только\#через мой труп!
+Take one?<#>Взять одну?
+Yes<#>Да
+No<#>Нет
+Got a Joy Pill!<#>Получена таблетка Джоя!
+Enough.<#>Достаточно.
+<!>ID<#>208
+<!>NAME<#>Ruined Hut
+<!>ORDER<#>129
+A healthy herb!<#>Целебная трава!
+<!>ID<#>212
+<!>NAME<#>Research Outpost
+<!>ORDER<#>141
+This cave looks very dangerous.<#>Эта пещера выглядит очень опасно.
+Do you wish to proceed?<#>Вы хотите продолжить?*
+Yes<#>Да
+No<#>Нет
+No.<#>Нет.
+<!>ID<#>219
+<!>NAME<#>Camp Intro
+<!>ORDER<#>131
+\et[015]Chasing Joy?<#>Жаждешь Джоя?
+\et[000]Uhhh\..\..\.. I really don-\^<#>Эээ\..\..\.. Я не совсем-\^
+\et[015]Of course you are.<#>Конечно, жаждешь.
+\et[015]Don't lie to me.<#>Не лги мне.
+\et[015]I know what you did.<#>Я знаю, что ты сделал.
+\et[000]Huh?<#>А?
+\et[015]Scum.<#>Ублюдок.
+\et[015]You're gonna pay for \#what you did to my boys...<#>Ты заплатишь за то,\#что сделал с моими ребятами...
+\et[015]With YOUR BLOOD!<#>СВОЕЙ КРОВЬЮ!
+<!>ID<#>220
+<!>NAME<#>Hidden Camp
+<!>ORDER<#>132
+\et[006]Chasing Joy?<#>Жаждешь Джоя?
+\et[000]You already said that...<#>Ты уже спрашивал...
+\et[006]Hah!<#>Ха!
+\et[006]I'm just checking...<#>Просто убеждаюсь...
+\et[000]Checking what?<#>В чём?
+\et[000]Who are you even?<#>Ты вообще кто?
+\et[006]\.Who?\.\.\. Me?\.\.\.\.\.\#Nobody of interest.<#>\.Кто?\.\.\. Я?\.\.\.\.\.\#Да никто особенный.
+\et[000]Your face is everywhere...<#>Твоё лицо везде...
+\et[006]Oh?\. Is it really?<#>А?\. Правда?
+\et[000]Y-yeah...<#>Д-да...
+\et[006]Well,\. that doesn't really \#matter right now...<#>Ну,\. это сейчас\#неважно...
+\et[006]Say\..\..\..<#>Скажи\..\..\..
+\et[006]You want another sample\#of what the Joy has to offer?<#>Ты хочешь увидеть, что тебе\#может дать Джой, во второй раз?
+\et[006]You want a sample\#of what the Joy has to offer?<#>Ты хочешь увидеть, что\#тебе может дать Джой?
+\et[000]Uhh\..\..\..<#>Эээ\..\..\..
+\et[000]No?<#>Нет?
+\et[000]I'm not \#interested.<#>Мне не\#интересно.
+\et[006]Oh...<#>Ох...
+\et[006]Is that so?<#>Вот как?
+\et[006]Let's see if you're being truthful.<#>Посмотрим, честен ли ты.
+\et[006]Liar.<#>Лжец.
+\et[006]That's \#really hard to \#believe.<#>В это тяжело\#поверить.
+\et[006]But it's alright.<#>Но всё в порядке.
+\et[006]I hope that my new sample\#will be able to convince you.<#>Надеюсь, что мой\#новый образец тебя\#убедит.
+His weapon...<#>Его оружие...
+Got a Warfare Scimitar!<#>Вы получили боевой скимитар!
+<!>ID<#>231
+<!>NAME<#>Dorimere's Burrow
+<!>ORDER<#>194
+You exchanged the Vagabond's Globe \#for a Rainbow Painter's Gear!<#>Вы обменяли глобус бродяги на\#разноцветные инструменты художника!
+<!>ID<#>237
+<!>NAME<#>Salt Burrow C
+<!>ORDER<#>199
+\et[006]I give you\.\#this gemstone...<#>Я дам тебе\.\#этот самоцвет...
+\et[006]Clear your mind...\.\#Clear your soul...<#>Очисти свой\#разум...\. свою душу...
+\et[006]Its knowledge is\#boundless...\.\#You just have to find it.<#>Его знания\#безграничны...\.\#Тебе лишь нужно их найти.
+Received a Salt Diamond!<#>Получен солевой алмаз!
+<!>ID<#>238
+<!>NAME<#>Secret Cave
+<!>ORDER<#>198
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Stats increased!<#>Характеристики повышены!
+<!>ID<#>241
+<!>NAME<#>Devil's Lookout
+<!>ORDER<#>228
+\et[0015]¡La carne\#de la vida!<#>
+\et[000]Wow...<#>Вау...
+\et[000]My hatred for snakes somehow \#grew even stronger.<#>Моя ненависть к змеям как-то\#умудрилась вырасти.
+Nothing but ashes.<#>Ничего, кроме пепла.
+<!>ID<#>253
+<!>NAME<#>The Core
+<!>ORDER<#>237
+\et[026]Grandpa...<#>Дедушка...
+\et[026]It seems like you\#make the list.<#>Похоже, ты в моём\#списке.
+\et[026]Well...<#>Ну...
+\et[026]Perhaps I've made\#a mistake.<#>Похоже, я совершил\#ошибку.
+\et[026]Run along.<#>Беги.
+\et[026]You really wanna \#do this again?<#>Ты правда хочешь\#повторишь?
+\et[026]Once again.<#>И вновь.
+He stumbled upon a realization.<#>Он вдруг осознал.
+\et[033]Or perhaps...<#>Или, возможно...
+\et[033]Your time has come.<#>Твоё время пришло.
+\et[033]I don't think so.<#>Я так не думаю.
+\et[033]You die here.<#>Ты умрёшь здесь.
+\et[000]This could come\#in handy...<#>Он может\#пригодиться...
+You search his corpse.<#>Вы обыскиваете его труп.
+Got an All-Star Baseball Helmet!<#>Получен шлем звезды бейсбола!
+<!>ID<#>254
+<!>NAME<#>Sports Field
+<!>ORDER<#>244
+\et[009]Hah!\. \#I'm the champion!<#>Ха!\.\#Я чемпион!
+\et[009]Remember that.<#>Запомни.
+\et[009]Please.<#>Пожалуйста.
+\et[009]For real.<#>Серьёзно.
+You are the champ now.<#>Ты теперь чемпион.
+Got a pair of Boxing Gloves!<#>Получена пара боксёрских перчаток!
+\et[011]Lucky?\.\#What's that?<#>Счастливчик?\.\#Что это?
+\et[011]You know how\#to box?<#>Ты знаешь, как\#боксировать?
+\et[000]No...<#>Нет...
+\et[000]But I think we\#could benefit.<#>Но я думаю, нам\#понадобится.
+\et[011]Alright.<#>Ладно.
+\et[011]You got a point.<#>Действительно, может\#и пригодится.
+<!>ID<#>270
+<!>NAME<#>Bureaucrat Boulevard
+<!>ORDER<#>259
+\et[000].\..\..\.No?<#>.\..\..\.Нет?
+\et[005]Oh.<#>Ох.
+\et[005]They are everywhere.<#>Они везде.
+<!>ID<#>272
+<!>NAME<#>Bureau Break Room
+<!>ORDER<#>261
+\et[000]You killed him over \#some coffee?<#>Ты убил его из-за\#кофе?
+\et[002]Yeah.\|\#You got a problem \#with that?<#>Да.\|\#Что-то не\#нравится?
+\et[000]Well, I-\^<#>Ну, мне-\^
+\et[002]Motherfuckers...\|\#Always trying to teach \#me a lesson!<#>Ублюдки...\|\#Всегда пытаетесь\#поучать!
+\et[002]"Francis, it's not nice to kill \#people over petty things!"<#>"Фрэнсис, это не хорошо убивать\#людей из-за пустяков!"
+\et[002]I've heard it all.<#>Я уже наслушался.
+\et[002]How about I teach\#YOU a lesson?<#>Как насчёт того,\#чтобы я ТЕБЯ поучил?
+\et[002]A lesson on how to keep \#your mouth shut! <#>Научил заткнуть свой\#рот!
+It was too much for him.<#>Его захлестнуло.
+Hope he learned his lesson.<#>Остаётся надеяться, что он усвоил урок.
+<!>ID<#>274
+<!>NAME<#>Bureau Second Floor
+<!>ORDER<#>263
+\et[005]You don't know\#when to back off,\#do you?<#>Ты не знаешь, когда\#нужно отойти, да?
+\et[005]Seriously gettin'\#on my nerves!<#>Ты серьёзно действуешь\#мне на нервы!
+He's been clobbered.<#>Его избили.
+<!>ID<#>276
+<!>NAME<#>Bureau Board Room
+<!>ORDER<#>265
+\et[006].\|.\|.\|Except for a cup of fresh \#water,\| of course. <#>.\|.\|.\|Кроме стакана холодной воды,\|\#конечно.
+\et[006]Mind fetching me some from \#the cooler over there? <#>Не возражаешь подать\#мне немного воды из\#того кулера?
+\et[000]Uh...\|\#Sure thing.<#>Э...\|\#Конечно.
+\et[000]Here.<#>Вот
+Lost a cup of water.<#>Потерян стакан воды.
+\et[006]Thank you,\| uhh... <#>Спасибо тебе,\| ээ...
+\et[000]Alex. <#>Алекс.
+\et[006]Alex, alright. <#>Алекс, хорошо.
+\et[006]To be frank,\| this book \#is a bit of a bore. <#>Честно говоря,\| эта книга\#немного скучная.
+\et[006]Let me find some \#more...\| "literature". <#>Сейчас поищу другой...\|\#"литературы".
+\et[006]Aha! <#>Ага!
+\et[006]Almost forgot where I put it. <#>Чуть не забыл, куда я\#его положил.
+\et[006]Let's see... <#>Посмотрим.
+\et[006]Hmm... <#>Хмм...
+\et[006]Oh my god... <#>О боже...
+\et[006]Uhh... <#>Эээ...
+\et[006]Jesus Christ... <#>Господь Иисус...
+\et[006]The hell is this nonsense? <#>Что это за чушь?
+\et[006]Hear this. <#>Послушай.
+\et[006]"Traveler's Logbook Vol. 1" <#>"Журнал путешественника, том 1"
+\et[006]"Activate Spoiler-Free Achievements?" <#>"Активировать достижения без спойлеров?"
+\et[006]I honestly have no idea what it says. <#>Понятия не имею, что это значит.
+\et[006]It really doesn't make sense. <#>Полная бессмыслица.
+\et[006]Perhaps the next page will\#give us some insight... <#>Возможно, следующая страница\#всё прояснит...
+\et[006]"Achievement Number 57" <#>"Достижение номер 57"
+\et[006]"Bludgeon an old man\#until he's unconscious." <#>"Избей старика до\#потери сознания."
+\et[006]Well, this is awkward. <#>Какой стыд.
+\et[006]But I\| HAVE\| to do it. <#>Но мне\| ПРИДЁТСЯ\| это сделать.
+\et[006]This is a trusted source, after all. <#>Эта книга всё-таки надёжный источник.
+\et[000]Really? <#>Правда?
+\et[006]Yeah. <#>Да.
+\et[006]I love changing my opinions and beliefs \#about the surrounding environment based \#on the influence of external sources. <#>Мне нравится строить своё мнение\#об окружающем мире основываясь\#на информации из внешних источников.
+\et[000]Oh.\| \#Yeah. <#>А.\|\#Конечно.
+\et[000]Makes sense to me. <#>Очень умно.
+\et[000]Stop it.<#>Прекращай.
+\et[000]We don't have to do this.<#>Нам не надо этого делать.
+\et[006]I'm sorry.<#>Прости.
+\et[000]Don't be sorry,\|\#be better.<#>Не извиняйся,\|\#а исправляйся.
+\et[006]I can't help it.<#>Ничего не могу поделать.
+\et[006]My primal instincts to inflict\#harm upon others came over me.<#>Мои первобытные инстинкты\#драки пересилили другие.
+\et[000]Why?<#>Почему?
+\et[006]What do you mean?<#>Что ты имеешь в виду?
+\et[000]Why did you not kill us?<#>Почему ты не убил нас?
+\et[006]It said "bludgeon",\| not "kill".<#>Там было написано "избить",\|\#не "убить".
+\et[000]It ran out.<#>Вода кончилась.
+\et[006]Oh.<#>Ох.
+\et[006]What a shame.<#>Какой позор.
+He's dead.<#>Он мёртв.
+\et[006]At least the water calmed me down.<#>По крайней мере, вода успокоила\#меня.
+\et[006]Gotta credit you for that.<#>Благодарю тебя за неё.
+\et[000]No problem...\|\#I guess.<#>Не благодари...\|\#наверное.
+<!>ID<#>291
+<!>NAME<#>Ski Lift Cliff
+<!>ORDER<#>281
+\et[005]It's just\#some\..\..\..\#old man?<#>Это просто\..\..\..\#старик?
+\et[003]Don't underestimate him.<#>Не недооценивайте его.
+\et[003]Keep your guard up.<#>Будьте начеку.
+\et[003]Let's see what\#you've learnt.<#>Посмотрим, что вы\#усвоили.
+\et[004]...You heard\#the boss...<#>...Ты слышал\#босса...
+\et[004]Let's get 'em.<#>Положить их.
+\et[005]Yeah...\.\#Let's do this.<#>Да...\.\#Давай.
+<!>ID<#>297
+<!>NAME<#>Olathe Youth Playground
+<!>ORDER<#>287
+\et[000]You torched\#that kid...<#>Ты сжёг этого\#ребёнка...
+\et[000]Where did the\#other one go?<#>Куда другой\#исчез?
+\et[028]Hah...<#>Ха...
+\et[028]No idea!<#>Без понятия!
+<!>ID<#>300
+<!>NAME<#>Karmic Plane
+<!>ORDER<#>289
+\et[003]Oh...\|\#Oh no.<#>О...\|\#О нет.
+\et[004]Well, that just happened.<#>Ну, вот это и\#произошло.
+\et[000]Everyone here seems\#to be a little...<#>Все здесь немного...
+\et[000]Off.<#>Вне себя.
+Your adrenaline is pumping.<#>Ваш адреналин зашкаливает.
+AGI increased!<#>Ловкость повышена!
+Got 365 EXP!<#>Получено 365 опыта!
+\et[000]Wow.<#>Вау.
+\et[000]That was bizzare.<#>Это было дико.
+\et[034]Ow!<#>Ау!
+\et[000]Salt!<#>Солевой!
+\et[000]Are you good?<#>Ты в порядке?
+\et[034]Ah! I'm fine.\|\#I've been through worse.<#>А! Я в порядке.\|\#Бывало и похуже.
+\et[034]Don't worry about me! \|\#HA HA!<#>Не беспокойтесь!\|\#ХА-ХА!
+\et[000]If you say so...<#>Если ты так говоришь...
+He's gone.<#>Он мёртв.
+Reduced to nothing.<#>Изничтожен.
+<!>ID<#>301
+<!>NAME<#>Hotel Ascent
+<!>ORDER<#>300
+\et[010]We will find something\#to eat eventually...<#>Мы рано или поздно\#найдём...
+\et[011]Okay, NOW I'm\#really hungry...<#>Ладно, вот ТЕПЕРЬ\#я очень голоден...
+\et[011]MAX!!<#>МАКС!!
+\et[010]What the fuck do\#you want now?<#>Чего ты блять\#теперь хочешь?
+\et[011]It's time to feast!<#>Время пировать!
+<!>ID<#>302
+<!>NAME<#>Sweet Breeze Hotel
+<!>ORDER<#>301
+\et[008]No, it's going to\#take a lot more\#than that to kill me.<#>Нет, куда больше усилий\#нужно, чтобы убить меня.
+\et[008]Let's see how long you'll last.<#>Посмотрим, сколько ты продержишься.
+<!>ID<#>317
+<!>NAME<#>Hunter's Ridge
+<!>ORDER<#>315
+\et[009]...INTRUDERS!<#>...ВТОРЖЕНЦЫ!
+<!>ID<#>321
+<!>NAME<#>Hunter's Home
+<!>ORDER<#>316
+Squirrel jerky and a Stylish Coat!<#>Мясо белки и стильное пальто!
+<!>ID<#>330
+<!>NAME<#>Maggot Den
+<!>ORDER<#>69
+<!>Битва с королевой опарышей под мусорным островом
+<!>ID<#>331
+<!>NAME<#>Sweet Breeze Yoga
+<!>ORDER<#>290
+\et[0]Why?<#>Почему?
+\et[0]You seriously wanna\#do it?<#>Ты правда этого\#хочешь?
+<!>ID<#>332
+<!>NAME<#>Tea Room
+<!>ORDER<#>291
+\et[000]Warm tea...<#>Горячий чай...
+\et[000]It's...\|\#alright.<#>Это...\|\#приятно.
+\et[000]It really does.\. My joints\#have already\#worn out.<#>Звучит хорошо.\.\#Мои суставы уже\#старые.
+\et[000]Yeah...\|\#That's for sure.<#>Да...\|\#Это точно.
+\et[000]But honestly...\|\#I'm not even\#sure anymore.<#>Но, честно...\|\#Я уже не\#уверен.
+\et[000]I'll have to think about it.<#>Мне надо об этом\#подумать.
+\et[000]It's Alex.<#>Зови меня Алекс.
+\et[000]I guess.<#>Наверное.
+\et[000]I certainly hope so.<#>Я надеюсь на это.
+\et[000]Ah, who am I \#kidding?<#>Ох, кого я\#обманываю?
+\et[000]You are absolutely right.<#>Ты совершенно прав.
+\et[000]The jersey\#is a corrupting\#force.<#>Майка - инструмент\#развращения.
+\et[000]They are unstoppable.<#>Неостановимый.
+\et[000]After you put it on,\#there's no going back.<#>Когда ты её оденешь,\#пути назад не будет.
+\et[000]All hope is lost.<#>Вся надежда потеряна.
+\et[000]Obviously \#it can't.<#>Очевидно,\#не может.
+\et[000]I've seen\#what happens\#to those\#with hope.<#>Я видел, что\#происходит с\#теми, у кого\#есть надежда.
+\et[000]They\#are evil.<#>Они злы.
+\et[000]Maybe there's\#nothing left worth\#fighting for.<#>Возможно, не осталось\#ничего, за что стоит\#сражаться.
+SP fully restored!<#>ОН были полностью восстановлены!
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Stats increased!<#>Характеристики повышены!
+SP slightly restored.<#>ОН были слегка восстановлены.
+\et[000]You are\#absolutely\#right.<#>Ты совершенно\#прав.
+SP partially restored.<#>ОН были частично восстановлены.
+<!>ID<#>334
+<!>NAME<#>Scorp Cave
+<!>ORDER<#>149
+Two fancy perfumes and two cigarettes!<#>Два флакона изысканных духов и две сигареты!
+\et[000]Alright.\|\#Time to leave.<#>Ладно.\|\#Время уходить.
+<!>ID<#>337
+<!>NAME<#>Third Fold to Infinity
+<!>ORDER<#>180
+Your entire body burns.<#>Всё ваше тело жжёт.
+Attack increased.\| Defense decreased.<#>Атака повышена.\| Защита понижена.
+You feel nothing.<#>Вы ничего не чувствуете.
+Defense increased.\| Attack decreased.<#>Защита повышена.\| Атака понижена.
+<!>ID<#>356
+<!>NAME<#>Facility Door
+<!>ORDER<#>365
+Empty slot. It smells of blood.<#>Пустая выемка. От неё разит кровью.
+You need a tool to hold one\#of them in place.<#>Вам нужен инструмент, чтобы зафиксировать\#один из них.
+Used the rusty wrench.<#>Вы воспользовались ржавым ключом.
+The scummy valve is now in place.<#>Мерзкий вентиль теперь на своём месте.
+Empty slot. It smells rancid.<#>Пустая выемка. Пахнет гнилью.
+The bloody valve is now in place.<#>Кровавый вентиль теперь на своём месте.
+<!>ID<#>366
+<!>NAME<#>Power Way
+<!>ORDER<#>375
+\et[006]Komandir...\|\#Eto vi?<#>Командир...\|\#це ви?
+\et[006]Ty tot, kto razbudil menya?<#>Ти Той, хто мене розбудив?
+\et[000]Meaningless blabbering.<#>Бессмысленная чушь.
+\et[006]Oh...\|\#An american.<#>А...\|\#Американец.
+\et[006]To think...\|\#you would be\#able to breach\#this stronghold...<#>Только подумать...\|\#вы наконец\#вторглись в эту\#крепость...
+\et[006]I dreamed\#so peacefully...\|\#of a So-\^<#>Я мирно мечтал...\|\#о совет-\^
+\et[006]H-huh?<#>А-а?
+\et[000]Done.<#>Готов.
+<!>ID<#>368
+<!>NAME<#>Pipe halls (Chase)
+<!>ORDER<#>398
+No use turning back now.<#>Уже бессмысленно возвращаться.
+It's not safe.<#>Небезопасно.
+No point.<#>Бессмысленно.
+<!>ID<#>370
+<!>NAME<#>Silent Pinewood (Chase)
+<!>ORDER<#>399
+Nothing left.<#>Ничего не осталось.
+You cannot go back.<#>Вам не вернуться.
+The door inside appears to be sealed shut.<#>Дверь внутрь крепко запечатана.
+We need to find a safer place.<#>Нам нужно найти безопасное место.
+\et[000]Everyone alright...?<#>Все в порядке...?
+\et[033]I think so...<#>Думаю...
+\et[000]Pike?<#>Пайк?
+\et[000]Where is he going?<#>Куда он?
+\et[033]No idea.<#>Не знаю.
+\et[033]Better catch up.<#>Лучше поспевать.
+You have lost the Pink Pill.<#>Вы потеряли розовую таблетку.
+\et[160]Here.<#>Вот.
+\et[006]That it?<#>И всё?
+\et[160]Take it or leave it.\#A deal is a deal.<#>Берите или уходите.\#Сделка есть сделка.
+\et[006]Hmph.<#>Хмпф.
+\et[004]The hell \#you're going?<#>Куда вы чёрт\#возьми идёте?
+\et[004]This ain't your \#community transport.<#>Это вам не общественный\#транспорт.
+\et[000]We aren't looking\#for trouble.<#>Мы не ищем\#неприятностей.
+\et[004]You're still not\#getting on that bus.<#>Вы всё равно не сядете\#в этот автобус.
+\et[000]But we were chased\#down by a gr-\^<#>Но за нами гонится\#груп-\^
+\et[000]Please.\|\#We need to get\#out of here.<#>Пожалуйста.\|\#Нам нужно выбраться\#отсюда.
+\et[004]Are you deaf?<#>Ты глухой?
+\et[004]No means no.<#>Нет значит нет.
+\et[005]We've got\#enough enemies.<#>У нас достаточно\#врагов.
+\et[005]Get on,\#we're going.<#>Залезайте,\#мы едем.
+\et[005]Didn't you\#hear me?<#>Вы меня\#не расслышали?
+\et[000]Thanks...<#>Спасибо.
+\et[005]Hey, Ray!<#>Эй, Рэй!
+\et[006]Ye?<#>А?
+\et[005]Can a boy get\#some of that\#sweet...<#>Можно парню\#услышать немного\#этого приятного...
+\et[005]...sweet...<#>...приятного...
+\et[005]...sound?<#>звука?
+\et[006]Anythin' fo'\#you, Gale.<#>Чё угодно для\#тебя, Гейл.
+<!>ID<#>372
+<!>NAME<#>Silent Pinewood (Inf.)
+<!>ORDER<#>402
+Nothing left.<#>Ничего не осталось.
+You cannot go back.<#>Вам не вернуться.
+The door inside appears to be sealed shut.<#>Дверь внутрь крепко запечатана.
+\et[000]Everyone alright...?<#>Все в порядке...?
+\et[032]I think so...<#>
+\et[000]Pike?<#>Пайк?
+\et[000]Where is he going?<#>Куда он?
+\et[032]No idea.<#>
+\et[032]Better catch up.<#>
+<!>ID<#>373
+<!>NAME<#>Barry's Tunnel
+<!>ORDER<#>212
+\et[005]I'm my own man.\.\#I refuse to be\#a victim of\#the cycle.<#>Я контролирую\#себя.\. Я отказываюсь\#быть жертвой цикла.
+He is dead.<#>Он мёртв.
+You found a stash!<#>Вы нашли схрон!
+Tissue and 2 Dried Herbs!<#>Платок и две высушенные травы!
+The room is no longer illuminated.<#>Комната больше не освещена.
+\et[005]What's up, pops?<#>Чё как, папаша?
+\et[005]What's with that look?<#>Что с лицом?
+\et[005]Surprised to see me?<#>Удивлён меня видеть?
+\et[000]Who are you people?<#>Люди, кто вы?
+\et[000]Why do you keep\#stalking us?<#>Почему вы продолжаете нас\#преследовать?
+\et[005]C'mon.\|\#You know how it is.<#>Ну же.\|\#Ты всё знаешь.
+\et[005]I gotta pay for\#my meds somehow.<#>И мне нужно платить\#за мои лекарства.
+\et[005]And I get more\#toys to play with...<#>И мне нужно больше\#игрушек...
+\et[000]Meds?\| \#Toys?<#>Лекарства?\|\#Игрушки?
+\et[005]It doesn't concern you.\|\#Really.<#>Это всё не должно волновать\#тебя.\| Серьёзно.
+\et[005]I just do what I love.<#>Я просто делаю то, что люблю.
+\et[000]We aren't giving\#you anything.\|\#Just let us go.<#>Мы тебе ничего не\#дадим.\| Просто отпусти\#нас.
+\et[005]Oh.\|\#I will.<#>Ох.\|\#Отпущу.
+\et[005]Just not in one piece.<#>Просто ногами вперёд.
+\et[005]Our last encounter ended\#on a bit of a sour note, didn't it?<#>Наша последняя встреча\#закончилась на грустной\#ноте, не думаете?
+\et[005]Soo...\|\#How about...\|\#All of your belongings.<#>Итаак...\|\#Как насчёт...\|\#Всех ваших вещей.
+\et[005]Unless you want to be \#disemboweled,\. of course.<#>Если вы,\. конечно,\#не хотите быть выпотрошенными.
+\et[000]No way.<#>Ни за что.
+\et[005]Yes way.<#>За что.
+\et[005]And don't try anything\#funny or I'll-\^<#>И не пытайтесь ничего\#резкого, или я-\^
+\et[005]Oh,\. for fucks sake.<#>О,\. господи блять.
+\et[005]Enough playing around.<#>Хватит играться.
+<!>ID<#>375
+<!>NAME<#>Neu Crew Pass (Inf.)
+<!>ORDER<#>403
+Everything is better left behind.<#>Лучше оставить всё позади.
+It is dead.<#>Он мёртв.
+Fossilized.<#>Разложился.
+<!>ID<#>376
+<!>NAME<#>Arena (Inf)
+<!>ORDER<#>328
+\et[02]Finger beams?<#>Пальцевые лучи?
+\et[02]Some of these \#fights, I tell you...<#>Некоторые из этих\#бойцов, скажу тебе...
+\et[02]chinese fucking \#voodoo.<#>ебучие китайские\#колдуны.
+\et[010]Where is your\#gung-fu attire?<#>Где твоя форма\#кунг-фу?
+\et[010]Get out!<#>Выметайся!
+\et[06]Alright then.<#>Ну, начнём.
+\et[06]Ahem!<#>Эхем!
+\et[06]Needless to say I \#want a proper bout.<#>Лишним будет говорить, что\#я хочу настоящего боя.
+\et[06]So none of \#that: "kicking \#them in the groin" \#debauchery. <#>Так что ничего\#вроде топтания\#упавших\#соперников.
+\et[06]Lest I become \#dismayed.<#>Чтобы я не впал в\#уныние.
+\et[06]Understood?<#>Ясно?
+\et[00]Yes.<#>Да.
+\et[01]Crystal clear.<#>Кристально ясно.
+\et[06]Jolly good,\#gentlemen.<#>Очень хорошо,\#джентльмены.
+\et[01]Good luck.<#>Удачи.
+\et[06]KO!<#>НОКАУТ!
+\et[06]Are you alright?<#>Ты в порядке?
+\et[00]I'm fine...<#>В порядке...
+\et[06]Are you sure?<#>Ты уверен?
+\et[00]I said, I'm FINE!<#>Я сказал, я в ПОРЯДКЕ!
+\et[06]Alright, let us \#conclude the match.<#>
+\et[06]Ladies and\#gentlemen!<#>Леди и\#джентльмены!
+\et[06]I give you\#your winner!<#>Вот ваш\#победитель!
+\et[06]That was an\#illegal move.<#>Это был запрещённый\#приём.
+\et[06]Ready?<#>Готовы?
+\et[06]Ladies and gentlemen!<#>Леди и джентльмены!
+\et[06]Show more class.<#>Покажи больше приёмов.
+\et[00]Yeah.<#>Ага.
+*say nothing*<#>*промолчать*
+I forfeit.<#>Я сдаюсь.
+\et[00]I forfeit.<#>Я сдаюсь.
+Go on.<#>Давай.
+\et[00]Go on.<#>Давай.
+\et[06]Ladies and \#gentlemen!<#>
+\et[06]Do not do\#that again.<#>Не делай это\#снова.
+\et[01]Here.<#>Вот.
+\et[06]Alright, let us\#conclude the match.<#>Ладно, подведём\#итоги матча.
+\et[06]I give you \#your winner!<#>
+\et[06]Disqualified!<#>Дисквалифицирован!
+\et[06]Bad show!<#>Плохое шоу!
+\et[06]Alright, let us put\#an end to this martial\#embarrassment.<#>Ладно, давайте положим\#конец этому боевому\#разочарованию.
+\et[06]TKO!<#>НОКАУТ!
+<!>ID<#>402
+<!>NAME<#>Weaselton Family Junkyard
+<!>ORDER<#>88
+\et[015]...Is that...?<#>...Это...?
+\et[015]It is! You have\#my golden tooth!<#>Да! Ты нашёл мой\#золотой зуб!
+\et[015]I thought I traded\#it away for this TV...<#>Я думал, что навсегда обменял\#его на этот телевизор.
+\et[015]To have gotten it\#back, you must've paid\#a motherload of mags!<#>Чтобы вернуть его,\#ты, наверное, заплатил\#сраный вагон журналов!
+\et[015]Well, it's yours now.<#>Ну, теперь он твой.
+\et[015]I don't need it, anyway.\.\#Still got plenty of\#other teeth left.<#>Он мне всё равно не нужен.\.\#У меня и других зубов много\#осталось.
+\et[015]Take good care\#of it, man...<#>Береги его, \#мужик...
+Return the tooth?<#>Вернуть зуб?
+\et[000]If it's yours, then\#you can have it back.<#>Если он твой, можешь\#забрать его.
+\et[015]Wha...?!\. Really?<#>Что...?!\. Серьёзно?
+\et[000]Yes.\. I don't really\#have a use for it otherwise.<#>Да.\. Я вряд ли смогу найти\#ему какое-то применение.
+\et[015]You're an angel.<#>Ты - ангел.
+You gave away the Gold Tooth.<#>Вы отдали золотой зуб.
+\et[015]Now I have my\#TV AND my tooth.<#>Теперь у меня есть и свой\#телевизор, *и* свой зуб.
+\et[015]Life is good.<#>Жизнь прекрасна.
+\et[015]Thanks a ton, sir.<#>Безумно благодарю, сэр.
+You felt something warm inside your heart.<#>Вы чувствуете тепло в сердце.
+Stats increased!<#>Характеристики повышены!
+\et[015]Here,\. have this.<#>Вот,\. возьми.
+\et[015]For your troubles.<#>За труды.
+You got a Crowned Tooth!<#>Вы получили коронку зуба!
+<!>ID<#>413
+<!>NAME<#>Lab Floor 5
+<!>ORDER<#>83
+No point.<#>Бессмысленно.
+<!>ID<#>414
+<!>NAME<#>Boss's Office
+<!>ORDER<#>84
+\et[012]What the hell\#is that thing?!<#>Что это за\#чертовщина?!
+\et[000]I think it's\#time to leave.<#>Думаю, пора\#уходить.
+\et[012]Yeah...<#>Да...
+\et[013]I think it's time\#to get to the fucking\#boat.<#>Я думаю, пора\#пойти к ебучей\#лодке.
+\et[013]Because I don't trust \#this place anymore...<#>Потому что я больше не\#доверяю этому месту...
+It is dead.\. Thankfully.<#>Оно мертво.\. И слава богу.
+<!>ID<#>416
+<!>NAME<#>Marauder Spring
+<!>ORDER<#>127
+Party healed fully.<#>Группа полностью вылечена.

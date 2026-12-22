@@ -1,0 +1,480 @@
+<!>ID<#>94
+<!>NAME<#>Stacheless
+Stacheless<#>Без усов
+<!>ID<#>123
+<!>NAME<#>Geared Up
+Geared Up<#>Наготове
+is ready to do some damage!<#>готов устроить взбучку!
+teems with power!<#>разит силой!
+loses the energy.<#>теряет энергию.
+<!>ID<#>124
+<!>NAME<#>Cover
+Cover<#>Прикрытие
+is shielding his friends.<#>защищает своих друзей.
+is being heroic.<#>геройствует.
+falls back!<#>отходит!
+<!>ID<#>125
+<!>NAME<#>Pissed
+Pissed<#>Гнев
+sees red!<#>разгневан!
+is a lunatic! Watch out!<#>безумствует! Осторожно!
+calmed down.<#>успокаивается.
+<!>ID<#>126
+<!>NAME<#>Presence
+Presence<#>Присутствие
+'s got a dominating aura.<#>обладает тяжёлой аурой.
+is sinister.<#>навевает жуть.
+looms menacingly.<#>угрожающе нависает.
+lost relevance.<#>потерял значимость.
+<!>ID<#>128
+<!>NAME<#>Adrenaline
+braces himself!<#>собирается с духом!
+is not backing down!<#>не отступает!
+loses his mojo.<#>теряет пыл.
+<!>ID<#>130
+<!>NAME<#>Heatstroke
+Heatstroke<#>Тепловой удар
+got a little spicy!<#>слегка подгорает!
+has a heat fever.<#>испытывает лихорадку.
+'s hyperthermia went away!<#>охладился!
+<!>ID<#>131
+<!>NAME<#>Armed
+Armed<#>Вооружён
+is packing!<#>вооружается!
+was disarmed.<#>обезоружен.
+<!>ID<#>133
+<!>NAME<#>Presence
+Presence<#>Присутствие
+'s got a dominating aura.<#>обладает тяжёлой аурой.
+is sinister.<#>навевает жуть.
+looms menacingly.<#>угрожающе нависает.
+lost relevance.<#>потерял значимость.
+<!>ID<#>134
+<!>NAME<#>Presence
+Presence<#>Присутствие
+'s got a dominating aura.<#>обладает тяжёлой аурой.
+is sinister.<#>навевает жуть.
+looms menacingly.<#>угрожающе нависает.
+lost relevance.<#>потерял значимость.
+<!>ID<#>135
+<!>NAME<#>Twisted
+Twisted<#>Закрученность
+contorts.<#>закручивается.
+is coiled like a snake.<#>скручен, как змея.
+loosens up.<#>восстанавливает форму.
+<!>ID<#>136
+<!>NAME<#>Poison
+Poison<#>Отравление
+is poisoned!<#>отравлен!
+is aching real bad.<#>испытывает сильную боль.
+is freed of poison!<#>оправляется от отравления!
+<!>ID<#>137
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is feeling vicious...<#>чувствует жестокость...
+is in a violent trance!<#>в трансе жестокости!
+<!>ID<#>138
+<!>NAME<#>Fortified
+Fortified<#>Укрепление
+is rock-steady.<#>твёрд как камень.
+drops his defenses.<#>ослабляет защиту.
+<!>ID<#>139
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is feeling vicious...<#>чувствует жестокость...
+is in a violent trance!<#>в трансе жестокости!
+<!>ID<#>140
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is feeling vicious...<#>чувствует жестокость...
+is in a violent trance!<#>в трансе жестокости!
+<!>ID<#>141
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is feeling vicious...<#>чувствует жестокость...
+is in a violent trance!<#>в трансе жестокости!
+<!>ID<#>142
+<!>NAME<#>Dangerous
+Dangerous<#>Опасность
+will shoot.<#>будет стрелять.
+lost their lethality.<#>потерял убийственность.
+<!>ID<#>143
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is feeling vicious...<#>чувствует жестокость...
+is in a violent trance!<#>в трансе жестокости!
+<!>ID<#>144
+<!>NAME<#>KO'ed fake
+has fallen!<#>нокаутирован!
+is out!<#>в ауте!
+revives!<#>приходит в себя!
+<!>ID<#>145
+<!>NAME<#>Disoriented
+Disoriented<#>Дезориентация
+is puzzled!<#>растерян!
+doesn't understand what's going on!<#>не понимает, что происходит!
+came to his senses.<#>пришёл в чувство.
+<!>ID<#>148
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is cooler than cool!<#>круче варёных яиц!
+is fresh as fuck.<#>пиздецки крут.
+became lame again.<#>снова отстойный.
+<!>ID<#>149
+<!>NAME<#>Presence
+Presence<#>Присутствие
+'s got a dominating aura.<#>обладает тяжёлой аурой.
+is sinister.<#>навевает жуть.
+looms menacingly.<#>угрожающе нависает.
+lost relevance.<#>потерял значимость.
+<!>ID<#>152
+<!>NAME<#>Cowboy
+Cowboy<#>Ковбой
+is ready to duel!<#>готов к дуэли!
+is ready to fire.<#>готов стрелять.
+lost his mojo.<#>теряет пыл.
+<!>ID<#>153
+<!>NAME<#>Fallen
+Fallen<#>Падение
+falls down.<#>падает.
+is trying to get up.<#>пытается встать.
+is back to their feet!<#>снова на ногах!
+<!>ID<#>155
+<!>NAME<#>Cover
+Cover<#>Прикрытие
+is shielding his friends.<#>защищает своих друзей.
+is being heroic.<#>геройствует.
+falls back!<#>отходит!
+<!>ID<#>157
+<!>NAME<#>Armed
+Armed<#>Вооружён
+is armed!<#>вооружён!
+was disarmed.<#>обезоружен.
+<!>ID<#>158
+<!>NAME<#>Disarmed
+Disarmed<#>Безоружен
+has lost his weapon.<#>потерял своё оружие.
+<!>ID<#>162
+<!>NAME<#>Mindful
+Mindful<#>Осознание
+knows just what to do!<#>знает, что нужно делать!
+came up with a plan!<#>придумал план!
+is on top of things.<#>видит насквозь.
+'s plan fell through.<#>забраковал свой план.
+<!>ID<#>163
+<!>NAME<#>Fierce
+Fierce<#>Пыл
+is ready to throw down!<#>готов броситься в бой!
+is on a warpath!<#>вышел на тропу войны!
+loses his fighting spirit.<#>потерял боевой дух.
+<!>ID<#>166
+<!>NAME<#>Dodged
+Dodged<#>Уклонение
+got the fuck outta there!<#>съебался к чертям!
+is out of the way.<#>ушёл из-под удара.
+rejoins the fray!<#>снова вступает в бой!
+<!>ID<#>169
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is cooler than cool!<#>круче варёных яиц!
+is fresh as fuck.<#>пиздецки крут.
+became lame again.<#>снова отстойный.
+<!>ID<#>178
+<!>NAME<#>Launched
+Launched<#>Полёт
+was hurled skyward!<#>был запущен в небо!
+is freefalling.<#>падает.
+came back to Earth!<#>вернулся на Землю!
+<!>ID<#>179
+<!>NAME<#>Blazing
+Blazing<#>Пламя
+is fired up!<#>в огне!
+is feeling the burn!<#>чувствует жжение!
+cooled off.<#>охладился.
+<!>ID<#>180
+<!>NAME<#>Joyed
+Joyed<#>Радость
+is over Joyed.<#>переполнен радостью.
+feels nothing.<#>ничего не чувствует.
+is no longer happy...<#>больше не счастлив...
+<!>ID<#>184
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is cooler than cool!<#>круче варёных яиц!
+is fresh as fuck.<#>пиздецки крут.
+<!>ID<#>185
+<!>NAME<#>Infinitized
+Infinitized<#>Бесконечность
+is in a haze!<#>в тумане!
+entered a violent trance!<#>в трансе жестокости!
+<!>ID<#>186
+<!>NAME<#>Launched
+Launched<#>Полёт
+was hurled skyward!<#>был запущен в небо!
+is freefalling.<#>падает.
+came back to Earth!<#>вернулся на Землю!
+<!>ID<#>188
+<!>NAME<#>Exhausted
+Exhausted<#>Истощение
+is worn out!<#>истощился!
+is worn out.<#>истощён.
+feels weak.<#>чувствует слабость.
+regained his strength.<#>вернул себе силы.
+<!>ID<#>189
+<!>NAME<#>Exhausted
+Exhausted<#>Истощение
+is worn out!<#>истощился!
+is worn out.<#>истощён.
+feels weak.<#>чувствует слабость.
+regained his strength.<#>вернул себе силы.
+<!>ID<#>190
+<!>NAME<#>Party Mode
+Party Mode<#>Вечеринка
+can't stop grooving!<#>не может перестать зависать!
+has the party spirit!<#>- душа компании!
+lost the desire to party...<#>теряет желание веселиться...
+<!>ID<#>192
+<!>NAME<#>Party Mode
+Party Mode<#>Вечеринка
+can't stop grooving!<#>не может перестать зависать!
+is partying hard!<#>жёстко веселится!
+lost the desire to party...<#>теряет желание веселиться...
+<!>ID<#>193
+<!>NAME<#>Dangerous
+Dangerous<#>Опасность
+will kill.<#>будет убивать.
+lost their lethality.<#>потерял убийственность.
+<!>ID<#>194
+<!>NAME<#>Fallen
+Fallen<#>Падение
+falls on his ass!<#>падает на задницу!
+is trying to get up.<#>пытается встать.
+is back to their feet!<#>снова на ногах!
+<!>ID<#>195
+<!>NAME<#>Deep Poison
+Deep Poison<#>Сильное отравление
+is poisoned badly!<#>тяжело отравлен!
+feels like he's going to die.<#>чувствует себя так, будто сейчас умрёт.
+is freed of poison!<#>оправляется от отравления!
+<!>ID<#>196
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is cooler than cool!<#>круче варёных яиц!
+is fresh as fuck.<#>пиздецки крут.
+became lame again.<#>снова отстойный.
+<!>ID<#>197
+<!>NAME<#>Poison
+Poison<#>Отравление
+is poisoned!<#>отравлен!
+is aching real bad.<#>испытывает сильную боль.
+is freed of poison!<#>оправляется от отравления!
+<!>ID<#>198
+<!>NAME<#>Electrifed
+Electrifed<#>Заряд
+is juiced up!<#>заряжается!
+crackles with power.<#>трещит энергией.
+lost their charge.<#>потерял заряд.
+<!>ID<#>200
+<!>NAME<#>Grabbed
+Grabbed<#>Схвачен
+was caught!<#>был схвачен!
+is struggling to escape.<#>борется, чтобы освободиться.
+freed himself from its grasp!<#>освобождается из хватки!
+<!>ID<#>201
+<!>NAME<#>Blazing
+Blazing<#>Пламя
+is fired up!<#>в огне!
+is feeling the burn!<#>чувствует жжение!
+cooled off.<#>охладился.
+<!>ID<#>202
+<!>NAME<#>Blazing
+Blazing<#>Пламя
+is fired up!<#>в огне!
+is feeling the burn!<#>чувствует жжение!
+cooled off.<#>охладился.
+<!>ID<#>205
+<!>NAME<#>Energized
+Energized<#>Ток
+is juiced up!<#>заряжается!
+crackles with energy.<#>трещит энергией.
+lost their energy.<#>теряет энергию.
+<!>ID<#>214
+<!>NAME<#>Stink
+Stink<#>Вонь
+stinks to high hell.<#>чертовски воняет.
+smells like a dumpster fire.<#>воняет сожжённым мусором.
+freshened up.<#>освежается.
+<!>ID<#>215
+<!>NAME<#>Geared Up
+Geared Up<#>Наготове
+is ready to beat your ass!<#>готов надрать вам зад!
+teems with power!<#>разит силой!
+loses the energy.<#>теряет энергию.
+<!>ID<#>218
+<!>NAME<#>Launched
+Launched<#>Полёт
+was hurled skyward!<#>был запущен в небо!
+is freefalling.<#>падает.
+came back to Earth!<#>вернулся на Землю!
+<!>ID<#>219
+<!>NAME<#>Levitate
+Levitate<#>Левитация
+ascends.<#>возносится.
+is looking down on you chumps.<#>смотрит на вас сверху вниз.
+has been shot DOWN!<#>был СБИТ!
+<!>ID<#>220
+<!>NAME<#>Bullied
+Bullied<#>Травля
+is being picked on!<#>становится целью травли!
+is a target of abuse.<#>- цель травли.
+was left alone.<#>оставлен в покое.
+<!>ID<#>228
+<!>NAME<#>Bullied
+Bullied<#>Травля
+is being a nerd!<#>становится ботаном!
+is a target of abuse.<#>- цель травли.
+was left alone.<#>оставлен в покое.
+<!>ID<#>229
+<!>NAME<#>Defend
+Defend<#>Защита
+is protecting himself!<#>защищается!
+is protected.<#>защищён.
+drops his guard.<#>ослабляет бдительность.
+<!>ID<#>230
+<!>NAME<#>Rage
+Rage<#>Ярость
+became enraged!<#>впадает в ярость!
+is filled with anger!<#>наполняется злобой!
+calms down.<#>успокаивается.
+<!>ID<#>231
+<!>NAME<#>Wary
+Wary<#>Беспокойство
+is on the edge!<#>на грани!
+is stressed!<#>на нервах!
+is stressing out!<#>беспокоится!
+gets a grip!<#>берёт себя в руки!
+<!>ID<#>232
+<!>NAME<#>Grabbed
+Grabbed<#>Схвачен
+was caught by the pincers!<#>был схвачен клещами!
+is struggling to escape.<#>борется, чтобы освободиться.
+freed himself from its grasp!<#>освобождается из хватки!
+<!>ID<#>234
+<!>NAME<#>Stun
+Stun<#>Оглушение
+is seeing stars!<#>видит звёзды перед глазами!
+is stunned!<#>оглушён!
+regains focus!<#>вновь концентрируется!
+<!>ID<#>235
+<!>NAME<#>Blind
+Blind<#>Слепота
+becomes blind!<#>слепнет!
+is blinded!<#>ослеплён!
+can't see a damn thing!<#>ни черта не видит!
+is no longer blinded!<#>снова видит!
+<!>ID<#>236
+<!>NAME<#>Grabbed
+Grabbed<#>Схвачен
+was caught!<#>был схвачен!
+is struggling to escape.<#>борется, чтобы освободиться.
+freed himself from its grasp!<#>освобождается из хватки!
+<!>ID<#>238
+<!>NAME<#>Sleep
+Sleep<#>Сон
+dies from boredom.<#>умирает со скуки.
+is snoozing.<#>дремлет.
+wakes up!<#>просыпается!
+<!>ID<#>262
+<!>NAME<#>Dangerous
+Dangerous<#>Опасность
+will kill.<#>будет убивать.
+lost their lethality.<#>потерял убийственность.
+<!>ID<#>264
+<!>NAME<#>Exhausted
+Exhausted<#>Истощение
+tires himself out!<#>утомляется!
+feels weak.<#>чувствует слабость.
+regained his strength.<#>вернул себе силы.
+<!>ID<#>268
+<!>NAME<#>Furious
+Furious<#>Свирепость
+is going off the rails!<#>слетает с катушек!
+is filled with wrath!<#>разъярён!
+simmered down.<#>остыл.
+<!>ID<#>269
+<!>NAME<#>Depression
+Depression<#>Расстроенность
+is depressed.<#>расстроен.
+<!>ID<#>270
+<!>NAME<#>Enlightened
+Enlightened<#>Просветление
+opens his third eye.<#>открывает третий глаз.
+knows all.<#>знает всё.
+<!>ID<#>271
+<!>NAME<#>Enlightened
+Enlightened<#>Просветление
+opens his third eye.<#>открывает третий глаз.
+knows all.<#>знает всё.
+<!>ID<#>274
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is the coolest!<#>- крутейший!
+is cooler than cool!<#>круче варёных яиц!
+is particularly awesome!<#>особенно хорош!
+<!>ID<#>275
+<!>NAME<#>Cool
+Cool<#>Крутость
+feels like an All-Star!<#>чувствует себя звездой!
+is cool as a cucumber!<#>круче, чем варёные яйца!
+is the boss!<#>- босс!
+became lame again.<#>снова отстойный.
+<!>ID<#>276
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is absolutely golden!<#>в полном золоте!
+is cooler than cool!<#>круче варёных яиц!
+'s got the bling!<#>светит украшениями!
+<!>ID<#>278
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+'s confidence rose!<#>уверен в себе!
+is cooler than cool!<#>круче варёных яиц!
+feels world-famous!<#>словно известен на весь мир!
+<!>ID<#>279
+<!>NAME<#>Blind
+Blind<#>Слепота
+becomes blind!<#>слепнет!
+is blinded!<#>ослеплён!
+can't see a damn thing!<#>ни черта не видит!
+is no longer blinded!<#>снова видит!
+<!>ID<#>280
+<!>NAME<#>Rage
+Rage<#>Ярость
+became enraged!<#>впадает в ярость!
+is filled with anger!<#>наполняется злобой!
+calms down.<#>успокаивается.
+<!>ID<#>281
+<!>NAME<#>Cool
+Cool<#>Крутость
+is cool as a cucumber!<#>круче, чем варёные яйца!
+is fresh.<#>крут.
+became lame again.<#>снова отстойный.
+<!>ID<#>283
+<!>NAME<#>Cool
+Cool<#>Крутость
+feels like an All-Star!<#>чувствует себя звездой!
+is cool as a cucumber!<#>круче, чем варёные яйца!
+is the boss!<#>- босс!
+became lame again.<#>снова отстойный.
+<!>ID<#>284
+<!>NAME<#>Brain Damage
+Brain Damage<#>Травма мозга
+stroked out!<#>страдает от инсульта!
+is experiencing a cerebral vacation!<#>находится в церебральном отпуске!
+'s brain ain't swollen no more.<#>достаёт мозги из микроволновки.
+<!>ID<#>289
+<!>NAME<#>Super Cool
+Super Cool<#>Супер-крутость
+is cooler than cool!<#>круче варёных яиц!
+is fresh as fuck.<#>пиздецки крут.
+became lame again.<#>снова отстойный.
